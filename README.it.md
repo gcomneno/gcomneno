@@ -8,22 +8,6 @@
   <strong>Software Engineer Backend &amp; Systems · Python · Linux · Automazione · Open Source</strong>
 </p>
 
-<p align="center">
-  <a href="https://github.com/gcomneno/boardlab">
-    <img src="./assets/boardlab-play-explore.png" width="760" alt="Tre Sigilli, Dado Goal e L'Arca di Darwin — tre giochi BoardLab">
-  </a>
-</p>
-
-<p align="center">
-  <a href="https://gcomneno.github.io/boardlab/tre-sigilli/">🎮 Tre Sigilli</a>
-  &nbsp; · &nbsp;
-  <a href="https://gcomneno.itch.io/dado-goal">⚽ Dado Goal!</a>
-  &nbsp; · &nbsp;
-  <a href="https://gcomneno.itch.io/larca-di-darwin">🐦 L'Arca di Darwin</a>
-  &nbsp; · &nbsp;
-  <a href="https://gcomneno.itch.io/">🎮 itch.io</a>
-</p>
-
 
 <p align="center">
   <img alt="Backend — Tooling · Python — Sistemi e API · Linux — Automazione · Open Source — Engineering" src="./assets/profile-badges.svg">
@@ -109,68 +93,6 @@ La mia esperienza professionale precedente include PHP e Laravel; il lavoro pubb
 > Ogni problema risolto una volta merita di diventare conoscenza. Se quella conoscenza è riutilizzabile, merita di diventare uno strumento. Se lo strumento è utile anche ad altri, merita di diventare open source.
 
 
-## 🎮 PLAY & EXPLORE · BOARDLAB
-
-### Tre Sigilli — Un gioco strategico da provare
-
-Un gioco strategico originale su una **scacchiera 4×4**, con tre sigilli per giocatore. Sfida il computer oppure gioca contro un amico, direttamente nel browser.
-
-**Gratuito · Nessuna installazione · Nessuna registrazione**
-
-<p align="center">
-  <a href="https://gcomneno.github.io/boardlab/tre-sigilli/">
-    <img alt="Gioca a Tre Sigilli nel browser" src="https://img.shields.io/badge/GIOCA%20A%20TRE%20SIGILLI-APRI%20IL%20GIOCO-0B1F3A?style=for-the-badge">
-  </a>
-  &nbsp;
-  <a href="https://github.com/gcomneno/boardlab">
-    <img alt="Esplora il codice sorgente BoardLab" src="https://img.shields.io/badge/ESPLORA%20BOARDLAB-GITHUB-24292F?style=for-the-badge&logo=github&logoColor=white">
-  </a>
-</p>
-
-**Dietro il gioco:** BoardLab esplora architetture riutilizzabili per motori di gioco, regole deterministiche, algoritmi di ricerca e IA offline. Tre Sigilli comprende anche un'implementazione didattica Android separata dalla versione web giocabile.
-
----
-
-### ⚽ Dado Goal! — Quattro dadi. Due squadre. Un solo obiettivo: GOAL!
-
-Un gioco calcistico originale con dadi per **due giocatori locali**. Personalizza le squadre, scegli il numero di mani per squadra e disputa una partita in cui ogni lancio può cambiare il risultato.
-
-**Gratuito · Giocabile nel browser · Nessun account richiesto**
-
-<p align="center">
-  <a href="https://gcomneno.itch.io/dado-goal">
-    <img alt="Gioca a Dado Goal nel browser" src="https://img.shields.io/badge/GIOCA%20A%20DADO%20GOAL-APRI%20IL%20GIOCO-103B2D?style=for-the-badge">
-  </a>
-  &nbsp;
-  <a href="https://github.com/gcomneno/boardlab">
-    <img alt="Esplora il codice sorgente Dado Goal" src="https://img.shields.io/badge/DADO%20GOAL-CODICE%20SORGENTE-24292F?style=for-the-badge&logo=github&logoColor=white">
-  </a>
-</p>
-
-**Dietro il gioco:** Un'implementazione browser di un gioco calcistico a turni con dadi, fasi di gioco esplicite, durata configurabile delle partite e interazione locale tra due giocatori.
-
-Le release correnti [single-player 1.1.1](https://github.com/gcomneno/boardlab/releases/tag/dado-goal-single-v1.1.1) e [multiplayer 1.0.1](https://github.com/gcomneno/boardlab/releases/tag/dado-goal-multiplayer-v1.0.1) sono qualificate separatamente. La build browser corrente è giocabile su [itch.io](https://gcomneno.itch.io/dado-goal); il multiplayer online usa l'[endpoint stabile di produzione](https://dado-goal-multiplayer.giancarlo-cicellyn.workers.dev/multiplayer.html).
-
-### 🐦 L'Arca di Darwin — Giocare, ragionare, imparare
-
-Un **puzzle educativo gratuito** sull'ecologia, la biodiversità e la storia naturale. Sei missioni, vincoli ambientali, un Uccellino Azzurro come guida e 1.000 punti da conquistare.
-
-**Gratuito · In italiano · Giocabile nel browser**
-
-<p align="center">
-  <a href="https://gcomneno.itch.io/larca-di-darwin">
-    <img alt="Gioca a L'Arca di Darwin" src="https://img.shields.io/badge/GIOCA%20A%20L%27ARCA%20DI%20DARWIN-APRI%20IL%20GIOCO-0B1F3A?style=for-the-badge">
-  </a>
-</p>
-
-**Dietro il gioco:** gestione delle risorse, vincoli ecologici, regole deterministiche e ragionamento attraverso le scelte.
-
-### ⏳ ChronoOops! — Un gioco deterministico sui viaggi nel tempo in C11
-
-Una campagna completa di cinque missioni sui viaggi nel tempo, con regole deterministiche a turni, versione terminale unificata in C11 e interfaccia grafica SDL2. Scarica la [release v1.2.0](https://github.com/gcomneno/boardlab/releases/tag/chrono-oops-v1.2.0) per Linux x64, Windows x64 o macOS ARM64. Il gioco funziona nativamente, separatamente dai giochi browser presentati sopra.
-
----
-
 ## <code>02 · INGEGNERIA OPEN SOURCE</code>
 
 Contribuisco upstream partendo da problemi reali del progetto: riproduco il comportamento, delimito la modifica, aggiungo test e porto la patch attraverso il processo di review del progetto.
@@ -203,9 +125,20 @@ Upstream: [mautic/mautic](https://github.com/mautic/mautic) · Fork: [gcomneno/m
 Riconoscimento del maintainer: dopo il merge del fix, un maintainer Mautic ha richiesto l'aggiunta di `@gcomneno` all'elenco dei contributor del progetto per `code`; la relativa PR automatica [#17618](https://github.com/mautic/mautic/pull/17618) è stata integrata in `7.x`, registrando formalmente il contributo nei metadata dei contributor Mautic.
 
 
-### Pull request upstream selezionate e integrate
+### Altri contributi di ingegneria upstream
 
-Le voci seguenti sono pull request upstream verificate come integrate; i fork pubblici non vengono usati come prova di un contributo accettato.
+Oltre ai lavori in evidenza su Yocto e Mautic, i contributi accettati comprendono:
+
+| Ecosistema | Contributo tecnico |
+| --- | --- |
+| TheAlgorithms / Python | Test di regressione per casi limite algoritmici, confini con duplicati e stabilità degli ordinamenti |
+| Canonical Craft e Operator | Correttezza dei sistemi di build, sicurezza del filesystem, gestione Git/submodule, I/O del terminale e comportamento del ciclo di vita applicativo |
+
+### Archivio delle pull request upstream verificate
+
+L'archivio seguente conserva i collegamenti alle modifiche accettate upstream, raggruppati per ecosistema. Le sintesi tecniche precedenti evidenziano competenze rappresentative senza usare il numero di PR come misura della qualità.
+
+Ogni pull request tecnica elencata è stata verificata come integrata nel repository upstream; il solo fork pubblico non dimostra l'accettazione.
 
 <details>
 <summary>Yocto Project — <code>vscode-bitbake</code></summary>
@@ -306,6 +239,40 @@ Trasformo lo studio in percorsi documentati e riproducibili, senza presentare i 
 | Sviluppo software | [Laravel PostgreSQL Docker Baseline](https://github.com/gcomneno/laravel-postgres-docker-baseline) | Baseline riutilizzabile Laravel 13 + PHP 8.3 + PostgreSQL 17 con Docker Compose, confini runtime locali espliciti, healthcheck PostgreSQL e test eseguibile del contratto health |
 | Architettura backend | [GiadaWare Operations Execution Engine Lab](https://doi.org/10.5281/zenodo.23098075) | Laboratorio clean-room Laravel/PostgreSQL per un execution engine con transizioni di stato esplicite, versioni immutabili delle procedure, audit append-only atomico, controllo della concorrenza, idempotenza persistente, flussi evidence/review e scheduling deterministico |
 | Architettura di motori di gioco | [BoardLab](https://github.com/gcomneno/boardlab) | Architettura generica per motori di gioco ed esperimenti riproducibili di ricerca e IA, con Tre Sigilli come implementazione didattica Android: single-player offline, persistenza dello stato e test UI su emulatore |
+
+## 🎮 PLAY & EXPLORE · BOARDLAB
+
+BoardLab raccoglie giochi originali ed esperimenti su regole deterministiche, gestione dello stato, algoritmi di ricerca e software interattivo.
+
+### 🎲 Tre Sigilli
+
+Gioco strategico gratuito su scacchiera 4×4, giocabile nel browser contro il computer o un altro giocatore.
+
+[Gioca online](https://gcomneno.github.io/boardlab/tre-sigilli/) · [Release gratuita 0.1.0](https://github.com/gcomneno/boardlab/releases/tag/tre-sigilli-free-v0.1.0)
+
+### ⚽ Dado Goal!
+
+Gioco calcistico con dadi, disponibile in edizioni single-player e multiplayer online pubblicate separatamente.
+
+[Gioca nel browser](https://gcomneno.itch.io/dado-goal) · [Single-player 1.1.1](https://github.com/gcomneno/boardlab/releases/tag/dado-goal-single-v1.1.1) · [Multiplayer 1.0.1](https://github.com/gcomneno/boardlab/releases/tag/dado-goal-multiplayer-v1.0.1) · [Multiplayer online](https://dado-goal-multiplayer.giancarlo-cicellyn.workers.dev/multiplayer.html)
+
+### 🐦 L'Arca di Darwin
+
+Puzzle educativo gratuito in italiano su ecologia, biodiversità e decisioni ambientali.
+
+[Gioca online](https://gcomneno.itch.io/larca-di-darwin) · [Release 1.0.0](https://github.com/gcomneno/boardlab/releases/tag/arca-di-darwin-v1.0.0)
+
+### ⏳ ChronoOops!
+
+Gioco deterministico sui viaggi nel tempo in cinque missioni, con versioni desktop terminale C11 e grafica SDL2.
+
+[Scarica la release 1.2.0](https://github.com/gcomneno/boardlab/releases/tag/chrono-oops-v1.2.0)
+
+**Dietro i giochi:** transizioni di stato esplicite, comportamento deterministico, verificabilità e progettazione di motori di gioco.
+
+[Esplora il codice sorgente BoardLab](https://github.com/gcomneno/boardlab)
+
+---
 
 ## <code>05 · ULTIMI AGGIORNAMENTI</code>
 <!-- updates:start -->

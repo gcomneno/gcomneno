@@ -8,22 +8,6 @@
   <strong>Backend &amp; Systems Software Engineer · Python · Linux · Automation · Open Source</strong>
 </p>
 
-<p align="center">
-  <a href="https://github.com/gcomneno/boardlab">
-    <img src="./assets/boardlab-play-explore-en.png" width="760" alt="Tre Sigilli, Dado Goal and L'Arca di Darwin — three BoardLab games">
-  </a>
-</p>
-
-<p align="center">
-  <a href="https://gcomneno.github.io/boardlab/tre-sigilli/">🎮 Tre Sigilli</a>
-  &nbsp; · &nbsp;
-  <a href="https://gcomneno.itch.io/dado-goal">⚽ Dado Goal!</a>
-  &nbsp; · &nbsp;
-  <a href="https://gcomneno.itch.io/larca-di-darwin">🐦 L'Arca di Darwin</a>
-  &nbsp; · &nbsp;
-  <a href="https://gcomneno.itch.io/">🎮 itch.io</a>
-</p>
-
 
 <p align="center">
   <img alt="Backend — Tooling · Python — Systems and APIs · Linux — Automation · Open Source — Engineering" src="./assets/profile-badges.svg">
@@ -109,68 +93,6 @@ Earlier professional experience includes PHP and Laravel; my current public work
 > Every problem solved once deserves to become knowledge. If that knowledge is reusable, it deserves to become a tool. If that tool is useful to others too, it deserves to become open source.
 
 
-## 🎮 PLAY & EXPLORE · BOARDLAB
-
-### Tre Sigilli — A strategy game you can play
-
-An original strategy game on a **4×4 board**, with three seals per player. Challenge the computer or play against a friend, directly in your browser.
-
-**Free to play · No installation · No registration**
-
-<p align="center">
-  <a href="https://gcomneno.github.io/boardlab/tre-sigilli/">
-    <img alt="Play Tre Sigilli in your browser" src="https://img.shields.io/badge/PLAY%20TRE%20SIGILLI-OPEN%20THE%20GAME-0B1F3A?style=for-the-badge">
-  </a>
-  &nbsp;
-  <a href="https://github.com/gcomneno/boardlab">
-    <img alt="Explore BoardLab source code" src="https://img.shields.io/badge/EXPLORE%20BOARDLAB-GITHUB-24292F?style=for-the-badge&logo=github&logoColor=white">
-  </a>
-</p>
-
-**Behind the game:** BoardLab explores reusable game-engine architecture, deterministic rules, search algorithms and offline AI. Tre Sigilli also has a separate Android learning implementation, distinct from the playable web version.
-
----
-
-### ⚽ Dado Goal! — Four dice. Two teams. One goal!
-
-An original football dice game for **two local players**. Customize your teams, choose the number of hands per team and play a match where every roll can change the score.
-
-**Free to play · Browser-based · No account required**
-
-<p align="center">
-  <a href="https://gcomneno.itch.io/dado-goal">
-    <img alt="Play Dado Goal in your browser" src="https://img.shields.io/badge/PLAY%20DADO%20GOAL-OPEN%20THE%20GAME-103B2D?style=for-the-badge">
-  </a>
-  &nbsp;
-  <a href="https://github.com/gcomneno/boardlab">
-    <img alt="Explore Dado Goal source code" src="https://img.shields.io/badge/DADO%20GOAL-SOURCE%20CODE-24292F?style=for-the-badge&logo=github&logoColor=white">
-  </a>
-</p>
-
-**Behind the game:** A browser implementation of a turn-based football dice game, with explicit game phases, configurable match length and local two-player interaction.
-
-The current [single-player 1.1.1 release](https://github.com/gcomneno/boardlab/releases/tag/dado-goal-single-v1.1.1) and [multiplayer 1.0.1 release](https://github.com/gcomneno/boardlab/releases/tag/dado-goal-multiplayer-v1.0.1) are qualified separately. Play the current browser build on [itch.io](https://gcomneno.itch.io/dado-goal); online multiplayer uses the [stable production endpoint](https://dado-goal-multiplayer.giancarlo-cicellyn.workers.dev/multiplayer.html).
-
-### 🐦 L'Arca di Darwin — Play. Think. Learn.
-
-A **free educational puzzle** about ecology, biodiversity and natural history. Six missions, environmental constraints, a friendly Blue Bird guide and 1,000 points to earn.
-
-**Free · Italian language · Play in your browser**
-
-<p align="center">
-  <a href="https://gcomneno.itch.io/larca-di-darwin">
-    <img alt="Play L'Arca di Darwin" src="https://img.shields.io/badge/PLAY%20L%27ARCA%20DI%20DARWIN-OPEN%20THE%20GAME-0B1F3A?style=for-the-badge">
-  </a>
-</p>
-
-**Behind the game:** resource management, ecological constraints, deterministic rules and learning through decisions.
-
-### ⏳ ChronoOops! — A deterministic C11 time-travel game
-
-A complete five-mission time-travel campaign featuring deterministic, turn-based gameplay, a unified C11 terminal edition and an SDL2 graphical edition. Download the [v1.2.0 release](https://github.com/gcomneno/boardlab/releases/tag/chrono-oops-v1.2.0) for Linux x64, Windows x64 or macOS ARM64. The game runs natively, separately from the browser games above.
-
----
-
 ## <code>02 · OPEN SOURCE ENGINEERING</code>
 
 I contribute upstream by starting from real project problems: reproduce the behavior, bound the change, add tests and carry the patch through the project's review process.
@@ -203,9 +125,20 @@ Upstream: [mautic/mautic](https://github.com/mautic/mautic) · Fork: [gcomneno/m
 Maintainer recognition: after the fix was merged, a Mautic maintainer requested that `@gcomneno` be added to the project's contributor list for code; the resulting automated contributor PR [#17618](https://github.com/mautic/mautic/pull/17618) was merged into `7.x`, formally adding the contribution to Mautic's contributor metadata.
 
 
-### Selected merged upstream pull requests
+### Additional upstream engineering
 
-The entries below are upstream pull requests verified as merged; public forks are not used as evidence of accepted contribution.
+Beyond the featured Yocto and Mautic work, my accepted contributions also cover:
+
+| Ecosystem | Engineering contribution |
+| --- | --- |
+| TheAlgorithms / Python | Regression tests for algorithmic edge cases, duplicate boundaries and sorting stability |
+| Canonical Craft and Operator | Build-system correctness, filesystem safety, Git/submodule handling, terminal I/O and application lifecycle behavior |
+
+### Verified upstream pull-request archive
+
+The archive below preserves links to the accepted upstream changes, grouped by ecosystem. The engineering summaries above highlight representative capabilities rather than using pull-request counts as a measure of quality.
+
+Every listed technical pull request was verified as merged in its upstream repository; public forks alone are not evidence of acceptance.
 
 <details>
 <summary>Yocto Project — <code>vscode-bitbake</code></summary>
@@ -306,6 +239,40 @@ I turn study into documented, reproducible paths rather than presenting learning
 | Software development | [Laravel PostgreSQL Docker Baseline](https://github.com/gcomneno/laravel-postgres-docker-baseline) | Reusable Laravel 13 + PHP 8.3 + PostgreSQL 17 Docker Compose baseline with explicit local runtime boundaries, PostgreSQL healthcheck and executable health-contract test |
 | Backend architecture | [GiadaWare Operations Execution Engine Lab](https://doi.org/10.5281/zenodo.23098075) | Clean-room Laravel/PostgreSQL execution-engine laboratory covering explicit workflow state transitions, immutable procedure versions, atomic append-only audit, concurrency control, persistent idempotency, evidence/review flows and deterministic scheduling |
 | Game-engine architecture | [BoardLab](https://github.com/gcomneno/boardlab) | Generic game-engine architecture and reproducible search/AI experiments, with Tre Sigilli as an Android learning implementation featuring offline single-player, game-state persistence and emulator-based UI tests |
+
+## 🎮 PLAY & EXPLORE · BOARDLAB
+
+BoardLab brings together original games and experiments in deterministic rules, game-state management, search and interactive software.
+
+### 🎲 Tre Sigilli
+
+A free browser-based strategy game on a 4×4 board, playable against the computer or another player.
+
+[Play online](https://gcomneno.github.io/boardlab/tre-sigilli/) · [Free release 0.1.0](https://github.com/gcomneno/boardlab/releases/tag/tre-sigilli-free-v0.1.0)
+
+### ⚽ Dado Goal!
+
+A football dice game with independently released single-player and online multiplayer editions.
+
+[Play in your browser](https://gcomneno.itch.io/dado-goal) · [Single-player 1.1.1](https://github.com/gcomneno/boardlab/releases/tag/dado-goal-single-v1.1.1) · [Multiplayer 1.0.1](https://github.com/gcomneno/boardlab/releases/tag/dado-goal-multiplayer-v1.0.1) · [Online multiplayer](https://dado-goal-multiplayer.giancarlo-cicellyn.workers.dev/multiplayer.html)
+
+### 🐦 L'Arca di Darwin
+
+A free Italian-language educational puzzle about ecology, biodiversity and environmental decisions.
+
+[Play online](https://gcomneno.itch.io/larca-di-darwin) · [Release 1.0.0](https://github.com/gcomneno/boardlab/releases/tag/arca-di-darwin-v1.0.0)
+
+### ⏳ ChronoOops!
+
+A five-mission deterministic time-travel game, with C11 terminal and SDL2 graphical editions for desktop systems.
+
+[Download release 1.2.0](https://github.com/gcomneno/boardlab/releases/tag/chrono-oops-v1.2.0)
+
+**Engineering perspective:** explicit state transitions, deterministic behavior, testability and game-engine design.
+
+[Explore BoardLab source code](https://github.com/gcomneno/boardlab)
+
+---
 
 ## <code>05 · LATEST UPDATES</code>
 <!-- updates:start -->
