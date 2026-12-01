@@ -289,7 +289,6 @@ A five-mission deterministic time-travel game, with C11 terminal and SDL2 graphi
 - **2026-11-18** · `agnostic-shapes-core` · **Development:** [research(ste): qualify EXP-007 independent counterexample adjudication](https://github.com/gcomneno/agnostic-shapes-core/commit/44dab6fb78a05eeced0a3693a37cd07b978c09bd)
 - **2026-11-17** · `agnostic-shapes-core` · **Development:** [research(ste): evaluate EXP-007 aggregate acceptance](https://github.com/gcomneno/agnostic-shapes-core/commit/c66f40b023721fa0601f7b926d8cc27019ac833f)
 - **2026-11-17** · `agnostic-shapes-core` · **Fix:** [bind EXP-007 runner to published baseline](https://github.com/gcomneno/agnostic-shapes-core/commit/dc92da51aa19f9b1288fefa86a3de5c4559cbb03)
-- **2026-11-17** · `vscode-bitbake` · **Development:** [bitbake-setup: simplify availability configuration](https://github.com/gcomneno/vscode-bitbake/commit/e66fea01ef5f8bbaa63a9d46e82df54daa39d84d)
 - **2026-11-01** · `giadaware-ui-components` · **Docs:** [establish bounded profile and parser evaluation](https://github.com/gcomneno/giadaware-ui-components/commit/624e41d9c04d9d159ef993f3d08ef9b16ce86676)
 - **2026-11-01** · `giadaware-ui-components` · **Docs:** [define safe renderer architecture contract](https://github.com/gcomneno/giadaware-ui-components/commit/877b38bf9c734950c2239347d50da4f582cb4137)
 - **2026-11-01** · `atelier-kit` · **Docs:** [define Markdown adoption and compatibility contract](https://github.com/gcomneno/atelier-kit/commit/b4a830ab0ce702d99c223b5cbd729a78c2801230)
@@ -301,8 +300,9 @@ A five-mission deterministic time-travel game, with C11 terminal and SDL2 graphi
 - **2026-10-20** · `atelier-kit` · **Feature:** [showcase real Atelier-Kit consumers (#372)](https://github.com/gcomneno/atelier-kit/commit/e6757ccfb8b0203e958b59a6cf8728f85ec82c4e)
 - **2026-10-19** · `giadaware-ai` · **Release:** [GiadaWare AI 0.0.2](https://github.com/gcomneno/giadaware-ai/releases/tag/v0.0.2)
 - **2026-10-09** · `lasagna-v2` · **Docs:** [consolidate Lasagna 2 maintenance scope (#28)](https://github.com/gcomneno/lasagna-v2/commit/0faea9c424cff9ca74cbca0f7d96b4027f973be2)
+- **2026-10-08** · `lasagna-v2` · **Development:** [research: validate experimental compact wire layout (#27)](https://github.com/gcomneno/lasagna-v2/commit/670e565fc9ed682e25fe3ec61dc693620937b1f9)
 
-_Showing up to 20 selected meaningful updates; 1361 additional update(s) not displayed._
+_Showing up to 20 selected meaningful updates; 1351 additional update(s) not displayed._
 
 </details>
 
