@@ -277,9 +277,9 @@ Gioco deterministico sui viaggi nel tempo in cinque missioni, con versioni deskt
 ## <code>05 · ULTIMI AGGIORNAMENTI</code>
 <!-- updates:start -->
 
+- **2026-12-02** · `boardlab` · **Funzionalità:** [make Mission 002 playable in 3D (#143)](https://github.com/gcomneno/boardlab/commit/73e2ee164676998dcf57aa6fc5ca172d97bba30c)
+- **2026-12-02** · `boardlab` · **Funzionalità:** [scale 3D viewport and measure frame times (#142)](https://github.com/gcomneno/boardlab/commit/49752d480fbb5195b3fa44c9ac294238783a0ce0)
 - **2026-11-27** · `boardlab` · **Funzionalità:** [polish 3D P3 scenes and interactions (#141)](https://github.com/gcomneno/boardlab/commit/a0c76fc7ecd62e222973c7446aaebcb6527fa501)
-- **2026-11-27** · `boardlab` · **Correzione:** [terminate Kenney license with newline](https://github.com/gcomneno/boardlab/commit/4dd5bbb9277aa88c844eb0be364dc1d068af2ad0)
-- **2026-11-25** · `boardlab` · **Correzione:** [restore multiplatform CI portability](https://github.com/gcomneno/boardlab/commit/478c0400d4adda4612a9936209eaddf29f32e357)
 - **2026-11-23** · `vscode-bitbake` · **Sviluppo:** [bitbake-setup: add executable search path setting](https://github.com/gcomneno/vscode-bitbake/commit/ae8e5660f2fb5d6a65629886df00089f03a4cfa1)
 
 <details>
@@ -302,7 +302,7 @@ Gioco deterministico sui viaggi nel tempo in cinque missioni, con versioni deskt
 - **2026-10-09** · `lasagna-v2` · **Documentazione:** [consolidate Lasagna 2 maintenance scope (#28)](https://github.com/gcomneno/lasagna-v2/commit/0faea9c424cff9ca74cbca0f7d96b4027f973be2)
 - **2026-10-08** · `lasagna-v2` · **Sviluppo:** [research: validate experimental compact wire layout (#27)](https://github.com/gcomneno/lasagna-v2/commit/670e565fc9ed682e25fe3ec61dc693620937b1f9)
 
-_Sono mostrati fino a 20 aggiornamenti significativi selezionati; 1351 aggiornamenti aggiuntivi non visualizzati._
+_Sono mostrati fino a 20 aggiornamenti significativi selezionati; 1353 aggiornamenti aggiuntivi non visualizzati._
 
 </details>
 
