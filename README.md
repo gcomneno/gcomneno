@@ -277,9 +277,9 @@ A five-mission deterministic time-travel game, with C11 terminal and SDL2 graphi
 ## <code>05 · LATEST UPDATES</code>
 <!-- updates:start -->
 
+- **2026-12-03** · `boardlab` · **Feature:** [make Mission 003 playable in 3D (#144)](https://github.com/gcomneno/boardlab/commit/c2e211a772816ef7166a4a08b5cc86c546f46741)
 - **2026-12-02** · `boardlab` · **Feature:** [make Mission 002 playable in 3D (#143)](https://github.com/gcomneno/boardlab/commit/73e2ee164676998dcf57aa6fc5ca172d97bba30c)
 - **2026-12-02** · `boardlab` · **Feature:** [scale 3D viewport and measure frame times (#142)](https://github.com/gcomneno/boardlab/commit/49752d480fbb5195b3fa44c9ac294238783a0ce0)
-- **2026-11-27** · `boardlab` · **Feature:** [polish 3D P3 scenes and interactions (#141)](https://github.com/gcomneno/boardlab/commit/a0c76fc7ecd62e222973c7446aaebcb6527fa501)
 - **2026-11-23** · `vscode-bitbake` · **Development:** [bitbake-setup: add executable search path setting](https://github.com/gcomneno/vscode-bitbake/commit/ae8e5660f2fb5d6a65629886df00089f03a4cfa1)
 
 <details>
