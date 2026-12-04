@@ -277,14 +277,15 @@ A five-mission deterministic time-travel game, with C11 terminal and SDL2 graphi
 ## <code>05 · LATEST UPDATES</code>
 <!-- updates:start -->
 
+- **2026-12-04** · `atelier-kit` · **Fix:** [remediate compatible toolchain dependencies (#378)](https://github.com/gcomneno/atelier-kit/commit/c2781a31246e116d7663ee1609939fe9cc492604)
+- **2026-12-04** · `atelier-kit` · **Fix:** [remediate compatible production dependencies (#377)](https://github.com/gcomneno/atelier-kit/commit/7474ac511e0246ef4d43a27f120db91e78ac3fc4)
 - **2026-12-04** · `atelier-kit` · **Fix:** [patch cross-spawn and validate Windows argument handling (#376)](https://github.com/gcomneno/atelier-kit/commit/99eb34552706b08da836a7310582add5f730aa24)
-- **2026-12-04** · `atelier-kit` · **Feature:** [add configurable Signal Cloud answer style (#375)](https://github.com/gcomneno/atelier-kit/commit/59807720babe6d75730419bcebbd062f4bd4684e)
 - **2026-12-03** · `boardlab` · **Feature:** [make Mission 003 playable in 3D (#144)](https://github.com/gcomneno/boardlab/commit/c2e211a772816ef7166a4a08b5cc86c546f46741)
-- **2026-12-02** · `boardlab` · **Feature:** [make Mission 002 playable in 3D (#143)](https://github.com/gcomneno/boardlab/commit/73e2ee164676998dcf57aa6fc5ca172d97bba30c)
 
 <details>
 <summary>More recent meaningful updates</summary>
 
+- **2026-12-02** · `boardlab` · **Feature:** [make Mission 002 playable in 3D (#143)](https://github.com/gcomneno/boardlab/commit/73e2ee164676998dcf57aa6fc5ca172d97bba30c)
 - **2026-12-02** · `boardlab` · **Feature:** [scale 3D viewport and measure frame times (#142)](https://github.com/gcomneno/boardlab/commit/49752d480fbb5195b3fa44c9ac294238783a0ce0)
 - **2026-11-23** · `vscode-bitbake` · **Development:** [bitbake-setup: add executable search path setting](https://github.com/gcomneno/vscode-bitbake/commit/ae8e5660f2fb5d6a65629886df00089f03a4cfa1)
 - **2026-11-23** · `vscode-bitbake` · **Development:** [bitbake-setup: add process driver](https://github.com/gcomneno/vscode-bitbake/commit/526b65285035b7511f6f2117e33ffac2fabd764f)
@@ -292,7 +293,6 @@ A five-mission deterministic time-travel game, with C11 terminal and SDL2 graphi
 - **2026-11-17** · `agnostic-shapes-core` · **Development:** [research(ste): evaluate EXP-007 aggregate acceptance](https://github.com/gcomneno/agnostic-shapes-core/commit/c66f40b023721fa0601f7b926d8cc27019ac833f)
 - **2026-11-17** · `agnostic-shapes-core` · **Fix:** [bind EXP-007 runner to published baseline](https://github.com/gcomneno/agnostic-shapes-core/commit/dc92da51aa19f9b1288fefa86a3de5c4559cbb03)
 - **2026-11-01** · `giadaware-ui-components` · **Docs:** [establish bounded profile and parser evaluation](https://github.com/gcomneno/giadaware-ui-components/commit/624e41d9c04d9d159ef993f3d08ef9b16ce86676)
-- **2026-11-01** · `atelier-kit` · **Docs:** [define Markdown adoption and compatibility contract](https://github.com/gcomneno/atelier-kit/commit/b4a830ab0ce702d99c223b5cbd729a78c2801230)
 - **2026-11-01** · `giadaware-ui-components` · **Docs:** [define safe renderer architecture contract](https://github.com/gcomneno/giadaware-ui-components/commit/877b38bf9c734950c2239347d50da4f582cb4137)
 - **2026-10-23** · `sdr-spectrum-lab` · **Docs:** [prepare SDR laboratory for public study](https://github.com/gcomneno/sdr-spectrum-lab/commit/47e68a9fd04cedb0f954169c1fad43b395ac8a39)
 - **2026-10-21** · `lele-manager` · **Docs:** [finalize v1.13.0 changelog](https://github.com/gcomneno/lele-manager/commit/bc4f9a3c34641b66cf32f126c1aa31e4bb833893)
@@ -302,7 +302,7 @@ A five-mission deterministic time-travel game, with C11 terminal and SDL2 graphi
 - **2026-10-09** · `lasagna-v2` · **Docs:** [consolidate Lasagna 2 maintenance scope (#28)](https://github.com/gcomneno/lasagna-v2/commit/0faea9c424cff9ca74cbca0f7d96b4027f973be2)
 - **2026-10-08** · `lasagna-v2` · **Development:** [research: validate experimental compact wire layout (#27)](https://github.com/gcomneno/lasagna-v2/commit/670e565fc9ed682e25fe3ec61dc693620937b1f9)
 
-_Showing up to 20 selected meaningful updates; 1355 additional update(s) not displayed._
+_Showing up to 20 selected meaningful updates; 1357 additional update(s) not displayed._
 
 </details>
 
