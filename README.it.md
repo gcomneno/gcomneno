@@ -277,32 +277,32 @@ Gioco deterministico sui viaggi nel tempo in cinque missioni, con versioni deskt
 ## <code>05 · ULTIMI AGGIORNAMENTI</code>
 <!-- updates:start -->
 
+- **2026-12-04** · `atelier-kit` · **Correzione:** [patch cross-spawn and validate Windows argument handling (#376)](https://github.com/gcomneno/atelier-kit/commit/99eb34552706b08da836a7310582add5f730aa24)
+- **2026-12-04** · `atelier-kit` · **Funzionalità:** [add configurable Signal Cloud answer style (#375)](https://github.com/gcomneno/atelier-kit/commit/59807720babe6d75730419bcebbd062f4bd4684e)
 - **2026-12-03** · `boardlab` · **Funzionalità:** [make Mission 003 playable in 3D (#144)](https://github.com/gcomneno/boardlab/commit/c2e211a772816ef7166a4a08b5cc86c546f46741)
 - **2026-12-02** · `boardlab` · **Funzionalità:** [make Mission 002 playable in 3D (#143)](https://github.com/gcomneno/boardlab/commit/73e2ee164676998dcf57aa6fc5ca172d97bba30c)
-- **2026-12-02** · `boardlab` · **Funzionalità:** [scale 3D viewport and measure frame times (#142)](https://github.com/gcomneno/boardlab/commit/49752d480fbb5195b3fa44c9ac294238783a0ce0)
-- **2026-11-23** · `vscode-bitbake` · **Sviluppo:** [bitbake-setup: add executable search path setting](https://github.com/gcomneno/vscode-bitbake/commit/ae8e5660f2fb5d6a65629886df00089f03a4cfa1)
 
 <details>
 <summary>Altri aggiornamenti recenti e significativi</summary>
 
+- **2026-12-02** · `boardlab` · **Funzionalità:** [scale 3D viewport and measure frame times (#142)](https://github.com/gcomneno/boardlab/commit/49752d480fbb5195b3fa44c9ac294238783a0ce0)
+- **2026-11-23** · `vscode-bitbake` · **Sviluppo:** [bitbake-setup: add executable search path setting](https://github.com/gcomneno/vscode-bitbake/commit/ae8e5660f2fb5d6a65629886df00089f03a4cfa1)
 - **2026-11-23** · `vscode-bitbake` · **Sviluppo:** [bitbake-setup: add process driver](https://github.com/gcomneno/vscode-bitbake/commit/526b65285035b7511f6f2117e33ffac2fabd764f)
 - **2026-11-18** · `agnostic-shapes-core` · **Sviluppo:** [research(ste): qualify EXP-007 independent counterexample adjudication](https://github.com/gcomneno/agnostic-shapes-core/commit/44dab6fb78a05eeced0a3693a37cd07b978c09bd)
 - **2026-11-17** · `agnostic-shapes-core` · **Sviluppo:** [research(ste): evaluate EXP-007 aggregate acceptance](https://github.com/gcomneno/agnostic-shapes-core/commit/c66f40b023721fa0601f7b926d8cc27019ac833f)
 - **2026-11-17** · `agnostic-shapes-core` · **Correzione:** [bind EXP-007 runner to published baseline](https://github.com/gcomneno/agnostic-shapes-core/commit/dc92da51aa19f9b1288fefa86a3de5c4559cbb03)
 - **2026-11-01** · `giadaware-ui-components` · **Documentazione:** [establish bounded profile and parser evaluation](https://github.com/gcomneno/giadaware-ui-components/commit/624e41d9c04d9d159ef993f3d08ef9b16ce86676)
-- **2026-11-01** · `giadaware-ui-components` · **Documentazione:** [define safe renderer architecture contract](https://github.com/gcomneno/giadaware-ui-components/commit/877b38bf9c734950c2239347d50da4f582cb4137)
 - **2026-11-01** · `atelier-kit` · **Documentazione:** [define Markdown adoption and compatibility contract](https://github.com/gcomneno/atelier-kit/commit/b4a830ab0ce702d99c223b5cbd729a78c2801230)
+- **2026-11-01** · `giadaware-ui-components` · **Documentazione:** [define safe renderer architecture contract](https://github.com/gcomneno/giadaware-ui-components/commit/877b38bf9c734950c2239347d50da4f582cb4137)
 - **2026-10-23** · `sdr-spectrum-lab` · **Documentazione:** [prepare SDR laboratory for public study](https://github.com/gcomneno/sdr-spectrum-lab/commit/47e68a9fd04cedb0f954169c1fad43b395ac8a39)
 - **2026-10-21** · `lele-manager` · **Documentazione:** [finalize v1.13.0 changelog](https://github.com/gcomneno/lele-manager/commit/bc4f9a3c34641b66cf32f126c1aa31e4bb833893)
 - **2026-10-20** · `lele-manager` · **Release:** [LeLe Manager v1.13.0](https://github.com/gcomneno/lele-manager/releases/tag/v1.13.0)
-- **2026-10-20** · `atelier-kit` · **Correzione:** [align canonical consumer showcase public links (#373)](https://github.com/gcomneno/atelier-kit/commit/df8745923d72f0364b14be65b578f73e4782c9ef)
 - **2026-10-20** · `lele-manager` · **Correzione:** [preserve ownership of delayed transfer routes](https://github.com/gcomneno/lele-manager/commit/6d867a3888814a71e30a9b1b8589b0d8bdff5366)
-- **2026-10-20** · `atelier-kit` · **Funzionalità:** [showcase real Atelier-Kit consumers (#372)](https://github.com/gcomneno/atelier-kit/commit/e6757ccfb8b0203e958b59a6cf8728f85ec82c4e)
 - **2026-10-19** · `giadaware-ai` · **Release:** [GiadaWare AI 0.0.2](https://github.com/gcomneno/giadaware-ai/releases/tag/v0.0.2)
 - **2026-10-09** · `lasagna-v2` · **Documentazione:** [consolidate Lasagna 2 maintenance scope (#28)](https://github.com/gcomneno/lasagna-v2/commit/0faea9c424cff9ca74cbca0f7d96b4027f973be2)
 - **2026-10-08** · `lasagna-v2` · **Sviluppo:** [research: validate experimental compact wire layout (#27)](https://github.com/gcomneno/lasagna-v2/commit/670e565fc9ed682e25fe3ec61dc693620937b1f9)
 
-_Sono mostrati fino a 20 aggiornamenti significativi selezionati; 1353 aggiornamenti aggiuntivi non visualizzati._
+_Sono mostrati fino a 20 aggiornamenti significativi selezionati; 1355 aggiornamenti aggiuntivi non visualizzati._
 
 </details>
 
