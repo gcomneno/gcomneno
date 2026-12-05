@@ -302,7 +302,7 @@ A five-mission deterministic time-travel game, with C11 terminal and SDL2 graphi
 - **2026-10-09** · `lasagna-v2` · **Docs:** [consolidate Lasagna 2 maintenance scope (#28)](https://github.com/gcomneno/lasagna-v2/commit/0faea9c424cff9ca74cbca0f7d96b4027f973be2)
 - **2026-10-08** · `lasagna-v2` · **Development:** [research: validate experimental compact wire layout (#27)](https://github.com/gcomneno/lasagna-v2/commit/670e565fc9ed682e25fe3ec61dc693620937b1f9)
 
-_Showing up to 20 selected meaningful updates; 1357 additional update(s) not displayed._
+_Showing up to 20 selected meaningful updates; 1347 additional update(s) not displayed._
 
 </details>
 
