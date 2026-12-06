@@ -5,82 +5,40 @@
 </p>
 
 <p align="center">
-  <strong>Backend &amp; Systems Software Engineer · Python · Linux · Automation · Open Source</strong>
-</p>
-
-
-<p align="center">
-  <img alt="Backend — Tooling · Python — Systems and APIs · Linux — Automation · Open Source — Engineering" src="./assets/profile-badges.svg">
+  <strong>Backend Engineer · PHP/Laravel · Python/Linux tooling</strong>
 </p>
 
 <p align="center">
-  I turn recurring operational problems into reliable tools, explicit workflows and reusable open-source software.
+  I build backend software and developer tools for GiadaWare. My professional background is in PHP and Laravel; much of my public tooling work is in Python and on Linux.
 </p>
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/giancarlo-c-970697276/">
-    <img alt="LinkedIn profile" src="https://img.shields.io/badge/LinkedIn-Profile-0A66C2?style=flat-square&logo=linkedin&logoColor=white">
-  </a>
-  &nbsp;
-  <a href="#02--open-source-engineering">
-    <img alt="Open Source Contributions" src="https://img.shields.io/badge/OPEN%20SOURCE-CONTRIBUTIONS-24292F?style=flat-square&logo=github&logoColor=white">
-  </a>
+  <a href="https://atelier-kit-public-demo.vercel.app/"><strong>Try Atelier-Kit</strong></a>
+  · <a href="#backend-and-open-source-in-practice"><strong>See backend and open-source work</strong></a>
+  · <a href="https://www.linkedin.com/in/giancarlo-c-970697276/">LinkedIn</a>
 </p>
 
-<h2 align="center">My development philosophy</h2>
+### Start with something you can try
 
-<p align="center">
-  <strong>AI is a tool. Understanding is a responsibility.</strong>
-</p>
+- **Atelier-Kit** · A storefront kit. Update photos and copy in Studio; use Signal Clouds to ask a few questions on a product page and prepare a more useful WhatsApp message. [Source code](https://github.com/gcomneno/atelier-kit) · [Jeweler showcase example](https://lume-di-forgia-atelier-kit.light-lark-5639.chatgpt.site/) (fictional workshop; no message is sent).
+- **LeLe Manager** · Find the procedure that still applies without digging through old chats. [Download the public release](https://github.com/gcomneno/lele-manager/releases/tag/v1.13.0).
+- **BoardLab** · Original games and experiments in deterministic rules. [Play Tre Sigilli in your browser](https://gcomneno.github.io/boardlab/tre-sigilli/).
 
-<p align="center">
-  The dividing line is not between those who use AI and those who don't. It is between those who use it with competence and critical thinking, and those who delegate without understanding.
-</p>
+### Backend and open source in practice
 
-<p align="center">
-  AI can accelerate work, suggest solutions, identify alternatives and help us tackle complex problems. But it cannot replace the responsibility of those who write, verify, understand and maintain the software.
-</p>
-
-<p align="center">
-  A developer does not necessarily have to do everything alone. They must know what they are doing, why they are doing it, and take responsibility for the result.
-</p>
-
-<p align="center">
-  <strong>The tools change. Engineering competence remains.</strong>
-</p>
-
-<p align="center">
-  <img alt="Profile visitors" src="https://hits.sh/github.com/gcomneno.svg?style=flat-square&label=Views&color=0B1F3A&extraCount=3694">
-</p>
+**Mautic (PHP/Symfony):** I fixed a missing runtime dependency in release archives and added a packaging check. [Merged upstream PR](https://github.com/mautic/mautic/pull/17616). I also contribute Linux tooling work to [Yocto’s VS Code extension](https://github.com/yoctoproject/vscode-bitbake).
 
 ## <code>01 · SELECTED PROJECTS</code>
 
-These projects best represent my current work across backend design, reliable automation, developer tooling and reproducible software workflows.
-
-<p align="center">
-  <strong>Featured live demo — Atelier-Kit</strong><br>
-  Explore the public Atelier-Kit demo directly in your browser.
-</p>
-
-<p align="center">
-  <a href="https://atelier-kit-public-demo.vercel.app/">
-    <img alt="Atelier-Kit live demo" src="https://img.shields.io/badge/LIVE%20DEMO-Open%20in%20browser-0B1F3A?style=for-the-badge&logo=vercel&logoColor=white">
-  </a>
-  &nbsp;
-  <a href="https://github.com/gcomneno/atelier-kit">
-    <img alt="Atelier-Kit source code" src="https://img.shields.io/badge/SOURCE%20CODE-GITHUB-24292F?style=for-the-badge&logo=github&logoColor=white">
-  </a>
-</p>
-
 | Project | Official release | What it does | What it demonstrates |
 | --- | --- | --- | --- |
-| [Atelier-Kit](https://github.com/gcomneno/atelier-kit) | [v0.5.1](https://github.com/gcomneno/atelier-kit/releases/tag/v0.5.1) | Provides a configurable showcase kit with local Studio, Atelier Desktop and separately configured private Hosted Studio authoring, content-driven catalog workflows and deployment tooling | SvelteKit product architecture, explicit Visitor/local/hosted authority boundaries, atomic repository mutations, desktop delivery, downstream Giada UI adoption and a public demo showcasing real consumers |
+| [Atelier-Kit](https://github.com/gcomneno/atelier-kit) | [v0.5.1](https://github.com/gcomneno/atelier-kit/releases/tag/v0.5.1) | Provides a configurable showcase kit with local Studio, Atelier Desktop and separately configured private Hosted Studio authoring, content-driven catalog workflows and deployment tooling | SvelteKit product architecture, explicit Visitor/local/hosted authority boundaries, atomic repository mutations, desktop delivery, downstream Giada UI adoption and a public showcase demo |
 | [Smart File Organizer](https://github.com/gcomneno/smart-file-organizer) | [v0.6.0](https://github.com/gcomneno/smart-file-organizer/releases/tag/v0.6.0) | Analyzes files, previews an organization plan and moves them only when explicitly requested | Deterministic file automation, explicit dry-run workflows, explainable decisions, filesystem verification and read-only recovery planning |
 | [LeLe Manager](https://github.com/gcomneno/lele-manager) | [v1.13.0](https://github.com/gcomneno/lele-manager/releases/tag/v1.13.0) | Collects, searches and reuses textual lessons learned through Markdown, CLI, GUI and API workflows, with multi-vault management and optional Ask Vault synthesis | Local-first data, JSONL persistence, multi-vault filesystem isolation, API boundaries, optional AI integration and packaged desktop delivery |
 | [GiadaWare UI Components](https://github.com/gcomneno/giadaware-ui-components) | [v0.1.0](https://github.com/gcomneno/giadaware-ui-components/releases/tag/v0.1.0) | Provides reusable Svelte UI primitives for GiadaWare applications through a single public package entry point and explicit public stylesheet | Svelte package architecture, immutable packed artifacts, controlled public API, SSR/hydration and accessibility contracts |
 | [GYTE](https://github.com/gcomneno/gyte) | [v1.3.1](https://github.com/gcomneno/gyte/releases/tag/v1.3.1) | Extracts transcripts, audio and video from YouTube and supports text reflow, translation and local transcription workflows | Manifest-driven CLI design, media extraction pipelines and reproducible operational tooling |
 | [Ubuntu System Tools](https://github.com/gcomneno/ubuntu-system-tools) | [v0.3.0](https://github.com/gcomneno/ubuntu-system-tools/releases/tag/v0.3.0) | Provides safety-first Linux utilities for diagnostics, controlled maintenance, offline transcription, kernel analysis and evidence-driven storage workflows across local filesystems, Docker and DDEV. Storage capabilities described here are unreleased on `main`. | Read-only-by-default system tooling, explicit authority boundaries, conservative storage classification, deterministic cleanup proposals, exact-target mutation with revalidation and reproducible Linux packaging |
-| [GiadaWare AI](https://github.com/gcomneno/giadaware-ai) | [v0.0.1](https://github.com/gcomneno/giadaware-ai/releases/tag/v0.0.1) | Experimental 0.x infrastructure for provider-independent, read-only AI capabilities with typed outputs and replaceable backends | Provider-independent AI infrastructure, typed outputs, deterministic validation boundaries and replaceable backends |
+| [GiadaWare AI](https://github.com/gcomneno/giadaware-ai) | [v0.0.1](https://github.com/gcomneno/giadaware-ai/releases/tag/v0.0.1) (Latest) · [v0.0.2 experimental](https://github.com/gcomneno/giadaware-ai/releases/tag/v0.0.2) | Experimental 0.x infrastructure for provider-independent, read-only AI capabilities with typed outputs and replaceable backends | Provider-independent AI infrastructure, typed outputs, deterministic validation boundaries and replaceable backends |
 | [GYTE AI Learning Pipeline](https://github.com/gcomneno/gyte-ai-learning-pipeline) | [v0.5.0](https://github.com/gcomneno/gyte-ai-learning-pipeline/releases/tag/v0.5.0) | Restartable content pipelines for acquiring, validating and handing off learning material across private and public boundaries | Deterministic validation, restartable workflows, explicit privacy boundaries and controlled external delivery |
 
 
@@ -88,7 +46,7 @@ These projects best represent my current work across backend design, reliable au
 
 **GiadaWare™** is my personal lab for turning recurring friction into notes, tools and public projects.
 
-Earlier professional experience includes PHP and Laravel; my current public work focuses on Python, Linux, automation and open-source engineering. Open to remote roles and opportunities.
+Open to remote backend engineering roles from Italy.
 
 > Every problem solved once deserves to become knowledge. If that knowledge is reusable, it deserves to become a tool. If that tool is useful to others too, it deserves to become open source.
 
@@ -266,6 +224,30 @@ A five-mission deterministic time-travel game, with C11 terminal and SDL2 graphi
 **Engineering perspective:** explicit state transitions, deterministic behavior, testability and game-engine design.
 
 [Explore BoardLab source code](https://github.com/gcomneno/boardlab)
+
+---
+
+<h2 align="center">My development philosophy</h2>
+
+<p align="center">
+  <strong>AI is a tool. Understanding is a responsibility.</strong>
+</p>
+
+<p align="center">
+  The dividing line is not between those who use AI and those who don't. It is between those who use it with competence and critical thinking, and those who delegate without understanding.
+</p>
+
+<p align="center">
+  AI can accelerate work, suggest solutions, identify alternatives and help us tackle complex problems. But it cannot replace the responsibility of those who write, verify, understand and maintain the software.
+</p>
+
+<p align="center">
+  A developer does not necessarily have to do everything alone. They must know what they are doing, why they are doing it, and take responsibility for the result.
+</p>
+
+<p align="center">
+  <strong>The tools change. Engineering competence remains.</strong>
+</p>
 
 ---
 
