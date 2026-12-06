@@ -220,7 +220,6 @@ These repositories use reproducible software experiments to investigate sequence
 | Finite-state stochastic modeling | [Lotto Digit Coverage Dynamics](https://github.com/gcomneno/lotto-digit-coverage-dynamics) | Exact absorbing Markov models, exhaustive kernel verification, historical signal analysis, versioned application contracts and a local reproducible research GUI |
 | Sequence recognition | [OEIS Probe](https://github.com/gcomneno/oeis-probe) | Offline OEIS lookup, normalized search and SQLite caching |
 | Deterministic bucketing | [Turbo-Bucketizer](https://github.com/gcomneno/turbo-bucketizer) | High-entropy IPv4 partitioning and deterministic allocation |
-| Structural search | [Integer Structural Search](https://github.com/gcomneno/integer-structural-search) | Bounded search over integer representations and constraints |
 | Time-series compression | [Lasagna v2](https://github.com/gcomneno/lasagna-v2) | Versioned predictive codec for univariate time series; on the frozen 1,575-case synthetic corpus, V2 reduces encoded size by 19.97% vs V1 by halving per-segment metadata from 64 to 32 bytes while leaving the residual payload unchanged · [V2 benchmark v0.2.2](https://github.com/gcomneno/lasagna-v2/releases/tag/v0.2.2) · [current release v0.3.0](https://github.com/gcomneno/lasagna-v2/releases/tag/v0.3.0) · [Zenodo DOI](https://doi.org/10.5281/zenodo.23119692) |
 
 ## <code>04 · LEARNING IN PUBLIC</code>
@@ -229,7 +228,6 @@ I turn study into documented, reproducible paths rather than presenting learning
 
 | Area | Repository | Current focus |
 | --- | --- | --- |
-| Applied sequence analysis | [System Log Dynamics](https://github.com/gcomneno/system-log-dynamics) | Reproducible Digit-Probe demonstrator over privacy-safe Linux journal normalization, deterministic evidence and temporal comparison |
 | Embedded Linux | [Yocto/QEMU Mini Lab](https://github.com/gcomneno/yocto-qemu-mini-lab) | Reproducible image builds, custom layers and recipes, BitBake workflows and QEMU boot validation |
 | DSP and SDR | [SDR Spectrum Lab](https://github.com/gcomneno/sdr-spectrum-lab) | Reproducible study of synthetic signals, offline I/Q analysis, spectral detection and signal classification; RX-only hardware remains to be qualified |
 | Software development | [Kleis Software Development Course](https://github.com/gcomneno/kleis-corso-sviluppo-software) | Progressive exercises in C#/.NET, HTML, SQL and PHP, including a verified PDO/MySQL CRUD application with Bootstrap |
