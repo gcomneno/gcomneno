@@ -15,6 +15,7 @@
 <p align="center">
   <a href="https://atelier-kit-public-demo.vercel.app/"><strong>Prova Atelier-Kit</strong></a>
   · <a href="#backend-e-open-source-in-pratica"><strong>Vedi il mio lavoro backend e open source</strong></a>
+  · <a href="https://giadaware-portal.giancarlo-cicellyn.workers.dev/contatti/"><strong>Scrivimi su GiadaWare</strong></a>
   · <a href="https://www.linkedin.com/in/giancarlo-c-970697276/">LinkedIn</a>
 </p>
 
