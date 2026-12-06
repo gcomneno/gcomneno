@@ -277,9 +277,9 @@ Gioco deterministico sui viaggi nel tempo in cinque missioni, con versioni deskt
 ## <code>05 · ULTIMI AGGIORNAMENTI</code>
 <!-- updates:start -->
 
+- **2026-12-06** · `atelier-kit` · **Correzione:** [enforce owned process lifecycle on Linux (#382)](https://github.com/gcomneno/atelier-kit/commit/04f3bc2aaf44569817845884769c1a164e8da3e3)
 - **2026-12-05** · `atelier-kit` · **Funzionalità:** [establish common Node 24 LTS baseline (SEC-NODE24) (#379)](https://github.com/gcomneno/atelier-kit/commit/14687ed3255ec9c401b4169930e4cc1bbe871e00)
 - **2026-12-04** · `atelier-kit` · **Correzione:** [remediate compatible toolchain dependencies (#378)](https://github.com/gcomneno/atelier-kit/commit/c2781a31246e116d7663ee1609939fe9cc492604)
-- **2026-12-04** · `atelier-kit` · **Correzione:** [remediate compatible production dependencies (#377)](https://github.com/gcomneno/atelier-kit/commit/7474ac511e0246ef4d43a27f120db91e78ac3fc4)
 - **2026-12-03** · `boardlab` · **Funzionalità:** [make Mission 003 playable in 3D (#144)](https://github.com/gcomneno/boardlab/commit/c2e211a772816ef7166a4a08b5cc86c546f46741)
 
 <details>
@@ -302,7 +302,7 @@ Gioco deterministico sui viaggi nel tempo in cinque missioni, con versioni deskt
 - **2026-10-09** · `lasagna-v2` · **Documentazione:** [consolidate Lasagna 2 maintenance scope (#28)](https://github.com/gcomneno/lasagna-v2/commit/0faea9c424cff9ca74cbca0f7d96b4027f973be2)
 - **2026-10-08** · `lasagna-v2` · **Sviluppo:** [research: validate experimental compact wire layout (#27)](https://github.com/gcomneno/lasagna-v2/commit/670e565fc9ed682e25fe3ec61dc693620937b1f9)
 
-_Sono mostrati fino a 20 aggiornamenti significativi selezionati; 1348 aggiornamenti aggiuntivi non visualizzati._
+_Sono mostrati fino a 20 aggiornamenti significativi selezionati; 1341 aggiornamenti aggiuntivi non visualizzati._
 
 </details>
 

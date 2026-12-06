@@ -277,9 +277,9 @@ A five-mission deterministic time-travel game, with C11 terminal and SDL2 graphi
 ## <code>05 · LATEST UPDATES</code>
 <!-- updates:start -->
 
+- **2026-12-06** · `atelier-kit` · **Fix:** [enforce owned process lifecycle on Linux (#382)](https://github.com/gcomneno/atelier-kit/commit/04f3bc2aaf44569817845884769c1a164e8da3e3)
 - **2026-12-05** · `atelier-kit` · **Feature:** [establish common Node 24 LTS baseline (SEC-NODE24) (#379)](https://github.com/gcomneno/atelier-kit/commit/14687ed3255ec9c401b4169930e4cc1bbe871e00)
 - **2026-12-04** · `atelier-kit` · **Fix:** [remediate compatible toolchain dependencies (#378)](https://github.com/gcomneno/atelier-kit/commit/c2781a31246e116d7663ee1609939fe9cc492604)
-- **2026-12-04** · `atelier-kit` · **Fix:** [remediate compatible production dependencies (#377)](https://github.com/gcomneno/atelier-kit/commit/7474ac511e0246ef4d43a27f120db91e78ac3fc4)
 - **2026-12-03** · `boardlab` · **Feature:** [make Mission 003 playable in 3D (#144)](https://github.com/gcomneno/boardlab/commit/c2e211a772816ef7166a4a08b5cc86c546f46741)
 
 <details>
@@ -302,7 +302,7 @@ A five-mission deterministic time-travel game, with C11 terminal and SDL2 graphi
 - **2026-10-09** · `lasagna-v2` · **Docs:** [consolidate Lasagna 2 maintenance scope (#28)](https://github.com/gcomneno/lasagna-v2/commit/0faea9c424cff9ca74cbca0f7d96b4027f973be2)
 - **2026-10-08** · `lasagna-v2` · **Development:** [research: validate experimental compact wire layout (#27)](https://github.com/gcomneno/lasagna-v2/commit/670e565fc9ed682e25fe3ec61dc693620937b1f9)
 
-_Showing up to 20 selected meaningful updates; 1348 additional update(s) not displayed._
+_Showing up to 20 selected meaningful updates; 1341 additional update(s) not displayed._
 
 </details>
 
