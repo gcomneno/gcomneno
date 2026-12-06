@@ -5,82 +5,40 @@
 </p>
 
 <p align="center">
-  <strong>Software Engineer Backend &amp; Systems · Python · Linux · Automazione · Open Source</strong>
-</p>
-
-
-<p align="center">
-  <img alt="Backend — Tooling · Python — Sistemi e API · Linux — Automazione · Open Source — Engineering" src="./assets/profile-badges.svg">
+  <strong>Backend Engineer · PHP/Laravel · strumenti Python/Linux</strong>
 </p>
 
 <p align="center">
-  Trasformo problemi operativi ricorrenti in strumenti affidabili, flussi espliciti e software open source riutilizzabile.
+  Sviluppo software backend e strumenti per GiadaWare. La mia esperienza professionale è in PHP e Laravel; molti dei miei strumenti pubblici sono scritti in Python e pensati per Linux.
 </p>
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/giancarlo-c-970697276/">
-    <img alt="Profilo LinkedIn" src="https://img.shields.io/badge/LinkedIn-Profile-0A66C2?style=flat-square&logo=linkedin&logoColor=white">
-  </a>
-  &nbsp;
-  <a href="#02--ingegneria-open-source">
-    <img alt="Contributi Open Source" src="https://img.shields.io/badge/OPEN%20SOURCE-CONTRIBUTIONS-24292F?style=flat-square&logo=github&logoColor=white">
-  </a>
+  <a href="https://atelier-kit-public-demo.vercel.app/"><strong>Prova Atelier-Kit</strong></a>
+  · <a href="#backend-e-open-source-in-pratica"><strong>Vedi il mio lavoro backend e open source</strong></a>
+  · <a href="https://www.linkedin.com/in/giancarlo-c-970697276/">LinkedIn</a>
 </p>
 
-<h2 align="center">La mia filosofia di sviluppo</h2>
+### Da provare
 
-<p align="center">
-  <strong>L'AI è uno strumento. Comprendere è una responsabilità.</strong>
-</p>
+- **Atelier-Kit** · Un kit per siti vetrina. Con Studio aggiorni foto e testi; con le Signal Clouds scegli quali domande mostrare nella scheda di un prodotto per preparare un messaggio WhatsApp più utile. [Codice sorgente](https://github.com/gcomneno/atelier-kit) · [Esempio per orafi](https://lume-di-forgia-atelier-kit.light-lark-5639.chatgpt.site/) (laboratorio immaginario; non parte alcun messaggio).
+- **LeLe Manager** · Ritrova la procedura che vale ancora senza andare a cercarla nelle vecchie chat. [Scarica la versione pubblica](https://github.com/gcomneno/lele-manager/releases/tag/v1.13.0).
+- **BoardLab** · Giochi originali ed esperimenti con regole deterministiche. [Gioca a Tre Sigilli nel browser](https://gcomneno.github.io/boardlab/tre-sigilli/).
 
-<p align="center">
-  Non è tra chi usa e chi non usa l'AI che passa il discrimine. È tra chi sa sfruttarla con competenza e spirito critico e chi si limita a delegare senza comprendere.
-</p>
+### Backend e open source in pratica
 
-<p align="center">
-  L'intelligenza artificiale può accelerare il lavoro, suggerire soluzioni, individuare alternative e aiutarci ad affrontare problemi complessi. Ma non può sostituire la responsabilità di chi scrive, verifica, comprende e mantiene il software.
-</p>
-
-<p align="center">
-  Un programmatore non deve necessariamente fare tutto da solo. Deve sapere cosa sta facendo, perché lo sta facendo e assumersi la responsabilità del risultato.
-</p>
-
-<p align="center">
-  <strong>Gli strumenti cambiano. La competenza rimane.</strong>
-</p>
-
-<p align="center">
-  <img alt="Visitatori del profilo" src="https://hits.sh/github.com/gcomneno.svg?style=flat-square&label=Views&color=0B1F3A&extraCount=3694">
-</p>
+**Mautic (PHP/Symfony):** ho corretto una dipendenza mancante negli archivi di rilascio e aggiunto un controllo sul pacchetto. [PR integrata nel progetto originale](https://github.com/mautic/mautic/pull/17616). Contribuisco anche agli strumenti Linux nell’[estensione VS Code di Yocto](https://github.com/yoctoproject/vscode-bitbake).
 
 ## <code>01 · PROGETTI SELEZIONATI</code>
 
-Questi progetti rappresentano meglio il mio lavoro attuale tra progettazione backend, automazione affidabile, strumenti per sviluppatori e flussi software riproducibili.
-
-<p align="center">
-  <strong>Demo live in evidenza — Atelier-Kit</strong><br>
-  Prova direttamente nel browser la demo pubblica di Atelier-Kit.
-</p>
-
-<p align="center">
-  <a href="https://atelier-kit-public-demo.vercel.app/">
-    <img alt="Demo live di Atelier-Kit" src="https://img.shields.io/badge/LIVE%20DEMO-Apri%20nel%20browser-0B1F3A?style=for-the-badge&logo=vercel&logoColor=white">
-  </a>
-  &nbsp;
-  <a href="https://github.com/gcomneno/atelier-kit">
-    <img alt="Codice sorgente Atelier-Kit" src="https://img.shields.io/badge/SOURCE%20CODE-GITHUB-24292F?style=for-the-badge&logo=github&logoColor=white">
-  </a>
-</p>
-
 | Progetto | Release ufficiale | Cosa fa | Cosa dimostra |
 | --- | --- | --- | --- |
-| [Atelier-Kit](https://github.com/gcomneno/atelier-kit) | [v0.5.1](https://github.com/gcomneno/atelier-kit/releases/tag/v0.5.1) | Fornisce un kit vetrina configurabile con authoring tramite Studio locale, Atelier Desktop e Hosted Studio privato configurato separatamente, catalogo content-driven e strumenti di pubblicazione | Architettura di prodotto SvelteKit, confini di autorità espliciti tra Visitor/local/hosted, mutazioni repository atomiche, distribuzione desktop, adozione downstream di Giada UI e demo pubblica con applicazioni reali del kit |
+| [Atelier-Kit](https://github.com/gcomneno/atelier-kit) | [v0.5.1](https://github.com/gcomneno/atelier-kit/releases/tag/v0.5.1) | Fornisce un kit vetrina configurabile con authoring tramite Studio locale, Atelier Desktop e Hosted Studio privato configurato separatamente, catalogo content-driven e strumenti di pubblicazione | Architettura di prodotto SvelteKit, confini di autorità espliciti tra Visitor/local/hosted, mutazioni repository atomiche, distribuzione desktop, adozione downstream di Giada UI e demo pubblica del kit |
 | [Smart File Organizer](https://github.com/gcomneno/smart-file-organizer) | [v0.6.0](https://github.com/gcomneno/smart-file-organizer/releases/tag/v0.6.0) | Analizza i file, mostra in anteprima un piano di organizzazione e li sposta solo su richiesta esplicita | Automazione deterministica dei file, dry-run espliciti, decisioni spiegabili, verifica del filesystem e pianificazione read-only del recupero |
 | [LeLe Manager](https://github.com/gcomneno/lele-manager) | [v1.13.0](https://github.com/gcomneno/lele-manager/releases/tag/v1.13.0) | Raccoglie, cerca e riutilizza lesson learned testuali tramite flussi Markdown, CLI, GUI e API, con gestione multi-vault e sintesi Ask Vault opzionale | Dati local-first, persistenza JSONL, isolamento filesystem multi-vault, confini API, integrazione AI opzionale e distribuzione desktop pacchettizzata |
 | [GiadaWare UI Components](https://github.com/gcomneno/giadaware-ui-components) | [v0.1.0](https://github.com/gcomneno/giadaware-ui-components/releases/tag/v0.1.0) | Fornisce primitive UI Svelte riutilizzabili per applicazioni GiadaWare tramite un unico entry point pubblico del package e uno stylesheet pubblico esplicito | Architettura di package Svelte, artefatti immutabili pacchettizzati, API pubblica controllata e contratti SSR/hydration e accessibilità |
 | [GYTE](https://github.com/gcomneno/gyte) | [v1.3.1](https://github.com/gcomneno/gyte/releases/tag/v1.3.1) | Estrae da YouTube trascrizioni, audio e video e supporta reflow, traduzione e trascrizione locale dei contenuti | Progettazione CLI guidata da manifest, pipeline di estrazione multimediale e strumenti operativi riproducibili |
 | [Ubuntu System Tools](https://github.com/gcomneno/ubuntu-system-tools) | [v0.3.0](https://github.com/gcomneno/ubuntu-system-tools/releases/tag/v0.3.0) | Fornisce utilità Linux safety-first per diagnostica, manutenzione controllata, trascrizione offline, analisi kernel e workflow storage evidence-driven su filesystem locali, Docker e DDEV. Le funzionalità storage qui descritte sono disponibili su `main` e non ancora rilasciate. | Tooling di sistema read-only-by-default, confini di autorità espliciti, classificazione storage conservativa, proposal di cleanup deterministici, mutazioni exact-target con rivalidazione e packaging Linux riproducibile |
-| [GiadaWare AI](https://github.com/gcomneno/giadaware-ai) | [v0.0.1](https://github.com/gcomneno/giadaware-ai/releases/tag/v0.0.1) | Infrastruttura sperimentale 0.x per capacità AI read-only indipendenti dal provider, con output tipizzati e backend sostituibili | Infrastruttura AI indipendente dal provider, output tipizzati, confini di validazione deterministici e backend sostituibili |
+| [GiadaWare AI](https://github.com/gcomneno/giadaware-ai) | [v0.0.1](https://github.com/gcomneno/giadaware-ai/releases/tag/v0.0.1) (Latest) · [v0.0.2 sperimentale](https://github.com/gcomneno/giadaware-ai/releases/tag/v0.0.2) | Infrastruttura sperimentale 0.x per capacità AI read-only indipendenti dal provider, con output tipizzati e backend sostituibili | Infrastruttura AI indipendente dal provider, output tipizzati, confini di validazione deterministici e backend sostituibili |
 | [GYTE AI Learning Pipeline](https://github.com/gcomneno/gyte-ai-learning-pipeline) | [v0.5.0](https://github.com/gcomneno/gyte-ai-learning-pipeline/releases/tag/v0.5.0) | Pipeline di contenuti riavviabili per acquisire, validare e trasferire materiale tra confini privati e pubblici | Validazione deterministica, workflow riavviabili, confini espliciti di privacy e handoff controllati verso servizi esterni |
 
 
@@ -88,7 +46,7 @@ Questi progetti rappresentano meglio il mio lavoro attuale tra progettazione bac
 
 **GiadaWare™** è il mio laboratorio personale per trasformare gli attriti ricorrenti in appunti, strumenti e progetti pubblici.
 
-La mia esperienza professionale precedente include PHP e Laravel; il lavoro pubblico attuale è concentrato su Python, Linux, automazione e ingegneria open source. Disponibile per ruoli da remoto e opportunità professionali.
+Disponibile per ruoli backend da remoto dall’Italia.
 
 > Ogni problema risolto una volta merita di diventare conoscenza. Se quella conoscenza è riutilizzabile, merita di diventare uno strumento. Se lo strumento è utile anche ad altri, merita di diventare open source.
 
@@ -220,7 +178,6 @@ Questi repository usano esperimenti software riproducibili per studiare struttur
 | Modellazione stocastica a stati finiti | [Lotto Digit Coverage Dynamics](https://github.com/gcomneno/lotto-digit-coverage-dynamics) | Modelli di Markov assorbenti esatti, verifica esaustiva del kernel, analisi dei segnali storici, contratti applicativi versionati e GUI di ricerca locale riproducibile |
 | Riconoscimento di sequenze | [OEIS Probe](https://github.com/gcomneno/oeis-probe) | Consultazione OEIS offline, ricerca normalizzata e cache SQLite |
 | Partizionamento deterministico | [Turbo-Bucketizer](https://github.com/gcomneno/turbo-bucketizer) | Partizionamento IPv4 ad alta entropia e allocazione deterministica |
-| Ricerca strutturale | [Integer Structural Search](https://github.com/gcomneno/integer-structural-search) | Ricerca limitata su rappresentazioni intere e vincoli |
 | Compressione di serie temporali | [Lasagna v2](https://github.com/gcomneno/lasagna-v2) | Codec predittivo versionato per serie temporali univariate; sul corpus sintetico congelato di 1.575 casi, V2 riduce del 19,97% la dimensione codificata rispetto a V1 dimezzando i metadati per segmento da 64 a 32 byte, con payload residuo invariato · [benchmark V2 v0.2.2](https://github.com/gcomneno/lasagna-v2/releases/tag/v0.2.2) · [release attuale v0.3.0](https://github.com/gcomneno/lasagna-v2/releases/tag/v0.3.0) · [DOI Zenodo](https://doi.org/10.5281/zenodo.23119692) |
 
 ## <code>04 · IMPARARE IN PUBBLICO</code>
@@ -229,15 +186,11 @@ Trasformo lo studio in percorsi documentati e riproducibili, senza presentare i 
 
 | Area | Repository | Focus attuale |
 | --- | --- | --- |
-| Analisi applicata di sequenze | [System Log Dynamics](https://github.com/gcomneno/system-log-dynamics) | Dimostratore riproducibile di Digit-Probe basato su normalizzazione privacy-safe dei journal Linux, evidenze deterministiche e confronto temporale |
 | Linux embedded | [Mini laboratorio Yocto/QEMU](https://github.com/gcomneno/yocto-qemu-mini-lab) | Build riproducibili di immagini, layer e recipe personalizzati, flussi BitBake e validazione del boot con QEMU |
-| DSP e SDR | [SDR Spectrum Lab](https://github.com/gcomneno/sdr-spectrum-lab) | Studio riproducibile di segnali sintetici, analisi I/Q offline, rilevamento spettrale e classificazione dei segnali; hardware RX-only ancora da qualificare |
 | Sviluppo software | [Corso Kleis di sviluppo software](https://github.com/gcomneno/kleis-corso-sviluppo-software) | Esercizi progressivi in C#/.NET, HTML, SQL e PHP, incluso un CRUD verificato con PDO/MySQL e interfaccia Bootstrap |
-| Fisica | [Studio della fisica](https://github.com/gcomneno/physics-study) | Lezioni originali e fact-checkate; prima lezione: [Does Light ACTUALLY Move?](https://github.com/gcomneno/physics-study/blob/main/lessons/does-light-actually-move/lesson-learned.md), dalle eclissi di Io alle prove della velocità finita della luce |
 | Sviluppo software | [Laboratorio OOP in C](https://github.com/gcomneno/oop-in-c-lab) | Layout degli oggetti, dispatch virtuale manuale, identità di tipo a runtime e downcast controllato |
 | Sviluppo software | [Laboratorio JavaScript](https://github.com/gcomneno/js-lab-didattico) | Pipeline middleware e pattern riutilizzabili in JavaScript e TypeScript, con test eseguibili |
 | Sviluppo software | [Laravel PostgreSQL Docker Baseline](https://github.com/gcomneno/laravel-postgres-docker-baseline) | Baseline riutilizzabile Laravel 13 + PHP 8.3 + PostgreSQL 17 con Docker Compose, confini runtime locali espliciti, healthcheck PostgreSQL e test eseguibile del contratto health |
-| Architettura backend | [GiadaWare Operations Execution Engine Lab](https://doi.org/10.5281/zenodo.23098075) | Laboratorio clean-room Laravel/PostgreSQL per un execution engine con transizioni di stato esplicite, versioni immutabili delle procedure, audit append-only atomico, controllo della concorrenza, idempotenza persistente, flussi evidence/review e scheduling deterministico |
 | Architettura di motori di gioco | [BoardLab](https://github.com/gcomneno/boardlab) | Architettura generica per motori di gioco ed esperimenti riproducibili di ricerca e IA, con Tre Sigilli come implementazione didattica Android: single-player offline, persistenza dello stato e test UI su emulatore |
 
 ## 🎮 PLAY & EXPLORE · BOARDLAB
@@ -274,6 +227,30 @@ Gioco deterministico sui viaggi nel tempo in cinque missioni, con versioni deskt
 
 ---
 
+<h2 align="center">La mia filosofia di sviluppo</h2>
+
+<p align="center">
+  <strong>L'AI è uno strumento. Comprendere è una responsabilità.</strong>
+</p>
+
+<p align="center">
+  Non è tra chi usa e chi non usa l'AI che passa il discrimine. È tra chi sa sfruttarla con competenza e spirito critico e chi si limita a delegare senza comprendere.
+</p>
+
+<p align="center">
+  L'intelligenza artificiale può accelerare il lavoro, suggerire soluzioni, individuare alternative e aiutarci ad affrontare problemi complessi. Ma non può sostituire la responsabilità di chi scrive, verifica, comprende e mantiene il software.
+</p>
+
+<p align="center">
+  Un programmatore non deve necessariamente fare tutto da solo. Deve sapere cosa sta facendo, perché lo sta facendo e assumersi la responsabilità del risultato.
+</p>
+
+<p align="center">
+  <strong>Gli strumenti cambiano. La competenza rimane.</strong>
+</p>
+
+---
+
 ## <code>05 · ULTIMI AGGIORNAMENTI</code>
 <!-- updates:start -->
 
@@ -294,7 +271,6 @@ Gioco deterministico sui viaggi nel tempo in cinque missioni, con versioni deskt
 - **2026-11-17** · `agnostic-shapes-core` · **Correzione:** [bind EXP-007 runner to published baseline](https://github.com/gcomneno/agnostic-shapes-core/commit/dc92da51aa19f9b1288fefa86a3de5c4559cbb03)
 - **2026-11-01** · `giadaware-ui-components` · **Documentazione:** [establish bounded profile and parser evaluation](https://github.com/gcomneno/giadaware-ui-components/commit/624e41d9c04d9d159ef993f3d08ef9b16ce86676)
 - **2026-11-01** · `giadaware-ui-components` · **Documentazione:** [define safe renderer architecture contract](https://github.com/gcomneno/giadaware-ui-components/commit/877b38bf9c734950c2239347d50da4f582cb4137)
-- **2026-10-23** · `sdr-spectrum-lab` · **Documentazione:** [prepare SDR laboratory for public study](https://github.com/gcomneno/sdr-spectrum-lab/commit/47e68a9fd04cedb0f954169c1fad43b395ac8a39)
 - **2026-10-21** · `lele-manager` · **Documentazione:** [finalize v1.13.0 changelog](https://github.com/gcomneno/lele-manager/commit/bc4f9a3c34641b66cf32f126c1aa31e4bb833893)
 - **2026-10-20** · `lele-manager` · **Release:** [LeLe Manager v1.13.0](https://github.com/gcomneno/lele-manager/releases/tag/v1.13.0)
 - **2026-10-20** · `lele-manager` · **Correzione:** [preserve ownership of delayed transfer routes](https://github.com/gcomneno/lele-manager/commit/6d867a3888814a71e30a9b1b8589b0d8bdff5366)
