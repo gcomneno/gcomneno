@@ -112,10 +112,6 @@ class RepositoryEligibilityPolicyTests(IsolatedApiTests):
             MODULE.ALLOWED_REPOSITORIES,
         )
         self.assertIn(
-            "gcomneno/craft-parts",
-            MODULE.ALLOWED_REPOSITORIES,
-        )
-        self.assertIn(
             "gcomneno/gyte-ai-learning-pipeline",
             MODULE.CURATED_REPOSITORIES,
         )
@@ -131,18 +127,6 @@ class RepositoryEligibilityPolicyTests(IsolatedApiTests):
             "gcomneno/semantic-mail-archivist",
             MODULE.CURATED_REPOSITORIES,
         )
-        self.assertIn(
-            "gcomneno/system-log-dynamics",
-            MODULE.CURATED_REPOSITORIES,
-        )
-        self.assertIn(
-            "gcomneno/bmaptool",
-            MODULE.UPSTREAM_WORK_REPOSITORIES,
-        )
-        self.assertIn(
-            "gcomneno/tree-sitter-bitbake",
-            MODULE.UPSTREAM_WORK_REPOSITORIES,
-        )
         self.assertNotIn(
             "gcomneno/gyte-study-tools",
             MODULE.ALLOWED_REPOSITORIES,
@@ -155,6 +139,22 @@ class RepositoryEligibilityPolicyTests(IsolatedApiTests):
             "gcomneno/unlisted-public-repository",
             MODULE.ALLOWED_REPOSITORIES,
         )
+
+    def test_deleted_repositories_are_excluded(self) -> None:
+        for slug in (
+            "integer-structural-search",
+            "system-log-dynamics",
+            "sdr-spectrum-lab",
+            "physics-study",
+            "bmaptool",
+            "tree-sitter-bitbake",
+            "craft-parts",
+            "craft-application",
+            "craft-providers",
+            "craft-cli",
+        ):
+            with self.subTest(slug=slug):
+                self.assertNotIn(f"gcomneno/{slug}", MODULE.ALLOWED_REPOSITORIES)
 
     def test_discovery_skips_unlisted_public_repositories(self) -> None:
         payload = [
