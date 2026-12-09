@@ -165,12 +165,14 @@ def replace_release_cell(
             f"{repository}, found {len(matches)}."
         )
 
+    match = matches[0]
+    # The first item is generated; editorial notes after the separator are not.
+    previous_official, separator, editorial_note = match.group("cell").partition(" · ")
     cell = render_release_cell(release)
-    return pattern.sub(
-        lambda match: f"{match.group('prefix')}{cell}{match.group('suffix')}",
-        readme,
-        count=1,
-    )
+    if release is not None and previous_official.endswith(" (Latest)"):
+        cell += " (Latest)"
+    cell += separator + editorial_note
+    return readme[:match.start("cell")] + cell + readme[match.end("cell"):]
 
 
 def build_updated_readmes(

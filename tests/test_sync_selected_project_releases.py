@@ -380,6 +380,23 @@ class ReleaseRenderingTests(unittest.TestCase):
     def test_no_release_renders_dash(self) -> None:
         self.assertEqual(MODULE.render_release_cell(None), "—")
 
+    def test_preserves_bilingual_editorial_notes_when_official_release_changes(self) -> None:
+        repo = "giadaware-ai"
+        repo_url = "https://github.com/gcomneno/giadaware-ai"
+        for label in ("experimental", "sperimentale"):
+            with self.subTest(label=label):
+                note = f"[v0.0.2 {label}]({repo_url}/releases/tag/v0.0.2)"
+                old = f"| [GiadaWare AI]({repo_url}) | [v0.0.1]({repo_url}/releases/tag/v0.0.1) (Latest) · {note} | Context |"
+                release = MODULE.OfficialRelease("v0.0.3", f"{repo_url}/releases/tag/v0.0.3")
+                self.assertEqual(
+                    MODULE.replace_release_cell(old, repo, release, source=label),
+                    old.replace("v0.0.1", "v0.0.3"),
+                )
+                self.assertEqual(
+                    MODULE.replace_release_cell(old, repo, None, source=label),
+                    f"| [GiadaWare AI]({repo_url}) | — · {note} | Context |",
+                )
+
     def test_replaces_only_release_cell(self) -> None:
         original = (
             "| [Example](https://github.com/gcomneno/example) | old | "
