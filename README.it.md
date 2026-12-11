@@ -256,14 +256,17 @@ Gioco deterministico sui viaggi nel tempo in cinque missioni, con versioni deskt
 ## <code>05 · ULTIMI AGGIORNAMENTI</code>
 <!-- updates:start -->
 
+- **2026-12-11** · `cashflow-studio` · **Release:** [CashFlow Studio — KISS Edition 0.3](https://github.com/gcomneno/cashflow-studio/releases/tag/v0.3.0)
+- **2026-12-11** · `cashflow-studio` · **Documentazione:** [prepare MIT-licensed public release](https://github.com/gcomneno/cashflow-studio/commit/b38931c7c1d63d13d34de6d2ab8c14a15454cff4)
+- **2026-12-11** · `cashflow-studio` · **Funzionalità:** [consolidate KISS Edition 0.3](https://github.com/gcomneno/cashflow-studio/commit/7eea833e1293568e7a37087be058af409e8b4ebf)
 - **2026-12-06** · `atelier-kit` · **Correzione:** [enforce owned process lifecycle on Linux (#382)](https://github.com/gcomneno/atelier-kit/commit/04f3bc2aaf44569817845884769c1a164e8da3e3)
-- **2026-12-05** · `atelier-kit` · **Funzionalità:** [establish common Node 24 LTS baseline (SEC-NODE24) (#379)](https://github.com/gcomneno/atelier-kit/commit/14687ed3255ec9c401b4169930e4cc1bbe871e00)
-- **2026-12-04** · `atelier-kit` · **Correzione:** [remediate compatible toolchain dependencies (#378)](https://github.com/gcomneno/atelier-kit/commit/c2781a31246e116d7663ee1609939fe9cc492604)
-- **2026-12-03** · `boardlab` · **Funzionalità:** [make Mission 003 playable in 3D (#144)](https://github.com/gcomneno/boardlab/commit/c2e211a772816ef7166a4a08b5cc86c546f46741)
 
 <details>
 <summary>Altri aggiornamenti recenti e significativi</summary>
 
+- **2026-12-05** · `atelier-kit` · **Funzionalità:** [establish common Node 24 LTS baseline (SEC-NODE24) (#379)](https://github.com/gcomneno/atelier-kit/commit/14687ed3255ec9c401b4169930e4cc1bbe871e00)
+- **2026-12-04** · `atelier-kit` · **Correzione:** [remediate compatible toolchain dependencies (#378)](https://github.com/gcomneno/atelier-kit/commit/c2781a31246e116d7663ee1609939fe9cc492604)
+- **2026-12-03** · `boardlab` · **Funzionalità:** [make Mission 003 playable in 3D (#144)](https://github.com/gcomneno/boardlab/commit/c2e211a772816ef7166a4a08b5cc86c546f46741)
 - **2026-12-02** · `boardlab` · **Funzionalità:** [make Mission 002 playable in 3D (#143)](https://github.com/gcomneno/boardlab/commit/73e2ee164676998dcf57aa6fc5ca172d97bba30c)
 - **2026-12-02** · `boardlab` · **Funzionalità:** [scale 3D viewport and measure frame times (#142)](https://github.com/gcomneno/boardlab/commit/49752d480fbb5195b3fa44c9ac294238783a0ce0)
 - **2026-11-18** · `agnostic-shapes-core` · **Sviluppo:** [research(ste): qualify EXP-007 independent counterexample adjudication](https://github.com/gcomneno/agnostic-shapes-core/commit/44dab6fb78a05eeced0a3693a37cd07b978c09bd)
@@ -277,11 +280,8 @@ Gioco deterministico sui viaggi nel tempo in cinque missioni, con versioni deskt
 - **2026-10-19** · `giadaware-ai` · **Release:** [GiadaWare AI 0.0.2](https://github.com/gcomneno/giadaware-ai/releases/tag/v0.0.2)
 - **2026-10-08** · `giadaware-ai` · **Sviluppo:** [research: qualify structured output semantics](https://github.com/gcomneno/giadaware-ai/commit/1c7429cbb20a257294bec7888349f9d164a21c2f)
 - **2026-10-07** · `ubuntu-system-tools` · **Documentazione:** [document storage safety workflow](https://github.com/gcomneno/ubuntu-system-tools/commit/8e6b80c6b881d3c66c2c2cc99b0ea760e663b5fc)
-- **2026-10-07** · `ubuntu-system-tools` · **Funzionalità:** [add Docker cleanup proposal manifest](https://github.com/gcomneno/ubuntu-system-tools/commit/289d79a514bd4cb46b71064253891be8b71ecbbe)
-- **2026-10-07** · `ubuntu-system-tools` · **Funzionalità:** [add exact-target Docker storage cleanup](https://github.com/gcomneno/ubuntu-system-tools/commit/d4f659b79da4a70d25430dfde441016eaf6cc117)
-- **2026-10-07** · `giadaware-ui-components` · **Documentazione:** [add current component map](https://github.com/gcomneno/giadaware-ui-components/commit/614afbe03b7fa4bb181d502ba8916d257b107060)
 
-_Sono mostrati fino a 20 aggiornamenti significativi selezionati; 1224 aggiornamenti aggiuntivi non visualizzati._
+_Sono mostrati fino a 20 aggiornamenti significativi selezionati; 1230 aggiornamenti aggiuntivi non visualizzati._
 
 </details>
 
