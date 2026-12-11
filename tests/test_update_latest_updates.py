@@ -108,6 +108,10 @@ class RepositoryEligibilityPolicyTests(IsolatedApiTests):
             MODULE.ALLOWED_REPOSITORIES,
         )
         self.assertIn(
+            "gcomneno/cashflow-studio",
+            MODULE.ALLOWED_REPOSITORIES,
+        )
+        self.assertIn(
             "gcomneno/vscode-bitbake",
             MODULE.ALLOWED_REPOSITORIES,
         )

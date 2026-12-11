@@ -362,6 +362,24 @@ early learning-lab maturity. The contribution role of the public Comunica
 fork also remains subject to maintainer confirmation. Neither repository
 is promoted to the public profile by this governance record.
 
+## 2026-12-11 — CashFlow Studio public product promotion
+
+CashFlow Studio is an experimental local-first personal cash flow
+simulator distributed as a standalone offline HTML application.
+
+Its first public MIT-licensed release is KISS Edition v0.3.0.
+The application has 23 passing automated engine tests and a
+reproducible standalone build.
+
+| Repository | Category | Lifecycle | Visibility | Decision |
+| --- | --- | --- | --- | --- |
+| `cashflow-studio` | Products & Utilities | ACTIVE | public | PROMOTE |
+
+Public evidence: [GitHub v0.3.0](https://github.com/gcomneno/cashflow-studio/releases/tag/v0.3.0).
+
+This promotion adds a current portfolio entry without rewriting
+the historical baseline inventory or its counts.
+
 # Presentation policy
 
 The profile README should remain selective. It should emphasize, in order:

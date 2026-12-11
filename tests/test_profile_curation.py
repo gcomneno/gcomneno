@@ -31,6 +31,7 @@ FEATURED_LINK_LABELS = {
 
 SELECTED_PROJECTS = (
     "atelier-kit",
+    "cashflow-studio",
     "smart-file-organizer",
     "lele-manager",
     "giadaware-ui-components",

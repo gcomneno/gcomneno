@@ -36,6 +36,7 @@ class SelectedRepositoryContractTests(unittest.TestCase):
             MODULE.SELECTED_REPOSITORIES,
             (
                 "atelier-kit",
+                "cashflow-studio",
                 "smart-file-organizer",
                 "lele-manager",
                 "giadaware-ui-components",

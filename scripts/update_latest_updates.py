@@ -36,6 +36,7 @@ PROFILE_REPO = f"{OWNER_LOGIN}/{OWNER_LOGIN}"
 CURATED_REPOSITORIES = frozenset(
     {
         f"{OWNER_LOGIN}/atelier-kit",
+        f"{OWNER_LOGIN}/cashflow-studio",
         f"{OWNER_LOGIN}/smart-file-organizer",
         f"{OWNER_LOGIN}/lele-manager",
         f"{OWNER_LOGIN}/giadaware-ui-components",
