@@ -23,7 +23,7 @@
 
 - **Atelier-Kit** · Un kit per siti vetrina. Con Studio aggiorni foto e testi; con le Signal Clouds scegli quali domande mostrare nella scheda di un prodotto per preparare un messaggio WhatsApp più utile. [Codice sorgente](https://github.com/gcomneno/atelier-kit) · [Esempio per orafi](https://lume-di-forgia-atelier-kit.light-lark-5639.chatgpt.site/) (laboratorio immaginario; non parte alcun messaggio).
 - **LeLe Manager** · Ritrova la procedura che vale ancora senza andare a cercarla nelle vecchie chat. [Scarica la versione pubblica](https://github.com/gcomneno/lele-manager/releases/tag/v1.13.0).
-- **BoardLab** · Giochi originali ed esperimenti con regole deterministiche. [Gioca a Tre Sigilli nel browser](https://gcomneno.github.io/boardlab/tre-sigilli/).
+- **BoardLab** · Giochi originali ed esperimenti con regole deterministiche. [Gioca a Tre Sigilli nel browser](https://gcomneno.itch.io/tre-sigilli).
 
 ### Backend e open source in pratica
 
@@ -201,9 +201,9 @@ BoardLab raccoglie giochi originali ed esperimenti su regole deterministiche, ge
 
 ### 🎲 Tre Sigilli
 
-Gioco strategico gratuito su scacchiera 4×4, giocabile nel browser contro il computer o un altro giocatore.
+Gioco gratuito di strategia e controllo del territorio nel browser. Gioca sulla scacchiera classica 4×4 o sperimenta le varianti 5×5 e 6×6. Sfida il computer, affronta un amico in locale oppure osserva due IA confrontarsi.
 
-[Gioca online](https://gcomneno.github.io/boardlab/tre-sigilli/) · [Release gratuita 0.1.0](https://github.com/gcomneno/boardlab/releases/tag/tre-sigilli-free-v0.1.0)
+[Gioca online](https://gcomneno.itch.io/tre-sigilli) · [Release web 0.2.0](https://github.com/gcomneno/boardlab/releases/tag/tre-sigilli-web-v0.2.0)
 
 ### ⚽ Dado Goal!
 
