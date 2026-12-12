@@ -207,21 +207,21 @@ A free territory-control strategy game for the browser. Play on the classic 4×4
 
 ### ⚽ Dado Goal!
 
-A football dice game with independently released single-player and online multiplayer editions.
+A football dice game featuring single-player matches, online multiplayer and cup competitions.
 
-[Play in your browser](https://gcomneno.itch.io/dado-goal) · [Single-player 1.1.1](https://github.com/gcomneno/boardlab/releases/tag/dado-goal-single-v1.1.1) · [Multiplayer 1.0.1](https://github.com/gcomneno/boardlab/releases/tag/dado-goal-multiplayer-v1.0.1) · [Online multiplayer](https://dado-goal-multiplayer.giancarlo-cicellyn.workers.dev/multiplayer.html)
+[Play in your browser](https://gcomneno.itch.io/dado-goal) · [Single-player 1.1.1](https://github.com/gcomneno/boardlab/releases/tag/dado-goal-single-v1.1.1) · [Multiplayer 1.0.1](https://github.com/gcomneno/boardlab/releases/tag/dado-goal-multiplayer-v1.0.1) · [Online multiplayer](https://dado-goal-multiplayer.giancarlo-cicellyn.workers.dev/multiplayer.html) · [Dado GOAL! Cup](https://github.com/gcomneno/boardlab/releases/tag/dado-goal-cup-2026-11-18)
 
 ### 🐦 L'Arca di Darwin
 
-A free Italian-language educational puzzle about ecology, biodiversity and environmental decisions.
+A free educational puzzle in Italian about ecology, biodiversity and environmental decisions. Complete six missions and enter the offline arcade Hall of Fame, with daily and all-time leaderboards.
 
-[Play online](https://gcomneno.itch.io/larca-di-darwin) · [Release 1.0.0](https://github.com/gcomneno/boardlab/releases/tag/arca-di-darwin-v1.0.0)
+[Play online](https://gcomneno.itch.io/larca-di-darwin) · [Arcade Edition 1.1.0](https://github.com/gcomneno/boardlab/releases/tag/arca-di-darwin-v1.1.0)
 
 ### ⏳ ChronoOops!
 
 A deterministic time-travel game with five missions, all playable in 3D. The 3D desktop package is available for Linux x86-64 and verified on Ubuntu 24.04.
 
-[Download ChronoOops! 3D v1.4.0](https://github.com/gcomneno/boardlab/releases/tag/chrono-oops-v1.4.0)
+[Game page](https://gcomneno.itch.io/chrono-ops) · [Download ChronoOops! 3D v1.4.0](https://github.com/gcomneno/boardlab/releases/tag/chrono-oops-v1.4.0)
 
 **Engineering perspective:** explicit state transitions, deterministic behavior, testability and game-engine design.
 
