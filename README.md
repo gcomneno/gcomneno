@@ -23,7 +23,7 @@
 
 - **Atelier-Kit** · A storefront kit. Update photos and copy in Studio; use Signal Clouds to ask a few questions on a product page and prepare a more useful WhatsApp message. [Source code](https://github.com/gcomneno/atelier-kit) · [Jeweler showcase example](https://lume-di-forgia-atelier-kit.light-lark-5639.chatgpt.site/) (fictional workshop; no message is sent).
 - **LeLe Manager** · Find the procedure that still applies without digging through old chats. [Download the public release](https://github.com/gcomneno/lele-manager/releases/tag/v1.13.0).
-- **BoardLab** · Original games and experiments in deterministic rules. [Play Tre Sigilli in your browser](https://gcomneno.github.io/boardlab/tre-sigilli/).
+- **BoardLab** · Original games and experiments in deterministic rules. [Play Tre Sigilli in your browser](https://gcomneno.itch.io/tre-sigilli).
 
 ### Backend and open source in practice
 
@@ -201,9 +201,9 @@ BoardLab brings together original games and experiments in deterministic rules, 
 
 ### 🎲 Tre Sigilli
 
-A free browser-based strategy game on a 4×4 board, playable against the computer or another player.
+A free territory-control strategy game for the browser. Play on the classic 4×4 board or experiment with 5×5 and 6×6 boards. Challenge the computer, play a friend locally or watch two AI opponents compete.
 
-[Play online](https://gcomneno.github.io/boardlab/tre-sigilli/) · [Free release 0.1.0](https://github.com/gcomneno/boardlab/releases/tag/tre-sigilli-free-v0.1.0)
+[Play online](https://gcomneno.itch.io/tre-sigilli) · [Web release 0.2.0](https://github.com/gcomneno/boardlab/releases/tag/tre-sigilli-web-v0.2.0)
 
 ### ⚽ Dado Goal!
 
