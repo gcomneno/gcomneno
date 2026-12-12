@@ -281,7 +281,7 @@ Gioco deterministico sui viaggi nel tempo in cinque missioni, con versioni deskt
 - **2026-10-08** · `giadaware-ai` · **Sviluppo:** [research: qualify structured output semantics](https://github.com/gcomneno/giadaware-ai/commit/1c7429cbb20a257294bec7888349f9d164a21c2f)
 - **2026-10-07** · `ubuntu-system-tools` · **Documentazione:** [document storage safety workflow](https://github.com/gcomneno/ubuntu-system-tools/commit/8e6b80c6b881d3c66c2c2cc99b0ea760e663b5fc)
 
-_Sono mostrati fino a 20 aggiornamenti significativi selezionati; 1230 aggiornamenti aggiuntivi non visualizzati._
+_Sono mostrati fino a 20 aggiornamenti significativi selezionati; 1217 aggiornamenti aggiuntivi non visualizzati._
 
 </details>
 
