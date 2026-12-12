@@ -219,9 +219,9 @@ A free Italian-language educational puzzle about ecology, biodiversity and envir
 
 ### ⏳ ChronoOops!
 
-A five-mission deterministic time-travel game, with C11 terminal and SDL2 graphical editions for desktop systems.
+A deterministic time-travel game with five missions, all playable in 3D. The 3D desktop package is available for Linux x86-64 and verified on Ubuntu 24.04.
 
-[Download release 1.2.0](https://github.com/gcomneno/boardlab/releases/tag/chrono-oops-v1.2.0)
+[Download ChronoOops! 3D v1.4.0](https://github.com/gcomneno/boardlab/releases/tag/chrono-oops-v1.4.0)
 
 **Engineering perspective:** explicit state transitions, deterministic behavior, testability and game-engine design.
 
