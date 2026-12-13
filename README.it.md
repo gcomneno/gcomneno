@@ -256,14 +256,16 @@ Gioco deterministico sui viaggi nel tempo in cinque missioni, con versioni deskt
 ## <code>05 · ULTIMI AGGIORNAMENTI</code>
 <!-- updates:start -->
 
+- **2026-12-13** · `giadaware-ui-components` · **Documentazione:** [document review and release boundaries (#86)](https://github.com/gcomneno/giadaware-ui-components/commit/abb6a601a20ad9349c787bcb6b3136d9f434842c)
+- **2026-12-13** · `smart-file-organizer` · **Documentazione:** [document review and release boundaries (#109)](https://github.com/gcomneno/smart-file-organizer/commit/f7f792b5127253380878c86e951bfe57ccf820e4)
 - **2026-12-12** · `boardlab` · **Release:** [L'Arca di Darwin 1.1.0 — Arcade Edition](https://github.com/gcomneno/boardlab/releases/tag/arca-di-darwin-v1.1.0)
 - **2026-12-12** · `boardlab` · **Release:** [ChronoOops! 3D v1.4.0](https://github.com/gcomneno/boardlab/releases/tag/chrono-oops-v1.4.0)
-- **2026-12-12** · `boardlab` · **Funzionalità:** [add offline arcade Hall of Fame and campaign replay (#154)](https://github.com/gcomneno/boardlab/commit/0179d9764f0c0cbd06f1ce3d330307f45bd034d5)
-- **2026-12-12** · `lele-manager` · **Funzionalità:** [prioritize authoring content and search results (#281)](https://github.com/gcomneno/lele-manager/commit/157a79865e09b88cc1c12d4149799df2593318e0)
 
 <details>
 <summary>Altri aggiornamenti recenti e significativi</summary>
 
+- **2026-12-12** · `boardlab` · **Funzionalità:** [add offline arcade Hall of Fame and campaign replay (#154)](https://github.com/gcomneno/boardlab/commit/0179d9764f0c0cbd06f1ce3d330307f45bd034d5)
+- **2026-12-12** · `lele-manager` · **Funzionalità:** [prioritize authoring content and search results (#281)](https://github.com/gcomneno/lele-manager/commit/157a79865e09b88cc1c12d4149799df2593318e0)
 - **2026-12-11** · `cashflow-studio` · **Release:** [CashFlow Studio — KISS Edition 0.3](https://github.com/gcomneno/cashflow-studio/releases/tag/v0.3.0)
 - **2026-12-11** · `cashflow-studio` · **Documentazione:** [prepare MIT-licensed public release](https://github.com/gcomneno/cashflow-studio/commit/b38931c7c1d63d13d34de6d2ab8c14a15454cff4)
 - **2026-12-11** · `cashflow-studio` · **Funzionalità:** [consolidate KISS Edition 0.3](https://github.com/gcomneno/cashflow-studio/commit/7eea833e1293568e7a37087be058af409e8b4ebf)
@@ -278,10 +280,8 @@ Gioco deterministico sui viaggi nel tempo in cinque missioni, con versioni deskt
 - **2026-10-21** · `lele-manager` · **Documentazione:** [finalize v1.13.0 changelog](https://github.com/gcomneno/lele-manager/commit/bc4f9a3c34641b66cf32f126c1aa31e4bb833893)
 - **2026-10-20** · `lele-manager` · **Release:** [LeLe Manager v1.13.0](https://github.com/gcomneno/lele-manager/releases/tag/v1.13.0)
 - **2026-10-19** · `giadaware-ai` · **Release:** [GiadaWare AI 0.0.2](https://github.com/gcomneno/giadaware-ai/releases/tag/v0.0.2)
-- **2026-10-08** · `giadaware-ai` · **Sviluppo:** [research: qualify structured output semantics](https://github.com/gcomneno/giadaware-ai/commit/1c7429cbb20a257294bec7888349f9d164a21c2f)
-- **2026-10-07** · `ubuntu-system-tools` · **Documentazione:** [document storage safety workflow](https://github.com/gcomneno/ubuntu-system-tools/commit/8e6b80c6b881d3c66c2c2cc99b0ea760e663b5fc)
 
-_Sono mostrati fino a 20 aggiornamenti significativi selezionati; 1229 aggiornamenti aggiuntivi non visualizzati._
+_Sono mostrati fino a 20 aggiornamenti significativi selezionati; 1231 aggiornamenti aggiuntivi non visualizzati._
 
 </details>
 
