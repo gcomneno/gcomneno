@@ -50,7 +50,6 @@ CURATED_REPOSITORIES = frozenset(
         f"{OWNER_LOGIN}/oeis-probe",
         f"{OWNER_LOGIN}/midas",
         f"{OWNER_LOGIN}/turbo-bucketizer",
-        f"{OWNER_LOGIN}/lasagna-v2",
         f"{OWNER_LOGIN}/yocto-qemu-mini-lab",
         f"{OWNER_LOGIN}/kleis-corso-sviluppo-software",
         f"{OWNER_LOGIN}/oop-in-c-lab",

@@ -180,7 +180,6 @@ Questi repository usano esperimenti software riproducibili per studiare struttur
 | Modellazione stocastica a stati finiti | [Lotto Digit Coverage Dynamics](https://github.com/gcomneno/lotto-digit-coverage-dynamics) | Modelli di Markov assorbenti esatti, verifica esaustiva del kernel, analisi dei segnali storici, contratti applicativi versionati e GUI di ricerca locale riproducibile |
 | Riconoscimento di sequenze | [OEIS Probe](https://github.com/gcomneno/oeis-probe) | Consultazione OEIS offline, ricerca normalizzata e cache SQLite |
 | Partizionamento deterministico | [Turbo-Bucketizer](https://github.com/gcomneno/turbo-bucketizer) | Partizionamento IPv4 ad alta entropia e allocazione deterministica |
-| Compressione di serie temporali | [Lasagna v2](https://github.com/gcomneno/lasagna-v2) | Codec predittivo versionato per serie temporali univariate; sul corpus sintetico congelato di 1.575 casi, V2 riduce del 19,97% la dimensione codificata rispetto a V1 dimezzando i metadati per segmento da 64 a 32 byte, con payload residuo invariato · [benchmark V2 v0.2.2](https://github.com/gcomneno/lasagna-v2/releases/tag/v0.2.2) · [release attuale v0.3.0](https://github.com/gcomneno/lasagna-v2/releases/tag/v0.3.0) · [DOI Zenodo](https://doi.org/10.5281/zenodo.23119692) |
 
 ## <code>04 · IMPARARE IN PUBBLICO</code>
 

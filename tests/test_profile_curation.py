@@ -51,7 +51,6 @@ PRIMARY_RESEARCH = (
 
 SECONDARY_RESEARCH = (
     "turbo-bucketizer",
-    "lasagna-v2",
 )
 
 LEARNING = (
@@ -88,6 +87,7 @@ LEGACY_GYTE_STUDY_TOOLS_URL = "https://github.com/gcomneno/gyte-study-tools"
 FORBIDDEN_PROFILE_LINKS = (
     "https://github.com/gcomneno/reference-engine",
     "https://github.com/gcomneno/cyse-lab",
+    "https://github.com/gcomneno/lasagna-v2",
     "https://github.com/gcomneno/semantic-mail-archivist",
     "https://github.com/gcomneno/grocery-deal-intelligence",
     "https://github.com/gcomneno/testflinger",
