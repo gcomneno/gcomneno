@@ -256,19 +256,20 @@ A deterministic time-travel game with five missions, all playable in 3D. The 3D 
 ## <code>05 · LATEST UPDATES</code>
 <!-- updates:start -->
 
-- **2026-12-11** · `cashflow-studio` · **Release:** [CashFlow Studio — KISS Edition 0.3](https://github.com/gcomneno/cashflow-studio/releases/tag/v0.3.0)
-- **2026-12-11** · `cashflow-studio` · **Docs:** [prepare MIT-licensed public release](https://github.com/gcomneno/cashflow-studio/commit/b38931c7c1d63d13d34de6d2ab8c14a15454cff4)
-- **2026-12-11** · `cashflow-studio` · **Feature:** [consolidate KISS Edition 0.3](https://github.com/gcomneno/cashflow-studio/commit/7eea833e1293568e7a37087be058af409e8b4ebf)
-- **2026-12-06** · `atelier-kit` · **Fix:** [enforce owned process lifecycle on Linux (#382)](https://github.com/gcomneno/atelier-kit/commit/04f3bc2aaf44569817845884769c1a164e8da3e3)
+- **2026-12-12** · `boardlab` · **Release:** [L'Arca di Darwin 1.1.0 — Arcade Edition](https://github.com/gcomneno/boardlab/releases/tag/arca-di-darwin-v1.1.0)
+- **2026-12-12** · `boardlab` · **Release:** [ChronoOops! 3D v1.4.0](https://github.com/gcomneno/boardlab/releases/tag/chrono-oops-v1.4.0)
+- **2026-12-12** · `boardlab` · **Feature:** [add offline arcade Hall of Fame and campaign replay (#154)](https://github.com/gcomneno/boardlab/commit/0179d9764f0c0cbd06f1ce3d330307f45bd034d5)
+- **2026-12-12** · `lele-manager` · **Feature:** [prioritize authoring content and search results (#281)](https://github.com/gcomneno/lele-manager/commit/157a79865e09b88cc1c12d4149799df2593318e0)
 
 <details>
 <summary>More recent meaningful updates</summary>
 
+- **2026-12-11** · `cashflow-studio` · **Release:** [CashFlow Studio — KISS Edition 0.3](https://github.com/gcomneno/cashflow-studio/releases/tag/v0.3.0)
+- **2026-12-11** · `cashflow-studio` · **Docs:** [prepare MIT-licensed public release](https://github.com/gcomneno/cashflow-studio/commit/b38931c7c1d63d13d34de6d2ab8c14a15454cff4)
+- **2026-12-11** · `cashflow-studio` · **Feature:** [consolidate KISS Edition 0.3](https://github.com/gcomneno/cashflow-studio/commit/7eea833e1293568e7a37087be058af409e8b4ebf)
+- **2026-12-06** · `atelier-kit` · **Fix:** [enforce owned process lifecycle on Linux (#382)](https://github.com/gcomneno/atelier-kit/commit/04f3bc2aaf44569817845884769c1a164e8da3e3)
 - **2026-12-05** · `atelier-kit` · **Feature:** [establish common Node 24 LTS baseline (SEC-NODE24) (#379)](https://github.com/gcomneno/atelier-kit/commit/14687ed3255ec9c401b4169930e4cc1bbe871e00)
 - **2026-12-04** · `atelier-kit` · **Fix:** [remediate compatible toolchain dependencies (#378)](https://github.com/gcomneno/atelier-kit/commit/c2781a31246e116d7663ee1609939fe9cc492604)
-- **2026-12-03** · `boardlab` · **Feature:** [make Mission 003 playable in 3D (#144)](https://github.com/gcomneno/boardlab/commit/c2e211a772816ef7166a4a08b5cc86c546f46741)
-- **2026-12-02** · `boardlab` · **Feature:** [make Mission 002 playable in 3D (#143)](https://github.com/gcomneno/boardlab/commit/73e2ee164676998dcf57aa6fc5ca172d97bba30c)
-- **2026-12-02** · `boardlab` · **Feature:** [scale 3D viewport and measure frame times (#142)](https://github.com/gcomneno/boardlab/commit/49752d480fbb5195b3fa44c9ac294238783a0ce0)
 - **2026-11-18** · `agnostic-shapes-core` · **Development:** [research(ste): qualify EXP-007 independent counterexample adjudication](https://github.com/gcomneno/agnostic-shapes-core/commit/44dab6fb78a05eeced0a3693a37cd07b978c09bd)
 - **2026-11-17** · `agnostic-shapes-core` · **Development:** [research(ste): evaluate EXP-007 aggregate acceptance](https://github.com/gcomneno/agnostic-shapes-core/commit/c66f40b023721fa0601f7b926d8cc27019ac833f)
 - **2026-11-17** · `agnostic-shapes-core` · **Fix:** [bind EXP-007 runner to published baseline](https://github.com/gcomneno/agnostic-shapes-core/commit/dc92da51aa19f9b1288fefa86a3de5c4559cbb03)
@@ -276,12 +277,11 @@ A deterministic time-travel game with five missions, all playable in 3D. The 3D 
 - **2026-11-01** · `giadaware-ui-components` · **Docs:** [define safe renderer architecture contract](https://github.com/gcomneno/giadaware-ui-components/commit/877b38bf9c734950c2239347d50da4f582cb4137)
 - **2026-10-21** · `lele-manager` · **Docs:** [finalize v1.13.0 changelog](https://github.com/gcomneno/lele-manager/commit/bc4f9a3c34641b66cf32f126c1aa31e4bb833893)
 - **2026-10-20** · `lele-manager` · **Release:** [LeLe Manager v1.13.0](https://github.com/gcomneno/lele-manager/releases/tag/v1.13.0)
-- **2026-10-20** · `lele-manager` · **Fix:** [preserve ownership of delayed transfer routes](https://github.com/gcomneno/lele-manager/commit/6d867a3888814a71e30a9b1b8589b0d8bdff5366)
 - **2026-10-19** · `giadaware-ai` · **Release:** [GiadaWare AI 0.0.2](https://github.com/gcomneno/giadaware-ai/releases/tag/v0.0.2)
 - **2026-10-08** · `giadaware-ai` · **Development:** [research: qualify structured output semantics](https://github.com/gcomneno/giadaware-ai/commit/1c7429cbb20a257294bec7888349f9d164a21c2f)
 - **2026-10-07** · `ubuntu-system-tools` · **Docs:** [document storage safety workflow](https://github.com/gcomneno/ubuntu-system-tools/commit/8e6b80c6b881d3c66c2c2cc99b0ea760e663b5fc)
 
-_Showing up to 20 selected meaningful updates; 1217 additional update(s) not displayed._
+_Showing up to 20 selected meaningful updates; 1228 additional update(s) not displayed._
 
 </details>
 
