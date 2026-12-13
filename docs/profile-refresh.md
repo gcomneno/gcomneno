@@ -1,13 +1,9 @@
 # Scheduled profile refresh
 
-The workflow checks the profile every four hours and still supports manual runs on main. Pull requests run the generator test suite with read-only permissions. On main, the generation job also runs both generators before handing the two README files to a separate publishing job. No change produces no artifact, commit or pull request.
+The workflow checks the profile every four hours and still supports manual runs on main. Pull requests run the generator test suite with read-only permissions. On main, the generation job also runs both generators before handing the two README files to a separate proposal job. No change produces no artifact, commit or branch.
 
-Only the proposal job can write. It pushes to a new automation/profile-refresh-* branch and opens a PR, never pushes to main, and never approves or merges its own PR. Existing open refresh PRs and snapshots generated against stale main are skipped. README-only merges do not retrigger generation. If a refresh PR remains open long enough to become stale, review or close it before the next refresh.
+Only the proposal job can write. It pushes to an automation/profile-refresh-* branch, never to main. It has read-only access to pull requests, so it cannot create, approve or merge them. Open the comparison link in the Actions run summary, review the bilingual diff, then open a PR and check its CI before merging. Existing open refresh PRs, stale bases and repeated runs for the same base do not create extra branches. README-only merges do not retrigger generation.
 
-## Repository prerequisites
+Keep main protected: changes go through a PR, with no administrator or workflow-token bypass. Leave the repository setting that lets GitHub Actions create and approve pull requests off. No personal access token or app credential is needed.
 
-- Require a pull request before merging into main, with no bypass for the workflow token. Keep the usual maintainer review path.
-- In this repository only, allow GitHub Actions to create pull requests using GITHUB_TOKEN if the setting is off. GitHub may require an explicit workflow-run approval for checks on a token-created PR; approve the check from GitHub after inspecting its origin. Do not introduce a PAT or auto-approve.
-- Before enabling the new path, verify the targeted branch protection and the Actions setting. After rollout, verify a no-change run and one real refresh PR; inspect its README-only diff and verify a README-only merge does not restart generation.
-
-Generator failure or an unexpected file change prevents publishing. If PR creation fails after a branch was pushed, diagnose the access error before retrying or cleaning up the branch. Neither case alters main.
+After rollout, verify a no-change run and one real refresh branch; inspect its README-only diff and verify a README-only merge does not restart generation. Generator failure or unexpected tracked file changes must prevent publishing.
