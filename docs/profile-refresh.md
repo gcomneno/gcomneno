@@ -1,6 +1,6 @@
 # Scheduled profile refresh
 
-The workflow checks the profile every four hours and still supports manual runs on main. Pull requests run the generator test suite with read-only permissions. On main, the generation job also runs both generators before handing the two README files to a separate proposal job. No change produces no artifact, commit or branch.
+The workflow checks the profile every four hours and still supports manual runs on main. Every pull request targeting `main`, including documentation-only changes, runs the read-only `generate` check. Wait for that check before merging. The PR workflow does not run generators that need secrets or create a review branch. On main, the generation job also runs both generators before handing the two README files to a separate proposal job. No change produces no artifact, commit or branch.
 
 Only the proposal job can write. It pushes to an automation/profile-refresh-* branch, never to main. It has read-only access to pull requests, so it cannot create, approve or merge them. Open the comparison link in the Actions run summary, review the bilingual diff, then open a PR and check its CI before merging. Existing open refresh PRs, stale bases and repeated runs for the same base do not create extra branches. README-only merges do not retrigger generation.
 
