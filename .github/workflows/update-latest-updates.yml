@@ -25,21 +25,6 @@ on:
   pull_request:
     branches:
       - main
-    paths:
-      - README.md
-      - README.it.md
-      - AGENTS.md
-      - PORTFOLIO-ARCHITECTURE.md
-      - scripts/bilingual_write.py
-      - scripts/sync_selected_project_releases.py
-      - scripts/update_latest_updates.py
-      - scripts/update_latest_updates_public_activity.py
-      - tests/test_bilingual_write.py
-      - tests/test_profile_curation.py
-      - tests/test_sync_selected_project_releases.py
-      - tests/test_update_latest_updates.py
-      - tests/test_update_latest_updates_public_activity.py
-      - .github/workflows/update-latest-updates.yml
 
 permissions:
   contents: read
