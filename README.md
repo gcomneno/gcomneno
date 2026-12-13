@@ -180,7 +180,6 @@ These repositories use reproducible software experiments to investigate sequence
 | Finite-state stochastic modeling | [Lotto Digit Coverage Dynamics](https://github.com/gcomneno/lotto-digit-coverage-dynamics) | Exact absorbing Markov models, exhaustive kernel verification, historical signal analysis, versioned application contracts and a local reproducible research GUI |
 | Sequence recognition | [OEIS Probe](https://github.com/gcomneno/oeis-probe) | Offline OEIS lookup, normalized search and SQLite caching |
 | Deterministic bucketing | [Turbo-Bucketizer](https://github.com/gcomneno/turbo-bucketizer) | High-entropy IPv4 partitioning and deterministic allocation |
-| Time-series compression | [Lasagna v2](https://github.com/gcomneno/lasagna-v2) | Versioned predictive codec for univariate time series; on the frozen 1,575-case synthetic corpus, V2 reduces encoded size by 19.97% vs V1 by halving per-segment metadata from 64 to 32 bytes while leaving the residual payload unchanged · [V2 benchmark v0.2.2](https://github.com/gcomneno/lasagna-v2/releases/tag/v0.2.2) · [current release v0.3.0](https://github.com/gcomneno/lasagna-v2/releases/tag/v0.3.0) · [Zenodo DOI](https://doi.org/10.5281/zenodo.23119692) |
 
 ## <code>04 · LEARNING IN PUBLIC</code>
 

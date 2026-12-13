@@ -380,6 +380,16 @@ Public evidence: [GitHub v0.3.0](https://github.com/gcomneno/cashflow-studio/rel
 This promotion adds a current portfolio entry without rewriting
 the historical baseline inventory or its counts.
 
+## 2026-12-13 — Retirement of CYSE-Lab and Lasagna 2
+
+- `cyse-lab` was deleted and is not part of the current portfolio.
+- `lasagna-v2` remains a read-only public archive, not a maintained
+  project or a source for Latest Updates.
+
+This supersedes the earlier portfolio decisions for these repositories.
+The dated inventory, review records, and published research artifacts
+remain historical evidence, not statements of current support.
+
 # Presentation policy
 
 The profile README should remain selective. It should emphasize, in order:
