@@ -208,7 +208,7 @@ A free territory-control strategy game for the browser. Play on the classic 4×4
 
 A football dice game featuring single-player matches, online multiplayer and cup competitions.
 
-[Play in your browser](https://gcomneno.itch.io/dado-goal) · [Single-player 1.1.1](https://github.com/gcomneno/boardlab/releases/tag/dado-goal-single-v1.1.1) · [Multiplayer 1.0.1](https://github.com/gcomneno/boardlab/releases/tag/dado-goal-multiplayer-v1.0.1) · [Online multiplayer](https://dado-goal-multiplayer.giancarlo-cicellyn.workers.dev/multiplayer.html) · [Dado GOAL! Cup](https://github.com/gcomneno/boardlab/releases/tag/dado-goal-cup-2026-11-18)
+[Play on itch.io](https://gcomneno.itch.io/dado-goal) · [GitHub Pages](https://gcomneno.github.io/boardlab/dado-goal/) · [Extended 1.3.0](https://github.com/gcomneno/boardlab/releases/tag/dado-goal-extended-v1.3.0) · [Online multiplayer](https://dado-goal-multiplayer.giancarlo-cicellyn.workers.dev/multiplayer.html)
 
 ### 🐦 L'Arca di Darwin
 
