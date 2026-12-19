@@ -208,7 +208,7 @@ Gioco gratuito di strategia e controllo del territorio nel browser. Gioca sulla 
 
 Gioco calcistico con dadi, disponibile in edizioni single-player e multiplayer online pubblicate separatamente.
 
-[Gioca nel browser](https://gcomneno.itch.io/dado-goal) · [Single-player 1.1.1](https://github.com/gcomneno/boardlab/releases/tag/dado-goal-single-v1.1.1) · [Multiplayer 1.0.1](https://github.com/gcomneno/boardlab/releases/tag/dado-goal-multiplayer-v1.0.1) · [Multiplayer online](https://dado-goal-multiplayer.giancarlo-cicellyn.workers.dev/multiplayer.html)
+[Gioca su itch.io](https://gcomneno.itch.io/dado-goal) · [GitHub Pages](https://gcomneno.github.io/boardlab/dado-goal/) · [Extended 1.3.0](https://github.com/gcomneno/boardlab/releases/tag/dado-goal-extended-v1.3.0) · [Multiplayer online](https://dado-goal-multiplayer.giancarlo-cicellyn.workers.dev/multiplayer.html)
 
 ### 🐦 L'Arca di Darwin
 
