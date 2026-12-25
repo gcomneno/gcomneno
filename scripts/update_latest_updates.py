@@ -35,6 +35,7 @@ PROFILE_REPO = f"{OWNER_LOGIN}/{OWNER_LOGIN}"
 # Public visibility alone never makes a repository eligible.
 CURATED_REPOSITORIES = frozenset(
     {
+        f"{OWNER_LOGIN}/janus",
         f"{OWNER_LOGIN}/atelier-kit",
         f"{OWNER_LOGIN}/cashflow-studio",
         f"{OWNER_LOGIN}/smart-file-organizer",

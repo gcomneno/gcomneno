@@ -30,6 +30,7 @@ FEATURED_LINK_LABELS = {
 }
 
 SELECTED_PROJECTS = (
+    "janus",
     "atelier-kit",
     "cashflow-studio",
     "smart-file-organizer",
@@ -42,6 +43,7 @@ SELECTED_PROJECTS = (
 )
 
 PRIMARY_RESEARCH = (
+    "janus",
     "agnostic-shapes-core",
     "digit-probe",
     "midas",

@@ -390,6 +390,27 @@ This supersedes the earlier portfolio decisions for these repositories.
 The dated inventory, review records, and published research artifacts
 remain historical evidence, not statements of current support.
 
+## 2026-12-25 — JANUS8664 portfolio promotion
+
+JANUS8664 is a technically qualified lossless compression engine
+derived from research into reversible contextual representations.
+
+| Repository | Category | Lifecycle | Visibility | Decision |
+| --- | --- | --- | --- | --- |
+| `janus` | Products & Utilities | ACTIVE | public | PROMOTE |
+
+The v0.1.0 private release candidate is technically qualified.
+Public binary distribution remains pending. No public GitHub Release
+is claimed.
+
+The repository is presented in Selected Projects and Selected Research,
+with one primary portfolio category.
+
+Public evidence: [JANUS8664](https://github.com/gcomneno/janus) and
+[HABEMUS JANUS](https://giadaware-portal.giancarlo-cicellyn.workers.dev/riflessioni/habemus-janus/).
+
+This promotion preserves the historical baseline inventory and counts.
+
 # Presentation policy
 
 The profile README should remain selective. It should emphasize, in order:
