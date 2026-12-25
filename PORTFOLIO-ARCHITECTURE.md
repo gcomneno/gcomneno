@@ -411,6 +411,19 @@ Public evidence: [JANUS8664](https://github.com/gcomneno/janus) and
 
 This promotion preserves the historical baseline inventory and counts.
 
+## 2026-12-25 — JANUS8664 public release
+
+The preceding JANUS8664 promotion decision remains historical evidence.
+
+Public binary distribution began on December 25, 2026.
+The official [v0.1.0 release](https://github.com/gcomneno/janus/releases/tag/v0.1.0) provides
+the qualified Linux x86_64 executable as proprietary freeware.
+
+Anonymous download and package integrity have been verified.
+Technical qualification is not independent legal certification.
+
+Portfolio category, lifecycle and visibility remain unchanged.
+
 # Presentation policy
 
 The profile README should remain selective. It should emphasize, in order:
