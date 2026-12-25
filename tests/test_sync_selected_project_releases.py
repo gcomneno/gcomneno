@@ -35,6 +35,7 @@ class SelectedRepositoryContractTests(unittest.TestCase):
         self.assertEqual(
             MODULE.SELECTED_REPOSITORIES,
             (
+                "janus",
                 "atelier-kit",
                 "cashflow-studio",
                 "smart-file-organizer",

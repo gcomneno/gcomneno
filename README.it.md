@@ -33,6 +33,7 @@
 
 | Progetto | Release ufficiale | Cosa fa | Cosa dimostra |
 | --- | --- | --- | --- |
+| [JANUS8664](https://github.com/gcomneno/janus) | — | Motore di compressione lossless v0.1.0 tecnicamente qualificato, basato su normalizzazione complementare contestuale e codifica enumerativa; distribuzione pubblica dell'eseguibile in preparazione | C++20, GMP, progettazione di formati binari, ricostruzione bit-perfect e qualificazione sperimentale |
 | [Atelier-Kit](https://github.com/gcomneno/atelier-kit) | [v0.5.1](https://github.com/gcomneno/atelier-kit/releases/tag/v0.5.1) | Fornisce un kit vetrina configurabile con authoring tramite Studio locale, Atelier Desktop e Hosted Studio privato configurato separatamente, catalogo content-driven e strumenti di pubblicazione | Architettura di prodotto SvelteKit, confini di autorità espliciti tra Visitor/local/hosted, mutazioni repository atomiche, distribuzione desktop, adozione downstream di Giada UI e demo pubblica del kit |
 | [CashFlow Studio](https://github.com/gcomneno/cashflow-studio) | [v0.3.0](https://github.com/gcomneno/cashflow-studio/releases/tag/v0.3.0) | Simula la liquidità personale su più conti, con previsioni interattive e gestione offline dei dati | Aritmetica finanziaria deterministica, simulazione non distruttiva, persistenza locale e build autonome riproducibili |
 | [Smart File Organizer](https://github.com/gcomneno/smart-file-organizer) | [v0.6.0](https://github.com/gcomneno/smart-file-organizer/releases/tag/v0.6.0) | Analizza i file, mostra in anteprima un piano di organizzazione e li sposta solo su richiesta esplicita | Automazione deterministica dei file, dry-run espliciti, decisioni spiegabili, verifica del filesystem e pianificazione read-only del recupero |
@@ -174,6 +175,7 @@ Questi repository usano esperimenti software riproducibili per studiare struttur
 
 | Area | Progetto | Focus tecnico |
 | --- | --- | --- |
+| Struttura dell'informazione | [JANUS8664](https://github.com/gcomneno/janus) | Dualità, simmetria ed equivalenza informativa mediante rappresentazioni contestuali reversibili. [Riflessione sulla ricerca](https://giadaware-portal.giancarlo-cicellyn.workers.dev/riflessioni/habemus-janus/) |
 | Algebra strutturale ricorsiva | [Agnostic SHAPES Core (ASHES)](https://github.com/gcomneno/agnostic-shapes-core) | Core strutturale ricorsivo indipendente dall'interpretazione per forme finite radicate non piane, con edit intrinseci ADD/REMOVE, strumenti di ricerca/distanza strutturale e rappresentazione neutrale tensor/STR. Dalla v4.0.0 il core mantenuto è distribuito autonomamente; PETRA v0.1.0 (primi/esponenti, LRPE) e COLLATZ v0.1.0 sono distribuzioni interpretative separate, non incluse nel runtime del core |
 | Analisi di sequenze | [Digit Probe](https://github.com/gcomneno/digit-probe) | Casualità, comprimibilità, autocorrelazione, n-grammi e pattern di tipo Schur tramite un'API di analisi riutilizzabile |
 | Analisi della struttura modulare | [Midas](https://github.com/gcomneno/midas) | Impronte modulari deterministiche, localizzazione delle anomalie e confronto strutturale senza claim predittivi |

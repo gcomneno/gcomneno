@@ -33,6 +33,7 @@
 
 | Project | Official release | What it does | What it demonstrates |
 | --- | --- | --- | --- |
+| [JANUS8664](https://github.com/gcomneno/janus) | — | Technically qualified v0.1.0 lossless compression engine using contextual complementary normalization and enumerative coding; public binary distribution pending | C++20, GMP, binary format design, bit-perfect reconstruction and experimental qualification |
 | [Atelier-Kit](https://github.com/gcomneno/atelier-kit) | [v0.5.1](https://github.com/gcomneno/atelier-kit/releases/tag/v0.5.1) | Provides a configurable showcase kit with local Studio, Atelier Desktop and separately configured private Hosted Studio authoring, content-driven catalog workflows and deployment tooling | SvelteKit product architecture, explicit Visitor/local/hosted authority boundaries, atomic repository mutations, desktop delivery, downstream Giada UI adoption and a public showcase demo |
 | [CashFlow Studio](https://github.com/gcomneno/cashflow-studio) | [v0.3.0](https://github.com/gcomneno/cashflow-studio/releases/tag/v0.3.0) | Simulates personal cash flow across multiple accounts, with interactive forecasts and offline data management | Deterministic financial arithmetic, non-destructive simulation, local-first persistence and reproducible standalone builds |
 | [Smart File Organizer](https://github.com/gcomneno/smart-file-organizer) | [v0.6.0](https://github.com/gcomneno/smart-file-organizer/releases/tag/v0.6.0) | Analyzes files, previews an organization plan and moves them only when explicitly requested | Deterministic file automation, explicit dry-run workflows, explainable decisions, filesystem verification and read-only recovery planning |
@@ -174,6 +175,7 @@ These repositories use reproducible software experiments to investigate sequence
 
 | Area | Project | Technical focus |
 | --- | --- | --- |
+| Information structure | [JANUS8664](https://github.com/gcomneno/janus) | Duality, symmetry and informational equivalence through reversible contextual representations. [Research reflection](https://giadaware-portal.giancarlo-cicellyn.workers.dev/riflessioni/habemus-janus/) (Italian) |
 | Recursive structural algebra | [Agnostic SHAPES Core (ASHES)](https://github.com/gcomneno/agnostic-shapes-core) | Interpretation-agnostic recursive structural core for finite rooted non-plane forms, with intrinsic ADD/REMOVE edits, structural search/distance tooling and a neutral tensor/STR representation. Since v4.0.0, the maintained core is distributed independently; PETRA v0.1.0 (prime/exponent, LRPE) and COLLATZ v0.1.0 are separate interpretation distributions, not bundled runtime packages |
 | Sequence analysis | [Digit Probe](https://github.com/gcomneno/digit-probe) | Randomness, compressibility, autocorrelation, n-grams and Schur-like patterns through a reusable analysis API |
 | Modular structure analysis | [Midas](https://github.com/gcomneno/midas) | Deterministic modular fingerprints, anomaly localization and structural comparison without predictive claims |

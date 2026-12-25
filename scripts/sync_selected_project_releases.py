@@ -26,6 +26,7 @@ README_PATHS = {
     "it": Path("README.it.md"),
 }
 SELECTED_REPOSITORIES = (
+    "janus",
     "atelier-kit",
     "cashflow-studio",
     "smart-file-organizer",
