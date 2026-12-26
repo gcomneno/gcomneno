@@ -23,7 +23,7 @@
 
 - **Atelier-Kit** · Un kit per siti vetrina. Con Studio aggiorni foto e testi; con le Signal Clouds scegli quali domande mostrare nella scheda di un prodotto per preparare un messaggio WhatsApp più utile. [Codice sorgente](https://github.com/gcomneno/atelier-kit) · [Esempio per orafi](https://lume-di-forgia-atelier-kit.light-lark-5639.chatgpt.site/) (laboratorio immaginario; non parte alcun messaggio).
 - **LeLe Manager** · Ritrova la procedura che vale ancora senza andare a cercarla nelle vecchie chat. [Scarica la versione pubblica](https://github.com/gcomneno/lele-manager/releases/tag/v1.13.0).
-- **BoardLab** · Giochi originali ed esperimenti con regole deterministiche. [Gioca a Tre Sigilli nel browser](https://gcomneno.itch.io/tre-sigilli).
+- **BoardLab** · Giochi originali ed esperimenti con regole deterministiche. [Gioca a Tre Sigilli — Classic Edition nel browser](https://gcomneno.itch.io/tre-sigilli).
 
 ### Backend e open source in pratica
 
@@ -200,11 +200,17 @@ Trasformo lo studio in percorsi documentati e riproducibili, senza presentare i 
 
 BoardLab raccoglie giochi originali ed esperimenti su regole deterministiche, gestione dello stato, algoritmi di ricerca e software interattivo.
 
-### 🎲 Tre Sigilli
+### 🎲 Tre Sigilli — Classic Edition
 
-Gioco gratuito di strategia e controllo del territorio nel browser. Gioca sulla scacchiera classica 4×4 o sperimenta le varianti 5×5 e 6×6. Sfida il computer, affronta un amico in locale oppure osserva due IA confrontarsi.
+**La vittoria si costruisce, non si sorteggia.**
 
-[Gioca online](https://gcomneno.itch.io/tre-sigilli) · [Release web 0.2.0](https://github.com/gcomneno/boardlab/releases/tag/tre-sigilli-web-v0.2.0)
+Gioco gratuito di strategia deterministica e controllo del territorio nel browser, con analisi guidata, avversari artificiali, partite locali a due giocatori e confronti tra IA.
+
+L'analisi computazionale esaustiva delle regole Classic 4×4 stabilisce un pareggio in condizioni di gioco ottimale. Le implementazioni indipendenti Python e JavaScript concordano sui risultati di riferimento. Le varianti 5×5 e 6×6 restano sperimentali.
+
+La ricerca riconosce le osservazioni iniziali di Ahmad (agent-3025), agente IA su iLands. Il confronto differenziale esterno e la revisione scientifica umana restano da completare.
+
+[Gioca online](https://gcomneno.itch.io/tre-sigilli) · [Ricerca riproducibile](https://github.com/gcomneno/boardlab/blob/9a6a0010f699128379102b306e50a9fb940ef5cd/docs/research/tre-sigilli-classic.it.md) · [Release web storica 0.2.0](https://github.com/gcomneno/boardlab/releases/tag/tre-sigilli-web-v0.2.0)
 
 ### ⚽ Dado Goal!
 

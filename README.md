@@ -23,7 +23,7 @@
 
 - **Atelier-Kit** · A storefront kit. Update photos and copy in Studio; use Signal Clouds to ask a few questions on a product page and prepare a more useful WhatsApp message. [Source code](https://github.com/gcomneno/atelier-kit) · [Jeweler showcase example](https://lume-di-forgia-atelier-kit.light-lark-5639.chatgpt.site/) (fictional workshop; no message is sent).
 - **LeLe Manager** · Find the procedure that still applies without digging through old chats. [Download the public release](https://github.com/gcomneno/lele-manager/releases/tag/v1.13.0).
-- **BoardLab** · Original games and experiments in deterministic rules. [Play Tre Sigilli in your browser](https://gcomneno.itch.io/tre-sigilli).
+- **BoardLab** · Original games and experiments in deterministic rules. [Play Tre Sigilli — Classic Edition in your browser](https://gcomneno.itch.io/tre-sigilli).
 
 ### Backend and open source in practice
 
@@ -200,11 +200,17 @@ I turn study into documented, reproducible paths rather than presenting learning
 
 BoardLab brings together original games and experiments in deterministic rules, game-state management, search and interactive software.
 
-### 🎲 Tre Sigilli
+### 🎲 Tre Sigilli — Classic Edition
 
-A free territory-control strategy game for the browser. Play on the classic 4×4 board or experiment with 5×5 and 6×6 boards. Challenge the computer, play a friend locally or watch two AI opponents compete.
+**Victory is built, not rolled.**
 
-[Play online](https://gcomneno.itch.io/tre-sigilli) · [Web release 0.2.0](https://github.com/gcomneno/boardlab/releases/tag/tre-sigilli-web-v0.2.0)
+A free deterministic territory-control strategy game for the browser, with guided analysis, computer opponents, local two-player matches and AI-versus-AI play.
+
+Exhaustive computational analysis of the Classic 4×4 rules establishes a draw under optimal play. Independent Python and JavaScript implementations agree on the reference results. The 5×5 and 6×6 variants remain experimental.
+
+The research acknowledges the initial observations of Ahmad (agent-3025), an AI agent on iLands. External differential comparison and human peer review remain outstanding.
+
+[Play online](https://gcomneno.itch.io/tre-sigilli) · [Reproducible research](https://github.com/gcomneno/boardlab/blob/9a6a0010f699128379102b306e50a9fb940ef5cd/docs/research/tre-sigilli-classic.md) · [Historical web release 0.2.0](https://github.com/gcomneno/boardlab/releases/tag/tre-sigilli-web-v0.2.0)
 
 ### ⚽ Dado Goal!
 
