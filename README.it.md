@@ -263,32 +263,32 @@ Gioco deterministico sui viaggi nel tempo in cinque missioni, con versioni deskt
 ## <code>05 · ULTIMI AGGIORNAMENTI</code>
 <!-- updates:start -->
 
-- **2026-12-13** · `gyte` · **Documentazione:** [verify yt-dlp before user-level binary installation (#53)](https://github.com/gcomneno/gyte/commit/f427f04be831c9f82c114bf34981e4c7be3fe62e)
-- **2026-12-13** · `giadaware-ui-components` · **Sviluppo:** [Pin Giada UI release Actions to immutable commits (#87)](https://github.com/gcomneno/giadaware-ui-components/commit/6a7ab7dcffb3e60b69c6fd19168ccd0f76387f3d)
-- **2026-12-13** · `ubuntu-system-tools` · **Documentazione:** [document pull request CI checks and clarify lint annotations (#49)](https://github.com/gcomneno/ubuntu-system-tools/commit/9a40bf7ae34d3489e54b36a687ca942f66f362ec)
-- **2026-12-13** · `giadaware-ui-components` · **Documentazione:** [document review and release boundaries (#86)](https://github.com/gcomneno/giadaware-ui-components/commit/abb6a601a20ad9349c787bcb6b3136d9f434842c)
+- **2026-12-26** · `boardlab` · **Documentazione:** [consolidate Classic release evidence and architectural lessons (#174)](https://github.com/gcomneno/boardlab/commit/9a6a0010f699128379102b306e50a9fb940ef5cd)
+- **2026-12-26** · `boardlab` · **Documentazione:** [finalize bilingual publication copy (#173)](https://github.com/gcomneno/boardlab/commit/71b5c17d011c0a07794a1c5ae945c7580b51a085)
+- **2026-12-25** · `janus` · **Documentazione:** [announce JANUS8664 public binary availability](https://github.com/gcomneno/janus/commit/8babc44e7b29c47e2f5a3d6aa1c6b86bb85144bd)
+- **2026-12-25** · `janus` · **Release:** [JANUS8664 v0.1.0 — First Public Release](https://github.com/gcomneno/janus/releases/tag/v0.1.0)
 
 <details>
 <summary>Altri aggiornamenti recenti e significativi</summary>
 
-- **2026-12-13** · `smart-file-organizer` · **Documentazione:** [document review and release boundaries (#109)](https://github.com/gcomneno/smart-file-organizer/commit/f7f792b5127253380878c86e951bfe57ccf820e4)
-- **2026-12-12** · `boardlab` · **Release:** [L'Arca di Darwin 1.1.0 — Arcade Edition](https://github.com/gcomneno/boardlab/releases/tag/arca-di-darwin-v1.1.0)
-- **2026-12-12** · `boardlab` · **Release:** [ChronoOops! 3D v1.4.0](https://github.com/gcomneno/boardlab/releases/tag/chrono-oops-v1.4.0)
-- **2026-12-12** · `boardlab` · **Funzionalità:** [add offline arcade Hall of Fame and campaign replay (#154)](https://github.com/gcomneno/boardlab/commit/0179d9764f0c0cbd06f1ce3d330307f45bd034d5)
-- **2026-12-12** · `lele-manager` · **Funzionalità:** [prioritize authoring content and search results (#281)](https://github.com/gcomneno/lele-manager/commit/157a79865e09b88cc1c12d4149799df2593318e0)
-- **2026-12-11** · `cashflow-studio` · **Release:** [CashFlow Studio — KISS Edition 0.3](https://github.com/gcomneno/cashflow-studio/releases/tag/v0.3.0)
-- **2026-12-11** · `cashflow-studio` · **Documentazione:** [prepare MIT-licensed public release](https://github.com/gcomneno/cashflow-studio/commit/b38931c7c1d63d13d34de6d2ab8c14a15454cff4)
-- **2026-12-11** · `cashflow-studio` · **Funzionalità:** [consolidate KISS Edition 0.3](https://github.com/gcomneno/cashflow-studio/commit/7eea833e1293568e7a37087be058af409e8b4ebf)
-- **2026-12-06** · `atelier-kit` · **Correzione:** [enforce owned process lifecycle on Linux (#382)](https://github.com/gcomneno/atelier-kit/commit/04f3bc2aaf44569817845884769c1a164e8da3e3)
-- **2026-12-05** · `atelier-kit` · **Funzionalità:** [establish common Node 24 LTS baseline (SEC-NODE24) (#379)](https://github.com/gcomneno/atelier-kit/commit/14687ed3255ec9c401b4169930e4cc1bbe871e00)
-- **2026-12-04** · `atelier-kit` · **Correzione:** [remediate compatible toolchain dependencies (#378)](https://github.com/gcomneno/atelier-kit/commit/c2781a31246e116d7663ee1609939fe9cc492604)
-- **2026-11-18** · `agnostic-shapes-core` · **Sviluppo:** [research(ste): qualify EXP-007 independent counterexample adjudication](https://github.com/gcomneno/agnostic-shapes-core/commit/44dab6fb78a05eeced0a3693a37cd07b978c09bd)
-- **2026-11-17** · `agnostic-shapes-core` · **Sviluppo:** [research(ste): evaluate EXP-007 aggregate acceptance](https://github.com/gcomneno/agnostic-shapes-core/commit/c66f40b023721fa0601f7b926d8cc27019ac833f)
-- **2026-11-17** · `agnostic-shapes-core` · **Correzione:** [bind EXP-007 runner to published baseline](https://github.com/gcomneno/agnostic-shapes-core/commit/dc92da51aa19f9b1288fefa86a3de5c4559cbb03)
-- **2026-11-01** · `giadaware-ui-components` · **Documentazione:** [establish bounded profile and parser evaluation](https://github.com/gcomneno/giadaware-ui-components/commit/624e41d9c04d9d159ef993f3d08ef9b16ce86676)
-- **2026-10-21** · `lele-manager` · **Documentazione:** [finalize v1.13.0 changelog](https://github.com/gcomneno/lele-manager/commit/bc4f9a3c34641b66cf32f126c1aa31e4bb833893)
+- **2026-12-25** · `boardlab` · **Correzione:** [satisfy repository checks and preserve Classic qualification (#167)](https://github.com/gcomneno/boardlab/commit/ab9ef7683c7d9fe5f300a32af3fdc92c12323900)
+- **2026-12-25** · `janus` · **Documentazione:** [link GiadaWare editorial reflection](https://github.com/gcomneno/janus/commit/afdfc20e648216b32f64b4336b91aac6335c5f60)
+- **2026-12-18** · `rockcraft` · **Sviluppo:** [oci: set default PATH when missing or empty](https://github.com/gcomneno/rockcraft/commit/2b83102df91671ebf250e23ec04f520bcdb64425)
+- **2026-12-14** · `rockcraft` · **Correzione:** [remove snapcraft.yaml reference from expand-extensions (#1103)](https://github.com/gcomneno/rockcraft/commit/28ef8f5b6a3aaeb2175d5b704374a146280b9eb3)
+- **2026-12-14** · `giadaware-ui-components` · **Sviluppo:** [Add the shared bounded CommonMark profile (#88)](https://github.com/gcomneno/giadaware-ui-components/commit/2a4f13188eca7ce84473bd3d55fc0283ce21cba8)
+- **2026-12-14** · `digit-probe` · **Sviluppo:** [Fix release workflow YAML parsing (#36)](https://github.com/gcomneno/digit-probe/commit/9239d2b486ce3bd781af5459cc3da11dd3485d5d)
+- **2026-12-14** · `giadaware-ai` · **Documentazione:** [document explicit Ollama qualification pins](https://github.com/gcomneno/giadaware-ai/commit/cbb5b0f1e2220bcf991a95086f2aff0f041d420c)
+- **2026-12-14** · `digit-probe` · **Correzione:** [indent release version check in YAML](https://github.com/gcomneno/digit-probe/commit/d1dc81803fd352c3f18a2ae4d51960eb7f633662)
+- **2026-12-13** · `atelier-kit` · **Correzione:** [report the preview request without claiming browser launch (#384)](https://github.com/gcomneno/atelier-kit/commit/a6b82231736a151d974d4d41e54400a53447442d)
+- **2026-12-13** · `digit-probe` · **Funzionalità:** [translate explicit human report text (#35)](https://github.com/gcomneno/digit-probe/commit/a47f133ea7f0ab9c349a69ca1e66116dfbc7e067)
+- **2026-12-13** · `ubuntu-system-tools` · **Funzionalità:** [localize explicit terminal help only (#52)](https://github.com/gcomneno/ubuntu-system-tools/commit/aabf5f916c947ab60fe7946bd840fd12a185e6ec)
+- **2026-12-13** · `ubuntu-system-tools` · **Funzionalità:** [localize explicit terminal help only](https://github.com/gcomneno/ubuntu-system-tools/commit/8b4c8b08dd431bfd01e41cebd35f70621587216b)
+- **2026-12-13** · `giadaware-ui-components` · **Funzionalità:** [add bounded shared CommonMark rendering profile](https://github.com/gcomneno/giadaware-ui-components/commit/747b99329e49d9ebba777487bb4578af0d1b7850)
+- **2026-12-13** · `ubuntu-system-tools` · **Documentazione:** [define presentation-only localization contract (#51)](https://github.com/gcomneno/ubuntu-system-tools/commit/72e41b024da1f19bf3e3fd5bebd429670d1a6055)
+- **2026-12-13** · `lele-manager` · **Funzionalità:** [improve Vault layout and transfer lesson selection (#283)](https://github.com/gcomneno/lele-manager/commit/6c1ebddf3dd3e2ffb8f9b023d9bb97fed5d10b32)
+- **2026-12-13** · `gyte` · **Documentazione:** [verify yt-dlp before user-level binary installation (#53)](https://github.com/gcomneno/gyte/commit/f427f04be831c9f82c114bf34981e4c7be3fe62e)
 
-_Sono mostrati fino a 20 aggiornamenti significativi selezionati; 1234 aggiornamenti aggiuntivi non visualizzati._
+_Sono mostrati fino a 20 aggiornamenti significativi selezionati; 1231 aggiornamenti aggiuntivi non visualizzati._
 
 </details>
 
