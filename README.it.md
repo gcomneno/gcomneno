@@ -20,7 +20,7 @@
 </p>
 
 <p align="center">
-  <a href="https://giadaware-portal.giancarlo-cicellyn.workers.dev/"><img src="./assets/giadaware-portal-mobile.png" width="260" alt="Home mobile di GiadaWare 2.0"></a><br>
+  <a href="https://giadaware-portal.giancarlo-cicellyn.workers.dev/"><img src="./assets/giadaware-portal-hero.png" width="1440" alt="Banner della home GiadaWare 2.0 — Idee che diventano progetti"></a><br>
   <a href="https://giadaware-portal.giancarlo-cicellyn.workers.dev/"><strong>Visita GiadaWare 2.0 ↗</strong></a>
 </p>
 
