@@ -19,6 +19,11 @@
   · <a href="https://www.linkedin.com/in/giancarlo-c-970697276/">LinkedIn</a>
 </p>
 
+<p align="center">
+  <a href="https://giadaware-portal.giancarlo-cicellyn.workers.dev/"><img src="./assets/giadaware-portal-mobile.png" width="260" alt="Home mobile di GiadaWare 2.0"></a><br>
+  <a href="https://giadaware-portal.giancarlo-cicellyn.workers.dev/"><strong>Visita GiadaWare 2.0 ↗</strong></a>
+</p>
+
 ### Da provare
 
 - **Atelier-Kit** · Un kit per siti vetrina. Con Studio aggiorni foto e testi; con le Signal Clouds scegli quali domande mostrare nella scheda di un prodotto per preparare un messaggio WhatsApp più utile. [Codice sorgente](https://github.com/gcomneno/atelier-kit) · [Esempio per orafi](https://lume-di-forgia-atelier-kit.light-lark-5639.chatgpt.site/) (laboratorio immaginario; non parte alcun messaggio).

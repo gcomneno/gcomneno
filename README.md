@@ -19,6 +19,11 @@
   · <a href="https://www.linkedin.com/in/giancarlo-c-970697276/">LinkedIn</a>
 </p>
 
+<p align="center">
+  <a href="https://giadaware-portal.giancarlo-cicellyn.workers.dev/"><img src="./assets/giadaware-portal-mobile.png" width="260" alt="GiadaWare 2.0 mobile homepage"></a><br>
+  <a href="https://giadaware-portal.giancarlo-cicellyn.workers.dev/"><strong>Explore GiadaWare 2.0 ↗</strong></a>
+</p>
+
 ### Start with something you can try
 
 - **Atelier-Kit** · A storefront kit. Update photos and copy in Studio; use Signal Clouds to ask a few questions on a product page and prepare a more useful WhatsApp message. [Source code](https://github.com/gcomneno/atelier-kit) · [Jeweler showcase example](https://lume-di-forgia-atelier-kit.light-lark-5639.chatgpt.site/) (fictional workshop; no message is sent).
