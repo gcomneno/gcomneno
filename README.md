@@ -40,7 +40,7 @@
 | --- | --- | --- | --- |
 | [JANUS8664](https://github.com/gcomneno/janus) | [v0.1.0](https://github.com/gcomneno/janus/releases/tag/v0.1.0) | Technically qualified v0.1.0 lossless compression engine using contextual complementary normalization and enumerative coding; available as freeware for Linux x86_64 | C++20, GMP, binary format design, bit-perfect reconstruction and experimental qualification |
 | [Atelier-Kit](https://github.com/gcomneno/atelier-kit) | [v0.5.1](https://github.com/gcomneno/atelier-kit/releases/tag/v0.5.1) | Provides a configurable showcase kit with local Studio, Atelier Desktop and separately configured private Hosted Studio authoring, content-driven catalog workflows and deployment tooling | SvelteKit product architecture, explicit Visitor/local/hosted authority boundaries, atomic repository mutations, desktop delivery, downstream Giada UI adoption and a public showcase demo |
-| [CashFlow Studio](https://github.com/gcomneno/cashflow-studio) | [v0.3.0](https://github.com/gcomneno/cashflow-studio/releases/tag/v0.3.0) | Simulates personal cash flow across multiple accounts, with interactive forecasts and offline data management | Deterministic financial arithmetic, non-destructive simulation, local-first persistence and reproducible standalone builds |
+| [CashFlow Studio](https://github.com/gcomneno/cashflow-studio) | [v0.4.0](https://github.com/gcomneno/cashflow-studio/releases/tag/v0.4.0) | Simulates personal cash flow across multiple accounts, with interactive forecasts and offline data management | Deterministic financial arithmetic, non-destructive simulation, local-first persistence and reproducible standalone builds |
 | [Smart File Organizer](https://github.com/gcomneno/smart-file-organizer) | [v0.6.0](https://github.com/gcomneno/smart-file-organizer/releases/tag/v0.6.0) | Analyzes files, previews an organization plan and moves them only when explicitly requested | Deterministic file automation, explicit dry-run workflows, explainable decisions, filesystem verification and read-only recovery planning |
 | [LeLe Manager](https://github.com/gcomneno/lele-manager) | [v1.13.0](https://github.com/gcomneno/lele-manager/releases/tag/v1.13.0) | Collects, searches and reuses textual lessons learned through Markdown, CLI, GUI and API workflows, with multi-vault management and optional Ask Vault synthesis | Local-first data, JSONL persistence, multi-vault filesystem isolation, API boundaries, optional AI integration and packaged desktop delivery |
 | [GiadaWare UI Components](https://github.com/gcomneno/giadaware-ui-components) | [v0.1.0](https://github.com/gcomneno/giadaware-ui-components/releases/tag/v0.1.0) | Provides reusable Svelte UI primitives for GiadaWare applications through a single public package entry point and explicit public stylesheet | Svelte package architecture, immutable packed artifacts, controlled public API, SSR/hydration and accessibility contracts |
@@ -268,17 +268,20 @@ A deterministic time-travel game with five missions, all playable in 3D. The 3D 
 ## <code>05 · LATEST UPDATES</code>
 <!-- updates:start -->
 
+- **2026-12-27** · `cashflow-studio` · **Release:** [CashFlow Studio — KISS Edition 0.4](https://github.com/gcomneno/cashflow-studio/releases/tag/v0.4.0)
+- **2026-12-27** · `cashflow-studio` · **Feature:** [complete encrypted document qualification](https://github.com/gcomneno/cashflow-studio/commit/f5946ea3a678113cdcc3ab8ae05a1bb416999c73)
 - **2026-12-26** · `boardlab` · **Docs:** [consolidate Classic release evidence and architectural lessons (#174)](https://github.com/gcomneno/boardlab/commit/9a6a0010f699128379102b306e50a9fb940ef5cd)
 - **2026-12-26** · `boardlab` · **Docs:** [finalize bilingual publication copy (#173)](https://github.com/gcomneno/boardlab/commit/71b5c17d011c0a07794a1c5ae945c7580b51a085)
-- **2026-12-25** · `janus` · **Docs:** [announce JANUS8664 public binary availability](https://github.com/gcomneno/janus/commit/8babc44e7b29c47e2f5a3d6aa1c6b86bb85144bd)
-- **2026-12-25** · `janus` · **Release:** [JANUS8664 v0.1.0 — First Public Release](https://github.com/gcomneno/janus/releases/tag/v0.1.0)
 
 <details>
 <summary>More recent meaningful updates</summary>
 
+- **2026-12-25** · `janus` · **Docs:** [announce JANUS8664 public binary availability](https://github.com/gcomneno/janus/commit/8babc44e7b29c47e2f5a3d6aa1c6b86bb85144bd)
+- **2026-12-25** · `janus` · **Release:** [JANUS8664 v0.1.0 — First Public Release](https://github.com/gcomneno/janus/releases/tag/v0.1.0)
 - **2026-12-25** · `boardlab` · **Fix:** [satisfy repository checks and preserve Classic qualification (#167)](https://github.com/gcomneno/boardlab/commit/ab9ef7683c7d9fe5f300a32af3fdc92c12323900)
 - **2026-12-25** · `janus` · **Docs:** [link GiadaWare editorial reflection](https://github.com/gcomneno/janus/commit/afdfc20e648216b32f64b4336b91aac6335c5f60)
 - **2026-12-18** · `rockcraft` · **Development:** [oci: set default PATH when missing or empty](https://github.com/gcomneno/rockcraft/commit/2b83102df91671ebf250e23ec04f520bcdb64425)
+- **2026-12-15** · `cashflow-studio` · **Feature:** [establish secure dual-edition CashFlow foundation](https://github.com/gcomneno/cashflow-studio/commit/93204321b4307141ea73ef7035fd2295ccb3665e)
 - **2026-12-14** · `rockcraft` · **Fix:** [remove snapcraft.yaml reference from expand-extensions (#1103)](https://github.com/gcomneno/rockcraft/commit/28ef8f5b6a3aaeb2175d5b704374a146280b9eb3)
 - **2026-12-14** · `giadaware-ui-components` · **Development:** [Add the shared bounded CommonMark profile (#88)](https://github.com/gcomneno/giadaware-ui-components/commit/2a4f13188eca7ce84473bd3d55fc0283ce21cba8)
 - **2026-12-14** · `digit-probe` · **Development:** [Fix release workflow YAML parsing (#36)](https://github.com/gcomneno/digit-probe/commit/9239d2b486ce3bd781af5459cc3da11dd3485d5d)
@@ -289,11 +292,8 @@ A deterministic time-travel game with five missions, all playable in 3D. The 3D 
 - **2026-12-13** · `ubuntu-system-tools` · **Docs:** [define presentation-only localization contract (#51)](https://github.com/gcomneno/ubuntu-system-tools/commit/72e41b024da1f19bf3e3fd5bebd429670d1a6055)
 - **2026-12-13** · `lele-manager` · **Feature:** [improve Vault layout and transfer lesson selection (#283)](https://github.com/gcomneno/lele-manager/commit/6c1ebddf3dd3e2ffb8f9b023d9bb97fed5d10b32)
 - **2026-12-13** · `gyte` · **Docs:** [verify yt-dlp before user-level binary installation (#53)](https://github.com/gcomneno/gyte/commit/f427f04be831c9f82c114bf34981e4c7be3fe62e)
-- **2026-12-13** · `giadaware-ui-components` · **Development:** [Pin Giada UI release Actions to immutable commits (#87)](https://github.com/gcomneno/giadaware-ui-components/commit/6a7ab7dcffb3e60b69c6fd19168ccd0f76387f3d)
-- **2026-12-13** · `ubuntu-system-tools` · **Docs:** [document pull request CI checks and clarify lint annotations (#49)](https://github.com/gcomneno/ubuntu-system-tools/commit/9a40bf7ae34d3489e54b36a687ca942f66f362ec)
-- **2026-12-13** · `giadaware-ui-components` · **Docs:** [document review and release boundaries (#86)](https://github.com/gcomneno/giadaware-ui-components/commit/abb6a601a20ad9349c787bcb6b3136d9f434842c)
 
-_Showing up to 20 selected meaningful updates; 1217 additional update(s) not displayed._
+_Showing up to 20 selected meaningful updates; 1221 additional update(s) not displayed._
 
 </details>
 
