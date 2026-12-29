@@ -268,17 +268,22 @@ A deterministic time-travel game with five missions, all playable in 3D. The 3D 
 ## <code>05 · LATEST UPDATES</code>
 <!-- updates:start -->
 
-- **2026-12-27** · `cashflow-studio` · **Release:** [CashFlow Studio — KISS Edition 0.4](https://github.com/gcomneno/cashflow-studio/releases/tag/v0.4.0)
-- **2026-12-27** · `cashflow-studio` · **Feature:** [complete encrypted document qualification](https://github.com/gcomneno/cashflow-studio/commit/f5946ea3a678113cdcc3ab8ae05a1bb416999c73)
-- **2026-12-26** · `boardlands` · **Docs:** [consolidate Classic release evidence and architectural lessons (#174)](https://github.com/gcomneno/boardlands/commit/9a6a0010f699128379102b306e50a9fb940ef5cd)
-- **2026-12-26** · `boardlands` · **Docs:** [finalize bilingual publication copy (#173)](https://github.com/gcomneno/boardlands/commit/71b5c17d011c0a07794a1c5ae945c7580b51a085)
+- **2026-12-28** · `boardlands` · **Docs:** [update public BoardLands URL](https://github.com/gcomneno/boardlands/commit/695855cd488aaa4c542c6e23cd9435b50a864a7b)
+- **2026-12-28** · `boardlands` · **Fix:** [initialize synthetic SDL keyboard repeat fields](https://github.com/gcomneno/boardlands/commit/fa0a2c3f5ca8eec702843d6f4eb62a91b262a9b1)
+- **2026-12-28** · `boardlands` · **Fix:** [qualify selected SDL metadata providers](https://github.com/gcomneno/boardlands/commit/426609223786074276d0455e7441f03ffa846af6)
+- **2026-12-28** · `agnostic-shapes-core` · **Release:** [ASHES v4.0.1 — Unified project and reproducible structural research](https://github.com/gcomneno/agnostic-shapes-core/releases/tag/v4.0.1)
 
 <details>
 <summary>More recent meaningful updates</summary>
 
+- **2026-12-28** · `agnostic-shapes-core` · **Docs:** [finalize distribution-facing metadata](https://github.com/gcomneno/agnostic-shapes-core/commit/612747adac0709a678770812aa426ba53d28bc6a)
+- **2026-12-28** · `agnostic-shapes-core` · **Docs:** [admit reproducible ASHES morphology and geometry study](https://github.com/gcomneno/agnostic-shapes-core/commit/6cfd77ce7ad890991240bfa9d377f816edf10b1c)
+- **2026-12-28** · `lele-manager` · **Fix:** [update native and frontend vulnerable dependencies (#293)](https://github.com/gcomneno/lele-manager/commit/c31779019eaaf51c823815a156270e996b9c185d)
+- **2026-12-28** · `lele-manager` · **Fix:** [prevent canonical lesson overwrite on create (#291)](https://github.com/gcomneno/lele-manager/commit/fb1ca4de81e68905ba94ff2e00c814d688eaf509)
+- **2026-12-27** · `cashflow-studio` · **Release:** [CashFlow Studio — KISS Edition 0.4](https://github.com/gcomneno/cashflow-studio/releases/tag/v0.4.0)
+- **2026-12-27** · `cashflow-studio` · **Feature:** [complete encrypted document qualification](https://github.com/gcomneno/cashflow-studio/commit/f5946ea3a678113cdcc3ab8ae05a1bb416999c73)
 - **2026-12-25** · `janus` · **Docs:** [announce JANUS8664 public binary availability](https://github.com/gcomneno/janus/commit/8babc44e7b29c47e2f5a3d6aa1c6b86bb85144bd)
 - **2026-12-25** · `janus` · **Release:** [JANUS8664 v0.1.0 — First Public Release](https://github.com/gcomneno/janus/releases/tag/v0.1.0)
-- **2026-12-25** · `boardlands` · **Fix:** [satisfy repository checks and preserve Classic qualification (#167)](https://github.com/gcomneno/boardlands/commit/ab9ef7683c7d9fe5f300a32af3fdc92c12323900)
 - **2026-12-25** · `janus` · **Docs:** [link GiadaWare editorial reflection](https://github.com/gcomneno/janus/commit/afdfc20e648216b32f64b4336b91aac6335c5f60)
 - **2026-12-18** · `rockcraft` · **Development:** [oci: set default PATH when missing or empty](https://github.com/gcomneno/rockcraft/commit/2b83102df91671ebf250e23ec04f520bcdb64425)
 - **2026-12-15** · `cashflow-studio` · **Feature:** [establish secure dual-edition CashFlow foundation](https://github.com/gcomneno/cashflow-studio/commit/93204321b4307141ea73ef7035fd2295ccb3665e)
@@ -287,13 +292,8 @@ A deterministic time-travel game with five missions, all playable in 3D. The 3D 
 - **2026-12-14** · `digit-probe` · **Development:** [Fix release workflow YAML parsing (#36)](https://github.com/gcomneno/digit-probe/commit/9239d2b486ce3bd781af5459cc3da11dd3485d5d)
 - **2026-12-13** · `atelier-kit` · **Fix:** [report the preview request without claiming browser launch (#384)](https://github.com/gcomneno/atelier-kit/commit/a6b82231736a151d974d4d41e54400a53447442d)
 - **2026-12-13** · `digit-probe` · **Feature:** [translate explicit human report text (#35)](https://github.com/gcomneno/digit-probe/commit/a47f133ea7f0ab9c349a69ca1e66116dfbc7e067)
-- **2026-12-13** · `ubuntu-system-tools` · **Feature:** [localize explicit terminal help only (#52)](https://github.com/gcomneno/ubuntu-system-tools/commit/aabf5f916c947ab60fe7946bd840fd12a185e6ec)
-- **2026-12-13** · `digit-probe` · **Development:** [Localize report headings without changing structured output (#33)](https://github.com/gcomneno/digit-probe/commit/01f58996ac2df21806794ee5c6b0018774c366b7)
-- **2026-12-13** · `ubuntu-system-tools` · **Docs:** [define presentation-only localization contract (#51)](https://github.com/gcomneno/ubuntu-system-tools/commit/72e41b024da1f19bf3e3fd5bebd429670d1a6055)
-- **2026-12-13** · `lele-manager` · **Feature:** [improve Vault layout and transfer lesson selection (#283)](https://github.com/gcomneno/lele-manager/commit/6c1ebddf3dd3e2ffb8f9b023d9bb97fed5d10b32)
-- **2026-12-13** · `gyte` · **Docs:** [verify yt-dlp before user-level binary installation (#53)](https://github.com/gcomneno/gyte/commit/f427f04be831c9f82c114bf34981e4c7be3fe62e)
 
-_Showing up to 20 selected meaningful updates; 1221 additional update(s) not displayed._
+_Showing up to 20 selected meaningful updates; 1231 additional update(s) not displayed._
 
 </details>
 
