@@ -61,7 +61,7 @@ LEARNING = (
     "oop-in-c-lab",
     "js-lab-didattico",
     "laravel-postgres-docker-baseline",
-    "boardlab",
+    "boardlands",
 )
 
 UPDATE_GENERATOR_PATH = (
@@ -326,6 +326,18 @@ class ProfilePriorityOrderingTests(unittest.TestCase):
                 text,
                 f"{path}: legacy GYTE Study Tools name must be absent",
             )
+
+    def test_boardlands_uses_canonical_repository_identity(self) -> None:
+        self.assertIn("gcomneno/boardlands", UPDATE_GENERATOR.CURATED_REPOSITORIES)
+        self.assertNotIn("gcomneno/boardlab", UPDATE_GENERATOR.CURATED_REPOSITORIES)
+        for path in README_PATHS:
+            with self.subTest(path=path):
+                text = path.read_text(encoding="utf-8")
+                self.assertIn("[BoardLands](https://github.com/gcomneno/boardlands)", text)
+                self.assertIn("https://gcomneno.github.io/boardlands/dado-goal/", text)
+                self.assertNotIn("https://github.com/gcomneno/boardlab", text)
+                self.assertNotIn("https://gcomneno.github.io/boardlab/", text)
+                self.assertNotIn("`boardlab`", text)
 
     def test_forbidden_showcase_links_are_absent(self) -> None:
         for path in README_PATHS:

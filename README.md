@@ -28,7 +28,7 @@
 
 - **Atelier-Kit** · A storefront kit. Update photos and copy in Studio; use Signal Clouds to ask a few questions on a product page and prepare a more useful WhatsApp message. [Source code](https://github.com/gcomneno/atelier-kit) · [Jeweler showcase example](https://lume-di-forgia-atelier-kit.light-lark-5639.chatgpt.site/) (fictional workshop; no message is sent).
 - **LeLe Manager** · Find the procedure that still applies without digging through old chats. [Download the public release](https://github.com/gcomneno/lele-manager/releases/tag/v1.13.0).
-- **BoardLab** · Original games and experiments in deterministic rules. [Play Tre Sigilli — Classic Edition in your browser](https://gcomneno.itch.io/tre-sigilli).
+- **BoardLands** · Original games and experiments in deterministic rules. [Play Tre Sigilli — Classic Edition in your browser](https://gcomneno.itch.io/tre-sigilli).
 
 ### Backend and open source in practice
 
@@ -199,11 +199,11 @@ I turn study into documented, reproducible paths rather than presenting learning
 | Software development | [OOP in C Lab](https://github.com/gcomneno/oop-in-c-lab) | Object layout, manual virtual dispatch, runtime type identity and checked downcasting |
 | Software development | [JavaScript Lab](https://github.com/gcomneno/js-lab-didattico) | JavaScript and TypeScript middleware pipelines and reusable design patterns, with executable tests |
 | Software development | [Laravel PostgreSQL Docker Baseline](https://github.com/gcomneno/laravel-postgres-docker-baseline) | Reusable Laravel 13 + PHP 8.3 + PostgreSQL 17 Docker Compose baseline with explicit local runtime boundaries, PostgreSQL healthcheck and executable health-contract test |
-| Game-engine architecture | [BoardLab](https://github.com/gcomneno/boardlab) | Generic game-engine architecture and reproducible search/AI experiments, with Tre Sigilli as an Android learning implementation featuring offline single-player, game-state persistence and emulator-based UI tests |
+| Game-engine architecture | [BoardLands](https://github.com/gcomneno/boardlands) | Generic game-engine architecture and reproducible search/AI experiments, with Tre Sigilli as an Android learning implementation featuring offline single-player, game-state persistence and emulator-based UI tests |
 
-## 🎮 PLAY & EXPLORE · BOARDLAB
+## 🎮 PLAY & EXPLORE · BOARDLANDS
 
-BoardLab brings together original games and experiments in deterministic rules, game-state management, search and interactive software.
+BoardLands brings together original games and experiments in deterministic rules, game-state management, search and interactive software.
 
 ### 🎲 Tre Sigilli — Classic Edition
 
@@ -215,29 +215,29 @@ Exhaustive computational analysis of the Classic 4×4 rules establishes a draw u
 
 The research acknowledges the initial observations of Ahmad (agent-3025), an AI agent on iLands. External differential comparison and human peer review remain outstanding.
 
-[Play online](https://gcomneno.itch.io/tre-sigilli) · [Reproducible research](https://github.com/gcomneno/boardlab/blob/9a6a0010f699128379102b306e50a9fb940ef5cd/docs/research/tre-sigilli-classic.md) · [Historical web release 0.2.0](https://github.com/gcomneno/boardlab/releases/tag/tre-sigilli-web-v0.2.0)
+[Play online](https://gcomneno.itch.io/tre-sigilli) · [Reproducible research](https://github.com/gcomneno/boardlands/blob/9a6a0010f699128379102b306e50a9fb940ef5cd/docs/research/tre-sigilli-classic.md) · [Historical web release 0.2.0](https://github.com/gcomneno/boardlands/releases/tag/tre-sigilli-web-v0.2.0)
 
 ### ⚽ Dado Goal!
 
 A football dice game featuring single-player matches, online multiplayer and cup competitions.
 
-[Play on itch.io](https://gcomneno.itch.io/dado-goal) · [GitHub Pages](https://gcomneno.github.io/boardlab/dado-goal/) · [Extended 1.3.0](https://github.com/gcomneno/boardlab/releases/tag/dado-goal-extended-v1.3.0) · [Online multiplayer](https://dado-goal-multiplayer.giancarlo-cicellyn.workers.dev/multiplayer.html)
+[Play on itch.io](https://gcomneno.itch.io/dado-goal) · [GitHub Pages](https://gcomneno.github.io/boardlands/dado-goal/) · [Extended 1.3.0](https://github.com/gcomneno/boardlands/releases/tag/dado-goal-extended-v1.3.0) · [Online multiplayer](https://dado-goal-multiplayer.giancarlo-cicellyn.workers.dev/multiplayer.html)
 
 ### 🐦 L'Arca di Darwin
 
 A free educational puzzle in Italian about ecology, biodiversity and environmental decisions. Complete six missions and enter the offline arcade Hall of Fame, with daily and all-time leaderboards.
 
-[Play online](https://gcomneno.itch.io/larca-di-darwin) · [Arcade Edition 1.1.0](https://github.com/gcomneno/boardlab/releases/tag/arca-di-darwin-v1.1.0)
+[Play online](https://gcomneno.itch.io/larca-di-darwin) · [Arcade Edition 1.1.0](https://github.com/gcomneno/boardlands/releases/tag/arca-di-darwin-v1.1.0)
 
 ### ⏳ ChronoOops!
 
 A deterministic time-travel game with five missions, all playable in 3D. The 3D desktop package is available for Linux x86-64 and verified on Ubuntu 24.04.
 
-[Game page](https://gcomneno.itch.io/chrono-ops) · [Download ChronoOops! 3D v1.4.0](https://github.com/gcomneno/boardlab/releases/tag/chrono-oops-v1.4.0)
+[Game page](https://gcomneno.itch.io/chrono-ops) · [Download ChronoOops! 3D v1.4.0](https://github.com/gcomneno/boardlands/releases/tag/chrono-oops-v1.4.0)
 
 **Engineering perspective:** explicit state transitions, deterministic behavior, testability and game-engine design.
 
-[Explore BoardLab source code](https://github.com/gcomneno/boardlab)
+[Explore BoardLands source code](https://github.com/gcomneno/boardlands)
 
 ---
 
@@ -270,15 +270,15 @@ A deterministic time-travel game with five missions, all playable in 3D. The 3D 
 
 - **2026-12-27** · `cashflow-studio` · **Release:** [CashFlow Studio — KISS Edition 0.4](https://github.com/gcomneno/cashflow-studio/releases/tag/v0.4.0)
 - **2026-12-27** · `cashflow-studio` · **Feature:** [complete encrypted document qualification](https://github.com/gcomneno/cashflow-studio/commit/f5946ea3a678113cdcc3ab8ae05a1bb416999c73)
-- **2026-12-26** · `boardlab` · **Docs:** [consolidate Classic release evidence and architectural lessons (#174)](https://github.com/gcomneno/boardlab/commit/9a6a0010f699128379102b306e50a9fb940ef5cd)
-- **2026-12-26** · `boardlab` · **Docs:** [finalize bilingual publication copy (#173)](https://github.com/gcomneno/boardlab/commit/71b5c17d011c0a07794a1c5ae945c7580b51a085)
+- **2026-12-26** · `boardlands` · **Docs:** [consolidate Classic release evidence and architectural lessons (#174)](https://github.com/gcomneno/boardlands/commit/9a6a0010f699128379102b306e50a9fb940ef5cd)
+- **2026-12-26** · `boardlands` · **Docs:** [finalize bilingual publication copy (#173)](https://github.com/gcomneno/boardlands/commit/71b5c17d011c0a07794a1c5ae945c7580b51a085)
 
 <details>
 <summary>More recent meaningful updates</summary>
 
 - **2026-12-25** · `janus` · **Docs:** [announce JANUS8664 public binary availability](https://github.com/gcomneno/janus/commit/8babc44e7b29c47e2f5a3d6aa1c6b86bb85144bd)
 - **2026-12-25** · `janus` · **Release:** [JANUS8664 v0.1.0 — First Public Release](https://github.com/gcomneno/janus/releases/tag/v0.1.0)
-- **2026-12-25** · `boardlab` · **Fix:** [satisfy repository checks and preserve Classic qualification (#167)](https://github.com/gcomneno/boardlab/commit/ab9ef7683c7d9fe5f300a32af3fdc92c12323900)
+- **2026-12-25** · `boardlands` · **Fix:** [satisfy repository checks and preserve Classic qualification (#167)](https://github.com/gcomneno/boardlands/commit/ab9ef7683c7d9fe5f300a32af3fdc92c12323900)
 - **2026-12-25** · `janus` · **Docs:** [link GiadaWare editorial reflection](https://github.com/gcomneno/janus/commit/afdfc20e648216b32f64b4336b91aac6335c5f60)
 - **2026-12-18** · `rockcraft` · **Development:** [oci: set default PATH when missing or empty](https://github.com/gcomneno/rockcraft/commit/2b83102df91671ebf250e23ec04f520bcdb64425)
 - **2026-12-15** · `cashflow-studio` · **Feature:** [establish secure dual-edition CashFlow foundation](https://github.com/gcomneno/cashflow-studio/commit/93204321b4307141ea73ef7035fd2295ccb3665e)
