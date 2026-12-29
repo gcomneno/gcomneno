@@ -424,6 +424,16 @@ Technical qualification is not independent legal certification.
 
 Portfolio category, lifecycle and visibility remain unchanged.
 
+## 2026-12-29 — BoardLands repository identity
+
+The public repository previously named `boardlab` is now
+[`boardlands`](https://github.com/gcomneno/boardlands).
+
+Its Learning & Education / LAB / KEEP classification is unchanged.
+The current bilingual profile and positive Latest Updates allowlist use
+the canonical repository identity. The dated historical inventory and
+its counts remain unchanged.
+
 # Presentation policy
 
 The profile README should remain selective. It should emphasize, in order:

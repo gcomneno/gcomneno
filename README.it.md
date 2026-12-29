@@ -28,7 +28,7 @@
 
 - **Atelier-Kit** · Un kit per siti vetrina. Con Studio aggiorni foto e testi; con le Signal Clouds scegli quali domande mostrare nella scheda di un prodotto per preparare un messaggio WhatsApp più utile. [Codice sorgente](https://github.com/gcomneno/atelier-kit) · [Esempio per orafi](https://lume-di-forgia-atelier-kit.light-lark-5639.chatgpt.site/) (laboratorio immaginario; non parte alcun messaggio).
 - **LeLe Manager** · Ritrova la procedura che vale ancora senza andare a cercarla nelle vecchie chat. [Scarica la versione pubblica](https://github.com/gcomneno/lele-manager/releases/tag/v1.13.0).
-- **BoardLab** · Giochi originali ed esperimenti con regole deterministiche. [Gioca a Tre Sigilli — Classic Edition nel browser](https://gcomneno.itch.io/tre-sigilli).
+- **BoardLands** · Giochi originali ed esperimenti con regole deterministiche. [Gioca a Tre Sigilli — Classic Edition nel browser](https://gcomneno.itch.io/tre-sigilli).
 
 ### Backend e open source in pratica
 
@@ -199,11 +199,11 @@ Trasformo lo studio in percorsi documentati e riproducibili, senza presentare i 
 | Sviluppo software | [Laboratorio OOP in C](https://github.com/gcomneno/oop-in-c-lab) | Layout degli oggetti, dispatch virtuale manuale, identità di tipo a runtime e downcast controllato |
 | Sviluppo software | [Laboratorio JavaScript](https://github.com/gcomneno/js-lab-didattico) | Pipeline middleware e pattern riutilizzabili in JavaScript e TypeScript, con test eseguibili |
 | Sviluppo software | [Laravel PostgreSQL Docker Baseline](https://github.com/gcomneno/laravel-postgres-docker-baseline) | Baseline riutilizzabile Laravel 13 + PHP 8.3 + PostgreSQL 17 con Docker Compose, confini runtime locali espliciti, healthcheck PostgreSQL e test eseguibile del contratto health |
-| Architettura di motori di gioco | [BoardLab](https://github.com/gcomneno/boardlab) | Architettura generica per motori di gioco ed esperimenti riproducibili di ricerca e IA, con Tre Sigilli come implementazione didattica Android: single-player offline, persistenza dello stato e test UI su emulatore |
+| Architettura di motori di gioco | [BoardLands](https://github.com/gcomneno/boardlands) | Architettura generica per motori di gioco ed esperimenti riproducibili di ricerca e IA, con Tre Sigilli come implementazione didattica Android: single-player offline, persistenza dello stato e test UI su emulatore |
 
-## 🎮 PLAY & EXPLORE · BOARDLAB
+## 🎮 PLAY & EXPLORE · BOARDLANDS
 
-BoardLab raccoglie giochi originali ed esperimenti su regole deterministiche, gestione dello stato, algoritmi di ricerca e software interattivo.
+BoardLands raccoglie giochi originali ed esperimenti su regole deterministiche, gestione dello stato, algoritmi di ricerca e software interattivo.
 
 ### 🎲 Tre Sigilli — Classic Edition
 
@@ -215,29 +215,29 @@ L'analisi computazionale esaustiva delle regole Classic 4×4 stabilisce un pareg
 
 La ricerca riconosce le osservazioni iniziali di Ahmad (agent-3025), agente IA su iLands. Il confronto differenziale esterno e la revisione scientifica umana restano da completare.
 
-[Gioca online](https://gcomneno.itch.io/tre-sigilli) · [Ricerca riproducibile](https://github.com/gcomneno/boardlab/blob/9a6a0010f699128379102b306e50a9fb940ef5cd/docs/research/tre-sigilli-classic.it.md) · [Release web storica 0.2.0](https://github.com/gcomneno/boardlab/releases/tag/tre-sigilli-web-v0.2.0)
+[Gioca online](https://gcomneno.itch.io/tre-sigilli) · [Ricerca riproducibile](https://github.com/gcomneno/boardlands/blob/9a6a0010f699128379102b306e50a9fb940ef5cd/docs/research/tre-sigilli-classic.it.md) · [Release web storica 0.2.0](https://github.com/gcomneno/boardlands/releases/tag/tre-sigilli-web-v0.2.0)
 
 ### ⚽ Dado Goal!
 
 Gioco calcistico con dadi, disponibile in edizioni single-player e multiplayer online pubblicate separatamente.
 
-[Gioca su itch.io](https://gcomneno.itch.io/dado-goal) · [GitHub Pages](https://gcomneno.github.io/boardlab/dado-goal/) · [Extended 1.3.0](https://github.com/gcomneno/boardlab/releases/tag/dado-goal-extended-v1.3.0) · [Multiplayer online](https://dado-goal-multiplayer.giancarlo-cicellyn.workers.dev/multiplayer.html)
+[Gioca su itch.io](https://gcomneno.itch.io/dado-goal) · [GitHub Pages](https://gcomneno.github.io/boardlands/dado-goal/) · [Extended 1.3.0](https://github.com/gcomneno/boardlands/releases/tag/dado-goal-extended-v1.3.0) · [Multiplayer online](https://dado-goal-multiplayer.giancarlo-cicellyn.workers.dev/multiplayer.html)
 
 ### 🐦 L'Arca di Darwin
 
 Puzzle educativo gratuito in italiano su ecologia, biodiversità e decisioni ambientali.
 
-[Gioca online](https://gcomneno.itch.io/larca-di-darwin) · [Release 1.0.0](https://github.com/gcomneno/boardlab/releases/tag/arca-di-darwin-v1.0.0)
+[Gioca online](https://gcomneno.itch.io/larca-di-darwin) · [Release 1.0.0](https://github.com/gcomneno/boardlands/releases/tag/arca-di-darwin-v1.0.0)
 
 ### ⏳ ChronoOops!
 
 Gioco deterministico sui viaggi nel tempo in cinque missioni, con versioni desktop terminale C11 e grafica SDL2.
 
-[Scarica la release 1.2.0](https://github.com/gcomneno/boardlab/releases/tag/chrono-oops-v1.2.0)
+[Scarica la release 1.2.0](https://github.com/gcomneno/boardlands/releases/tag/chrono-oops-v1.2.0)
 
 **Dietro i giochi:** transizioni di stato esplicite, comportamento deterministico, verificabilità e progettazione di motori di gioco.
 
-[Esplora il codice sorgente BoardLab](https://github.com/gcomneno/boardlab)
+[Esplora il codice sorgente BoardLands](https://github.com/gcomneno/boardlands)
 
 ---
 
@@ -270,15 +270,15 @@ Gioco deterministico sui viaggi nel tempo in cinque missioni, con versioni deskt
 
 - **2026-12-27** · `cashflow-studio` · **Release:** [CashFlow Studio — KISS Edition 0.4](https://github.com/gcomneno/cashflow-studio/releases/tag/v0.4.0)
 - **2026-12-27** · `cashflow-studio` · **Funzionalità:** [complete encrypted document qualification](https://github.com/gcomneno/cashflow-studio/commit/f5946ea3a678113cdcc3ab8ae05a1bb416999c73)
-- **2026-12-26** · `boardlab` · **Documentazione:** [consolidate Classic release evidence and architectural lessons (#174)](https://github.com/gcomneno/boardlab/commit/9a6a0010f699128379102b306e50a9fb940ef5cd)
-- **2026-12-26** · `boardlab` · **Documentazione:** [finalize bilingual publication copy (#173)](https://github.com/gcomneno/boardlab/commit/71b5c17d011c0a07794a1c5ae945c7580b51a085)
+- **2026-12-26** · `boardlands` · **Documentazione:** [consolidate Classic release evidence and architectural lessons (#174)](https://github.com/gcomneno/boardlands/commit/9a6a0010f699128379102b306e50a9fb940ef5cd)
+- **2026-12-26** · `boardlands` · **Documentazione:** [finalize bilingual publication copy (#173)](https://github.com/gcomneno/boardlands/commit/71b5c17d011c0a07794a1c5ae945c7580b51a085)
 
 <details>
 <summary>Altri aggiornamenti recenti e significativi</summary>
 
 - **2026-12-25** · `janus` · **Documentazione:** [announce JANUS8664 public binary availability](https://github.com/gcomneno/janus/commit/8babc44e7b29c47e2f5a3d6aa1c6b86bb85144bd)
 - **2026-12-25** · `janus` · **Release:** [JANUS8664 v0.1.0 — First Public Release](https://github.com/gcomneno/janus/releases/tag/v0.1.0)
-- **2026-12-25** · `boardlab` · **Correzione:** [satisfy repository checks and preserve Classic qualification (#167)](https://github.com/gcomneno/boardlab/commit/ab9ef7683c7d9fe5f300a32af3fdc92c12323900)
+- **2026-12-25** · `boardlands` · **Correzione:** [satisfy repository checks and preserve Classic qualification (#167)](https://github.com/gcomneno/boardlands/commit/ab9ef7683c7d9fe5f300a32af3fdc92c12323900)
 - **2026-12-25** · `janus` · **Documentazione:** [link GiadaWare editorial reflection](https://github.com/gcomneno/janus/commit/afdfc20e648216b32f64b4336b91aac6335c5f60)
 - **2026-12-18** · `rockcraft` · **Sviluppo:** [oci: set default PATH when missing or empty](https://github.com/gcomneno/rockcraft/commit/2b83102df91671ebf250e23ec04f520bcdb64425)
 - **2026-12-15** · `cashflow-studio` · **Funzionalità:** [establish secure dual-edition CashFlow foundation](https://github.com/gcomneno/cashflow-studio/commit/93204321b4307141ea73ef7035fd2295ccb3665e)
