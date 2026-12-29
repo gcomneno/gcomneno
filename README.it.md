@@ -268,18 +268,21 @@ Gioco deterministico sui viaggi nel tempo in cinque missioni, con versioni deskt
 ## <code>05 · ULTIMI AGGIORNAMENTI</code>
 <!-- updates:start -->
 
-- **2026-12-28** · `boardlands` · **Documentazione:** [update public BoardLands URL](https://github.com/gcomneno/boardlands/commit/695855cd488aaa4c542c6e23cd9435b50a864a7b)
-- **2026-12-28** · `boardlands` · **Correzione:** [initialize synthetic SDL keyboard repeat fields](https://github.com/gcomneno/boardlands/commit/fa0a2c3f5ca8eec702843d6f4eb62a91b262a9b1)
-- **2026-12-28** · `boardlands` · **Correzione:** [qualify selected SDL metadata providers](https://github.com/gcomneno/boardlands/commit/426609223786074276d0455e7441f03ffa846af6)
-- **2026-12-28** · `agnostic-shapes-core` · **Release:** [ASHES v4.0.1 — Unified project and reproducible structural research](https://github.com/gcomneno/agnostic-shapes-core/releases/tag/v4.0.1)
+- **2026-12-29** · `atelier-kit` · **Funzionalità:** [qualify canonical Giada UI package migration and safe News consumption (#387)](https://github.com/gcomneno/atelier-kit/commit/a14d7af95971c8022cb38ee44f781f0d7eefe331)
+- **2026-12-29** · `atelier-kit` · **Correzione:** [open bounded Linux Studio Visitor previews (#386)](https://github.com/gcomneno/atelier-kit/commit/daf1ebf0619c02989a80eb48d33879b164eec2c7)
+- **2026-12-29** · `lele-manager` · **Correzione:** [select and filter multiple authoring tags explicitly (#299)](https://github.com/gcomneno/lele-manager/commit/496363232eb021902c5e7f76d95c2813e22b115f)
+- **2026-12-29** · `lele-manager` · **Sviluppo:** [Present localized safe GUI errors and bounded recovery details (#287) (#298)](https://github.com/gcomneno/lele-manager/commit/623b792f337e26c729e2951e04773499dcad6490)
 
 <details>
 <summary>Altri aggiornamenti recenti e significativi</summary>
 
+- **2026-12-29** · `lele-manager` · **Correzione:** [improve form ergonomics and accessible return to top (#297)](https://github.com/gcomneno/lele-manager/commit/03d446a8832f8b4684241f37aaefb3b4e4fe8de5)
+- **2026-12-29** · `boardlands` · **Sviluppo:** [Refine independent CI inputs and Tre Sigilli module coverage (#172) (#181)](https://github.com/gcomneno/boardlands/commit/5650a7ab781862ba6197cba1531ead9537ea7a32)
+- **2026-12-29** · `boardlands` · **Funzionalità:** [implement and qualify M002 mathematical core](https://github.com/gcomneno/boardlands/commit/445baf9e6262483c84b615a5641c4aef299cda1c)
+- **2026-12-29** · `boardlands` · **Documentazione:** [complete bilingual specification](https://github.com/gcomneno/boardlands/commit/1952f6411568c9cb5c7b009670387dca697454ff)
+- **2026-12-28** · `agnostic-shapes-core` · **Release:** [ASHES v4.0.1 — Unified project and reproducible structural research](https://github.com/gcomneno/agnostic-shapes-core/releases/tag/v4.0.1)
 - **2026-12-28** · `agnostic-shapes-core` · **Documentazione:** [finalize distribution-facing metadata](https://github.com/gcomneno/agnostic-shapes-core/commit/612747adac0709a678770812aa426ba53d28bc6a)
 - **2026-12-28** · `agnostic-shapes-core` · **Documentazione:** [admit reproducible ASHES morphology and geometry study](https://github.com/gcomneno/agnostic-shapes-core/commit/6cfd77ce7ad890991240bfa9d377f816edf10b1c)
-- **2026-12-28** · `lele-manager` · **Correzione:** [update native and frontend vulnerable dependencies (#293)](https://github.com/gcomneno/lele-manager/commit/c31779019eaaf51c823815a156270e996b9c185d)
-- **2026-12-28** · `lele-manager` · **Correzione:** [prevent canonical lesson overwrite on create (#291)](https://github.com/gcomneno/lele-manager/commit/fb1ca4de81e68905ba94ff2e00c814d688eaf509)
 - **2026-12-27** · `cashflow-studio` · **Release:** [CashFlow Studio — KISS Edition 0.4](https://github.com/gcomneno/cashflow-studio/releases/tag/v0.4.0)
 - **2026-12-27** · `cashflow-studio` · **Funzionalità:** [complete encrypted document qualification](https://github.com/gcomneno/cashflow-studio/commit/f5946ea3a678113cdcc3ab8ae05a1bb416999c73)
 - **2026-12-25** · `janus` · **Documentazione:** [announce JANUS8664 public binary availability](https://github.com/gcomneno/janus/commit/8babc44e7b29c47e2f5a3d6aa1c6b86bb85144bd)
@@ -289,11 +292,8 @@ Gioco deterministico sui viaggi nel tempo in cinque missioni, con versioni deskt
 - **2026-12-15** · `cashflow-studio` · **Funzionalità:** [establish secure dual-edition CashFlow foundation](https://github.com/gcomneno/cashflow-studio/commit/93204321b4307141ea73ef7035fd2295ccb3665e)
 - **2026-12-14** · `rockcraft` · **Correzione:** [remove snapcraft.yaml reference from expand-extensions (#1103)](https://github.com/gcomneno/rockcraft/commit/28ef8f5b6a3aaeb2175d5b704374a146280b9eb3)
 - **2026-12-14** · `giadaware-ui-components` · **Sviluppo:** [Add the shared bounded CommonMark profile (#88)](https://github.com/gcomneno/giadaware-ui-components/commit/2a4f13188eca7ce84473bd3d55fc0283ce21cba8)
-- **2026-12-14** · `digit-probe` · **Sviluppo:** [Fix release workflow YAML parsing (#36)](https://github.com/gcomneno/digit-probe/commit/9239d2b486ce3bd781af5459cc3da11dd3485d5d)
-- **2026-12-13** · `atelier-kit` · **Correzione:** [report the preview request without claiming browser launch (#384)](https://github.com/gcomneno/atelier-kit/commit/a6b82231736a151d974d4d41e54400a53447442d)
-- **2026-12-13** · `digit-probe` · **Funzionalità:** [translate explicit human report text (#35)](https://github.com/gcomneno/digit-probe/commit/a47f133ea7f0ab9c349a69ca1e66116dfbc7e067)
 
-_Sono mostrati fino a 20 aggiornamenti significativi selezionati; 1231 aggiornamenti aggiuntivi non visualizzati._
+_Sono mostrati fino a 20 aggiornamenti significativi selezionati; 1243 aggiornamenti aggiuntivi non visualizzati._
 
 </details>
 
