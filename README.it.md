@@ -181,7 +181,7 @@ Questi repository usano esperimenti software riproducibili per studiare struttur
 | Area | Progetto | Focus tecnico |
 | --- | --- | --- |
 | Struttura dell'informazione | [JANUS8664](https://github.com/gcomneno/janus) | Dualità, simmetria ed equivalenza informativa mediante rappresentazioni contestuali reversibili. [Riflessione sulla ricerca](https://giadaware-portal.giancarlo-cicellyn.workers.dev/riflessioni/habemus-janus/) |
-| Algebra strutturale ricorsiva | [Agnostic SHAPES Core (ASHES)](https://github.com/gcomneno/agnostic-shapes-core) | Core strutturale ricorsivo indipendente dall'interpretazione per forme finite radicate non piane, con edit intrinseci ADD/REMOVE, strumenti di ricerca/distanza strutturale e rappresentazione neutrale tensor/STR. Dalla v4.0.0 il core mantenuto è distribuito autonomamente; PETRA v0.1.0 (primi/esponenti, LRPE) e COLLATZ v0.1.0 sono distribuzioni interpretative separate, non incluse nel runtime del core |
+| Algebra strutturale ricorsiva | [Agnostic SHAPES Core (ASHES)](https://github.com/gcomneno/agnostic-shapes-core) | Core strutturale ricorsivo indipendente dall'interpretazione per forme finite radicate non piane, con edit intrinseci ADD/REMOVE, strumenti di ricerca/distanza strutturale e rappresentazione neutrale tensor/STR. Dalla v4.0.0 il core mantenuto è distribuito autonomamente; PETRA v0.1.0 (primi/esponenti, LRPE) e COLLATZ v0.1.0 sono distribuzioni interpretative separate, non incluse nel runtime del core. [Release pubblica ASHES v4.0.1](https://github.com/gcomneno/agnostic-shapes-core/releases/tag/v4.0.1) |
 | Analisi di sequenze | [Digit Probe](https://github.com/gcomneno/digit-probe) | Casualità, comprimibilità, autocorrelazione, n-grammi e pattern di tipo Schur tramite un'API di analisi riutilizzabile |
 | Analisi della struttura modulare | [Midas](https://github.com/gcomneno/midas) | Impronte modulari deterministiche, localizzazione delle anomalie e confronto strutturale senza claim predittivi |
 | Modellazione stocastica a stati finiti | [Lotto Digit Coverage Dynamics](https://github.com/gcomneno/lotto-digit-coverage-dynamics) | Modelli di Markov assorbenti esatti, verifica esaustiva del kernel, analisi dei segnali storici, contratti applicativi versionati e GUI di ricerca locale riproducibile |
@@ -225,9 +225,9 @@ Gioco calcistico con dadi, disponibile in edizioni single-player e multiplayer o
 
 ### 🐦 L'Arca di Darwin
 
-Puzzle educativo gratuito in italiano su ecologia, biodiversità e decisioni ambientali.
+Puzzle educativo gratuito in italiano su ecologia, biodiversità e decisioni ambientali. Completa sei missioni ed entra nella Hall of Fame arcade offline, con classifiche giornaliere e di sempre.
 
-[Gioca online](https://gcomneno.itch.io/larca-di-darwin) · [Release 1.0.0](https://github.com/gcomneno/boardlands/releases/tag/arca-di-darwin-v1.0.0)
+[Gioca online](https://gcomneno.itch.io/larca-di-darwin) · [Arcade Edition 1.1.0](https://github.com/gcomneno/boardlands/releases/tag/arca-di-darwin-v1.1.0)
 
 ### ⏳ ChronoOops!
 
