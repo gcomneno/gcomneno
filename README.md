@@ -268,32 +268,32 @@ A deterministic time-travel game with five missions, playable in 3D directly in 
 ## <code>05 · LATEST UPDATES</code>
 <!-- updates:start -->
 
-- **2026-12-29** · `lele-manager` · **Fix:** [patch frontend development dependency vulnerabilities (#301)](https://github.com/gcomneno/lele-manager/commit/32210056efd463d9e38874588931301e87a4d927)
-- **2026-12-29** · `boardlands` · **Development:** [research(tre-sigilli): qualify Mini candidate and screen maneuver duration (#193)](https://github.com/gcomneno/boardlands/commit/4d6afd769333cde221baa10cd2d1a1b3df922da0)
-- **2026-12-29** · `boardlands` · **Feature:** [calibrated profiles and exact Classic opponent (#191)](https://github.com/gcomneno/boardlands/commit/8327d5dc2121aa83bc2800f35d6abaac332d01aa)
-- **2026-12-29** · `boardlands` · **Feature:** [add oracle-qualified strategic challenges (#190)](https://github.com/gcomneno/boardlands/commit/8a2f30c9bd513380c8087560fea909e3bac059b9)
+- **2026-12-30** · `lele-manager` · **Docs:** [finalize v1.14.0 changelog (#303)](https://github.com/gcomneno/lele-manager/commit/f51310fb160a1d63895cc9fc7244f601ee35dba0)
+- **2026-12-30** · `lele-manager` · **Release:** [LeLe Manager v1.14.0](https://github.com/gcomneno/lele-manager/releases/tag/v1.14.0)
+- **2026-12-30** · `janus` · **Release:** [JANUS v0.2.0 — Predictive Engine](https://github.com/gcomneno/janus/releases/tag/v0.2.0)
+- **2026-12-30** · `janus` · **Docs:** [announce JANUS v0.2.0](https://github.com/gcomneno/janus/commit/2690c8bd5710ea850ae785145874da8c24c94a41)
 
 <details>
 <summary>More recent meaningful updates</summary>
 
-- **2026-12-29** · `lele-manager` · **Feature:** [inherit selected metadata into related drafts (#300)](https://github.com/gcomneno/lele-manager/commit/678c3fa07bb7c2d5f4060ec06b42ea0902ad53ba)
+- **2026-12-29** · `boardlands` · **Fix:** [update Electron runtime and lock desktop packaging (#194)](https://github.com/gcomneno/boardlands/commit/0252725d6dd8b293cdf53a4fdc2770bf1640db54)
+- **2026-12-29** · `lele-manager` · **Fix:** [patch frontend development dependency vulnerabilities (#301)](https://github.com/gcomneno/lele-manager/commit/32210056efd463d9e38874588931301e87a4d927)
+- **2026-12-29** · `boardlands` · **Development:** [research(tre-sigilli): qualify Mini candidate and screen maneuver duration (#193)](https://github.com/gcomneno/boardlands/commit/4d6afd769333cde221baa10cd2d1a1b3df922da0)
+- **2026-12-29** · `boardlands` · **Feature:** [calibrated profiles and exact Classic opponent (#191)](https://github.com/gcomneno/boardlands/commit/8327d5dc2121aa83bc2800f35d6abaac332d01aa)
 - **2026-12-29** · `oeis-probe` · **Fix:** [align CodeQL security update and group sub-actions (#13)](https://github.com/gcomneno/oeis-probe/commit/762d9f2d9738c2fd4c5ca8642eefbbb2e974ee1e)
 - **2026-12-29** · `atelier-kit` · **Feature:** [qualify canonical Giada UI package migration and safe News consumption (#387)](https://github.com/gcomneno/atelier-kit/commit/a14d7af95971c8022cb38ee44f781f0d7eefe331)
 - **2026-12-29** · `atelier-kit` · **Fix:** [open bounded Linux Studio Visitor previews (#386)](https://github.com/gcomneno/atelier-kit/commit/daf1ebf0619c02989a80eb48d33879b164eec2c7)
-- **2026-12-29** · `lele-manager` · **Fix:** [select and filter multiple authoring tags explicitly (#299)](https://github.com/gcomneno/lele-manager/commit/496363232eb021902c5e7f76d95c2813e22b115f)
+- **2026-12-29** · `atelier-kit` · **Fix:** [route Linux Studio previews through bounded native opener](https://github.com/gcomneno/atelier-kit/commit/4241ec580637415d39ea927d9d925ac544738d53)
 - **2026-12-28** · `agnostic-shapes-core` · **Release:** [ASHES v4.0.1 — Unified project and reproducible structural research](https://github.com/gcomneno/agnostic-shapes-core/releases/tag/v4.0.1)
 - **2026-12-28** · `agnostic-shapes-core` · **Docs:** [finalize distribution-facing metadata](https://github.com/gcomneno/agnostic-shapes-core/commit/612747adac0709a678770812aa426ba53d28bc6a)
 - **2026-12-28** · `agnostic-shapes-core` · **Docs:** [admit reproducible ASHES morphology and geometry study](https://github.com/gcomneno/agnostic-shapes-core/commit/6cfd77ce7ad890991240bfa9d377f816edf10b1c)
 - **2026-12-27** · `cashflow-studio` · **Release:** [CashFlow Studio — KISS Edition 0.4](https://github.com/gcomneno/cashflow-studio/releases/tag/v0.4.0)
 - **2026-12-27** · `cashflow-studio` · **Feature:** [complete encrypted document qualification](https://github.com/gcomneno/cashflow-studio/commit/f5946ea3a678113cdcc3ab8ae05a1bb416999c73)
 - **2026-12-25** · `janus` · **Docs:** [announce JANUS8664 public binary availability](https://github.com/gcomneno/janus/commit/8babc44e7b29c47e2f5a3d6aa1c6b86bb85144bd)
-- **2026-12-25** · `janus` · **Release:** [JANUS8664 v0.1.0 — First Public Release](https://github.com/gcomneno/janus/releases/tag/v0.1.0)
-- **2026-12-25** · `janus` · **Docs:** [link GiadaWare editorial reflection](https://github.com/gcomneno/janus/commit/afdfc20e648216b32f64b4336b91aac6335c5f60)
 - **2026-12-15** · `cashflow-studio` · **Feature:** [establish secure dual-edition CashFlow foundation](https://github.com/gcomneno/cashflow-studio/commit/93204321b4307141ea73ef7035fd2295ccb3665e)
 - **2026-12-14** · `giadaware-ui-components` · **Development:** [Add the shared bounded CommonMark profile (#88)](https://github.com/gcomneno/giadaware-ui-components/commit/2a4f13188eca7ce84473bd3d55fc0283ce21cba8)
-- **2026-12-14** · `digit-probe` · **Development:** [Fix release workflow YAML parsing (#36)](https://github.com/gcomneno/digit-probe/commit/9239d2b486ce3bd781af5459cc3da11dd3485d5d)
 
-_Showing up to 20 selected meaningful updates; 1256 additional update(s) not displayed._
+_Showing up to 20 selected meaningful updates; 1262 additional update(s) not displayed._
 
 </details>
 
