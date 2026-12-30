@@ -233,7 +233,7 @@ A free educational puzzle in Italian about ecology, biodiversity and environment
 
 A deterministic time-travel game with five missions, playable in 3D directly in the browser, with keyboard/mouse or touch controls. Mobile browser emulation has been qualified; physical smartphones and Safari have not yet been tested. The Linux x86-64 desktop package remains available.
 
-[Play 3D online](https://gcomneno.github.io/boardlands/chrono-oops/) · [Game page](https://gcomneno.itch.io/chrono-ops) · [Download ChronoOops! 3D v1.4.0](https://github.com/gcomneno/boardlands/releases/tag/chrono-oops-v1.4.0)
+[Play 3D online](https://gcomneno.github.io/boardlands/chrono-oops/) · [Game page](https://gcomneno.itch.io/chrono-ops) · [Web Edition 1.0.0](https://github.com/gcomneno/boardlands/releases/tag/chrono-oops-web-v1.0.0) · [Download ChronoOops! 3D v1.4.0](https://github.com/gcomneno/boardlands/releases/tag/chrono-oops-v1.4.0)
 
 **Engineering perspective:** explicit state transitions, deterministic behavior, testability and game-engine design.
 
