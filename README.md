@@ -26,7 +26,7 @@
 
 ### Start with something you can try
 
-- **Atelier-Kit** · A storefront kit. Update photos and copy in Studio; use Signal Clouds to prepare a more useful WhatsApp message. [Source code](https://github.com/gcomneno/atelier-kit) · [Generic demo](https://atelier-kit-public-demo.vercel.app/) · [Jeweler demo](https://lume-di-forgia-atelier-kit.light-lark-5639.chatgpt.site/) · [Window and door demo](https://linea-infissi-anteprima.light-lark-5639.chatgpt.site/) ([Linea Infissi 1.0.0](https://github.com/gcomneno/linea-infissi-demo/releases/tag/v1.0.0)). Demo messages are not sent.
+- **Atelier-Kit** · A storefront kit. Update photos and copy in Studio; use Signal Clouds to prepare a more useful WhatsApp message. [Source code](https://github.com/gcomneno/atelier-kit) · [Jeweler demo](https://lume-di-forgia-atelier-kit.light-lark-5639.chatgpt.site/) · [Window and door demo](https://linea-infissi-anteprima.light-lark-5639.chatgpt.site/) ([Linea Infissi 1.0.0](https://github.com/gcomneno/linea-infissi-demo/releases/tag/v1.0.0)). Demo messages are not sent.
 - **LeLe Manager** · Find the procedure that still applies without digging through old chats. [Download the public release](https://github.com/gcomneno/lele-manager/releases/tag/v1.14.0).
 - **BoardLands** · Original games and experiments in deterministic rules. [Play Tre Sigilli — Classic Edition in your browser](https://gcomneno.itch.io/tre-sigilli).
 
