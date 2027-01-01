@@ -26,7 +26,7 @@
 
 ### Da provare
 
-- **Atelier-Kit** · Un kit per siti vetrina. Con Studio aggiorni foto e testi; con le Signal Clouds scegli quali domande mostrare nella scheda di un prodotto per preparare un messaggio WhatsApp più utile. [Codice sorgente](https://github.com/gcomneno/atelier-kit) · [Esempio per orafi](https://lume-di-forgia-atelier-kit.light-lark-5639.chatgpt.site/) (laboratorio immaginario; non parte alcun messaggio).
+- **Atelier-Kit** · Un kit per siti vetrina. Con Studio aggiorni foto e testi; con le Signal Clouds scegli quali domande mostrare nella scheda di un prodotto per preparare un messaggio WhatsApp più utile. [Codice sorgente](https://github.com/gcomneno/atelier-kit) · [Esempio per orafi](https://lume-di-forgia-atelier-kit.light-lark-5639.chatgpt.site/) · [Esempio per infissi](https://linea-infissi-anteprima.light-lark-5639.chatgpt.site/) ([Linea Infissi 1.0.0](https://github.com/gcomneno/linea-infissi-demo/releases/tag/v1.0.0)). Nessun messaggio viene inviato automaticamente.
 - **LeLe Manager** · Ritrova la procedura che vale ancora senza andare a cercarla nelle vecchie chat. [Scarica la versione pubblica](https://github.com/gcomneno/lele-manager/releases/tag/v1.14.0).
 - **BoardLands** · Giochi originali ed esperimenti con regole deterministiche. [Gioca a Tre Sigilli — Classic Edition nel browser](https://gcomneno.itch.io/tre-sigilli).
 
