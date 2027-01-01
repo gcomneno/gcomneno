@@ -39,7 +39,7 @@
 | Project | Official release | What it does | What it demonstrates |
 | --- | --- | --- | --- |
 | [JANUS8664](https://github.com/gcomneno/janus) | [v0.2.0](https://github.com/gcomneno/janus/releases/tag/v0.2.0) | Technically qualified lossless compression engine with JANUS-P OPT, v2 container writing and v1 archive reading; available as proprietary freeware for Linux x86_64 | C++20, GMP, binary format design, bit-perfect reconstruction and experimental qualification |
-| [Atelier-Kit](https://github.com/gcomneno/atelier-kit) | [v0.5.1](https://github.com/gcomneno/atelier-kit/releases/tag/v0.5.1) | Provides a configurable showcase kit with local Studio, Atelier Desktop and separately configured private Hosted Studio authoring, content-driven catalog workflows and deployment tooling | SvelteKit product architecture, explicit Visitor/local/hosted authority boundaries, atomic repository mutations, desktop delivery, downstream Giada UI adoption and a public showcase demo |
+| [Atelier-Kit](https://github.com/gcomneno/atelier-kit) | [v0.6.0](https://github.com/gcomneno/atelier-kit/releases/tag/v0.6.0) | Provides a configurable showcase kit with local Studio, Atelier Desktop and separately configured private Hosted Studio authoring, content-driven catalog workflows and deployment tooling | SvelteKit product architecture, explicit Visitor/local/hosted authority boundaries, atomic repository mutations, desktop delivery, downstream Giada UI adoption and a public showcase demo |
 | [CashFlow Studio](https://github.com/gcomneno/cashflow-studio) | [v0.4.0](https://github.com/gcomneno/cashflow-studio/releases/tag/v0.4.0) | Simulates personal cash flow across multiple accounts, with interactive forecasts and offline data management | Deterministic financial arithmetic, non-destructive simulation, local-first persistence and reproducible standalone builds |
 | [Smart File Organizer](https://github.com/gcomneno/smart-file-organizer) | [v0.6.0](https://github.com/gcomneno/smart-file-organizer/releases/tag/v0.6.0) | Analyzes files, previews an organization plan and moves them only when explicitly requested | Deterministic file automation, explicit dry-run workflows, explainable decisions, filesystem verification and read-only recovery planning |
 | [LeLe Manager](https://github.com/gcomneno/lele-manager) | [v1.14.0](https://github.com/gcomneno/lele-manager/releases/tag/v1.14.0) | Collects, searches and reuses textual lessons learned through Markdown, CLI, GUI and API workflows, with multi-vault management and optional Ask Vault synthesis | Local-first data, JSONL persistence, multi-vault filesystem isolation, API boundaries, optional AI integration and packaged desktop delivery |
@@ -268,22 +268,22 @@ A deterministic time-travel game with five missions, playable in 3D directly in 
 ## <code>05 · LATEST UPDATES</code>
 <!-- updates:start -->
 
+- **2026-12-31** · `boardlands` · **Release:** [ChronoOops! 3D Web Edition 1.0.1](https://github.com/gcomneno/boardlands/releases/tag/chrono-oops-web-v1.0.1)
+- **2026-12-31** · `boardlands` · **Fix:** [reveal mission animations after actions (#198)](https://github.com/gcomneno/boardlands/commit/74aa9b261b532f318f8669beef59f7b3ec59a264)
+- **2026-12-30** · `atelier-kit` · **Release:** [Atelier-Kit v0.6.0](https://github.com/gcomneno/atelier-kit/releases/tag/v0.6.0)
 - **2026-12-30** · `atelier-kit` · **Fix:** [remediate critical Vite advisory (#389)](https://github.com/gcomneno/atelier-kit/commit/979b858abda4599278784d12f24e9aec26dfd56d)
-- **2026-12-30** · `lele-manager` · **Fix:** [refine UAT layout and navigation ergonomics (#310)](https://github.com/gcomneno/lele-manager/commit/df3fc57e1997e76c81f173555d375875347cbb0e)
-- **2026-12-30** · `lele-manager` · **Fix:** [support single-topic Vaults as an expected state (#309)](https://github.com/gcomneno/lele-manager/commit/08a6f4b426afffd3a08dfe7cf195abfb016e451a)
-- **2026-12-30** · `lele-manager` · **Fix:** [assist canonical lesson reference selection (#308)](https://github.com/gcomneno/lele-manager/commit/c01c278115490422c8cd2df2293a17ed9f715f12)
 
 <details>
 <summary>More recent meaningful updates</summary>
 
+- **2026-12-30** · `lele-manager` · **Fix:** [refine UAT layout and navigation ergonomics (#310)](https://github.com/gcomneno/lele-manager/commit/df3fc57e1997e76c81f173555d375875347cbb0e)
+- **2026-12-30** · `lele-manager` · **Fix:** [support single-topic Vaults as an expected state (#309)](https://github.com/gcomneno/lele-manager/commit/08a6f4b426afffd3a08dfe7cf195abfb016e451a)
+- **2026-12-30** · `lele-manager` · **Fix:** [assist canonical lesson reference selection (#308)](https://github.com/gcomneno/lele-manager/commit/c01c278115490422c8cd2df2293a17ed9f715f12)
 - **2026-12-30** · `atelier-kit` · **Development:** [Add item-scoped Signal Clouds (ADR-0013) (#388)](https://github.com/gcomneno/atelier-kit/commit/449c04fae63b7cf749de2d56c31efaffd18a7768)
 - **2026-12-30** · `boardlands` · **Release:** [ChronoOops! 3D Web Edition 1.0.0](https://github.com/gcomneno/boardlands/releases/tag/chrono-oops-web-v1.0.0)
-- **2026-12-30** · `boardlands` · **Fix:** [qualify unified 3D Web Edition controls and playtest (#196)](https://github.com/gcomneno/boardlands/commit/1bd3561c715ebafd574ff65aff8f80b08d765fde)
-- **2026-12-30** · `boardlands` · **Fix:** [name the temporal protagonist Marty consistently](https://github.com/gcomneno/boardlands/commit/6eaf53577f45761152b464239d105ae88aa6a3b3)
 - **2026-12-30** · `janus` · **Release:** [JANUS v0.2.0 — Predictive Engine](https://github.com/gcomneno/janus/releases/tag/v0.2.0)
 - **2026-12-30** · `janus` · **Docs:** [announce JANUS v0.2.0](https://github.com/gcomneno/janus/commit/2690c8bd5710ea850ae785145874da8c24c94a41)
 - **2026-12-29** · `oeis-probe` · **Fix:** [align CodeQL security update and group sub-actions (#13)](https://github.com/gcomneno/oeis-probe/commit/762d9f2d9738c2fd4c5ca8642eefbbb2e974ee1e)
-- **2026-12-29** · `atelier-kit` · **Feature:** [qualify canonical Giada UI package migration and safe News consumption (#387)](https://github.com/gcomneno/atelier-kit/commit/a14d7af95971c8022cb38ee44f781f0d7eefe331)
 - **2026-12-28** · `agnostic-shapes-core` · **Release:** [ASHES v4.0.1 — Unified project and reproducible structural research](https://github.com/gcomneno/agnostic-shapes-core/releases/tag/v4.0.1)
 - **2026-12-28** · `agnostic-shapes-core` · **Docs:** [finalize distribution-facing metadata](https://github.com/gcomneno/agnostic-shapes-core/commit/612747adac0709a678770812aa426ba53d28bc6a)
 - **2026-12-28** · `agnostic-shapes-core` · **Docs:** [admit reproducible ASHES morphology and geometry study](https://github.com/gcomneno/agnostic-shapes-core/commit/6cfd77ce7ad890991240bfa9d377f816edf10b1c)
@@ -293,7 +293,7 @@ A deterministic time-travel game with five missions, playable in 3D directly in 
 - **2026-12-15** · `cashflow-studio` · **Feature:** [establish secure dual-edition CashFlow foundation](https://github.com/gcomneno/cashflow-studio/commit/93204321b4307141ea73ef7035fd2295ccb3665e)
 - **2026-12-14** · `giadaware-ui-components` · **Development:** [Add the shared bounded CommonMark profile (#88)](https://github.com/gcomneno/giadaware-ui-components/commit/2a4f13188eca7ce84473bd3d55fc0283ce21cba8)
 
-_Showing up to 20 selected meaningful updates; 1260 additional update(s) not displayed._
+_Showing up to 20 selected meaningful updates; 1271 additional update(s) not displayed._
 
 </details>
 
