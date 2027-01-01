@@ -268,19 +268,19 @@ A deterministic time-travel game with five missions, playable in 3D directly in 
 ## <code>05 · LATEST UPDATES</code>
 <!-- updates:start -->
 
+- **2026-12-31** · `boardlands` · **Development:** [deploy(chrono-oops): publish Web Edition 1.0.1](https://github.com/gcomneno/boardlands/commit/b693bdedf6df08610bc2b73cf8d8666fc4ed283f)
 - **2026-12-31** · `boardlands` · **Release:** [ChronoOops! 3D Web Edition 1.0.1](https://github.com/gcomneno/boardlands/releases/tag/chrono-oops-web-v1.0.1)
 - **2026-12-31** · `boardlands` · **Fix:** [reveal mission animations after actions (#198)](https://github.com/gcomneno/boardlands/commit/74aa9b261b532f318f8669beef59f7b3ec59a264)
 - **2026-12-30** · `atelier-kit` · **Release:** [Atelier-Kit v0.6.0](https://github.com/gcomneno/atelier-kit/releases/tag/v0.6.0)
-- **2026-12-30** · `atelier-kit` · **Fix:** [remediate critical Vite advisory (#389)](https://github.com/gcomneno/atelier-kit/commit/979b858abda4599278784d12f24e9aec26dfd56d)
 
 <details>
 <summary>More recent meaningful updates</summary>
 
+- **2026-12-30** · `atelier-kit` · **Docs:** [record v0.6.0 changes and qualification limits](https://github.com/gcomneno/atelier-kit/commit/e4e42d8f1e29253b601429850c4fb5a878ce2448)
+- **2026-12-30** · `atelier-kit` · **Fix:** [remediate critical Vite advisory (#389)](https://github.com/gcomneno/atelier-kit/commit/979b858abda4599278784d12f24e9aec26dfd56d)
 - **2026-12-30** · `lele-manager` · **Fix:** [refine UAT layout and navigation ergonomics (#310)](https://github.com/gcomneno/lele-manager/commit/df3fc57e1997e76c81f173555d375875347cbb0e)
 - **2026-12-30** · `lele-manager` · **Fix:** [support single-topic Vaults as an expected state (#309)](https://github.com/gcomneno/lele-manager/commit/08a6f4b426afffd3a08dfe7cf195abfb016e451a)
 - **2026-12-30** · `lele-manager` · **Fix:** [assist canonical lesson reference selection (#308)](https://github.com/gcomneno/lele-manager/commit/c01c278115490422c8cd2df2293a17ed9f715f12)
-- **2026-12-30** · `atelier-kit` · **Development:** [Add item-scoped Signal Clouds (ADR-0013) (#388)](https://github.com/gcomneno/atelier-kit/commit/449c04fae63b7cf749de2d56c31efaffd18a7768)
-- **2026-12-30** · `boardlands` · **Release:** [ChronoOops! 3D Web Edition 1.0.0](https://github.com/gcomneno/boardlands/releases/tag/chrono-oops-web-v1.0.0)
 - **2026-12-30** · `janus` · **Release:** [JANUS v0.2.0 — Predictive Engine](https://github.com/gcomneno/janus/releases/tag/v0.2.0)
 - **2026-12-30** · `janus` · **Docs:** [announce JANUS v0.2.0](https://github.com/gcomneno/janus/commit/2690c8bd5710ea850ae785145874da8c24c94a41)
 - **2026-12-29** · `oeis-probe` · **Fix:** [align CodeQL security update and group sub-actions (#13)](https://github.com/gcomneno/oeis-probe/commit/762d9f2d9738c2fd4c5ca8642eefbbb2e974ee1e)
@@ -293,7 +293,7 @@ A deterministic time-travel game with five missions, playable in 3D directly in 
 - **2026-12-15** · `cashflow-studio` · **Feature:** [establish secure dual-edition CashFlow foundation](https://github.com/gcomneno/cashflow-studio/commit/93204321b4307141ea73ef7035fd2295ccb3665e)
 - **2026-12-14** · `giadaware-ui-components` · **Development:** [Add the shared bounded CommonMark profile (#88)](https://github.com/gcomneno/giadaware-ui-components/commit/2a4f13188eca7ce84473bd3d55fc0283ce21cba8)
 
-_Showing up to 20 selected meaningful updates; 1271 additional update(s) not displayed._
+_Showing up to 20 selected meaningful updates; 1270 additional update(s) not displayed._
 
 </details>
 
