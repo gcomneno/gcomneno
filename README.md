@@ -268,20 +268,22 @@ A deterministic time-travel game with five missions, playable in 3D directly in 
 ## <code>05 · LATEST UPDATES</code>
 <!-- updates:start -->
 
-- **2027-01-01** · `giadaware-engineering-workflow` · **Docs:** [introduce GEW quick start and comparative adoption guide (#3)](https://github.com/gcomneno/giadaware-engineering-workflow/commit/9eae755b3c6a688487162cdd74ba50486e42cb4a)
-- **2026-12-31** · `boardlands` · **Development:** [deploy(chrono-oops): publish Web Edition 1.0.1](https://github.com/gcomneno/boardlands/commit/b693bdedf6df08610bc2b73cf8d8666fc4ed283f)
-- **2026-12-31** · `boardlands` · **Release:** [ChronoOops! 3D Web Edition 1.0.1](https://github.com/gcomneno/boardlands/releases/tag/chrono-oops-web-v1.0.1)
-- **2026-12-31** · `boardlands` · **Fix:** [reveal mission animations after actions (#198)](https://github.com/gcomneno/boardlands/commit/74aa9b261b532f318f8669beef59f7b3ec59a264)
+- **2027-01-02** · `giadaware-engineering-workflow` · **Docs:** [formalize human decision authority (#4)](https://github.com/gcomneno/giadaware-engineering-workflow/commit/cebff27fe2f79b5b5f91f79b0577b0a49d5899c7)
+- **2027-01-02** · `cashflow-studio` · **Docs:** [feature the CashFlow Studio 0.4 banner (#3)](https://github.com/gcomneno/cashflow-studio/commit/50852120aad17bba6f9e4e683dbb96af79674aec)
+- **2027-01-02** · `boardlands` · **Docs:** [feature public project covers (#200)](https://github.com/gcomneno/boardlands/commit/2fba9aa60916021ecac144ff1d9d3f1fd1b5b065)
+- **2027-01-02** · `atelier-kit` · **Docs:** [feature public project covers (#391)](https://github.com/gcomneno/atelier-kit/commit/32627d07ff839633a68bfbbf680c6b270c3536ed)
 
 <details>
 <summary>More recent meaningful updates</summary>
 
+- **2027-01-02** · `lele-manager` · **Docs:** [feature public project covers (#311)](https://github.com/gcomneno/lele-manager/commit/18bf5a945f1d6affbb10bb96c978a133c3390ec1)
+- **2027-01-02** · `boardlands` · **Docs:** [feature the ChronoOops cover in both READMEs (#199)](https://github.com/gcomneno/boardlands/commit/c9453f95be680e48b08f1033a25563c32c919147)
+- **2027-01-01** · `giadaware-engineering-workflow` · **Docs:** [introduce GEW quick start and comparative adoption guide (#3)](https://github.com/gcomneno/giadaware-engineering-workflow/commit/9eae755b3c6a688487162cdd74ba50486e42cb4a)
+- **2026-12-31** · `boardlands` · **Development:** [deploy(chrono-oops): publish Web Edition 1.0.1](https://github.com/gcomneno/boardlands/commit/b693bdedf6df08610bc2b73cf8d8666fc4ed283f)
 - **2026-12-30** · `atelier-kit` · **Release:** [Atelier-Kit v0.6.0](https://github.com/gcomneno/atelier-kit/releases/tag/v0.6.0)
 - **2026-12-30** · `atelier-kit` · **Docs:** [record v0.6.0 changes and qualification limits](https://github.com/gcomneno/atelier-kit/commit/e4e42d8f1e29253b601429850c4fb5a878ce2448)
-- **2026-12-30** · `atelier-kit` · **Fix:** [remediate critical Vite advisory (#389)](https://github.com/gcomneno/atelier-kit/commit/979b858abda4599278784d12f24e9aec26dfd56d)
 - **2026-12-30** · `lele-manager` · **Fix:** [refine UAT layout and navigation ergonomics (#310)](https://github.com/gcomneno/lele-manager/commit/df3fc57e1997e76c81f173555d375875347cbb0e)
 - **2026-12-30** · `lele-manager` · **Fix:** [support single-topic Vaults as an expected state (#309)](https://github.com/gcomneno/lele-manager/commit/08a6f4b426afffd3a08dfe7cf195abfb016e451a)
-- **2026-12-30** · `lele-manager` · **Fix:** [assist canonical lesson reference selection (#308)](https://github.com/gcomneno/lele-manager/commit/c01c278115490422c8cd2df2293a17ed9f715f12)
 - **2026-12-30** · `janus` · **Release:** [JANUS v0.2.0 — Predictive Engine](https://github.com/gcomneno/janus/releases/tag/v0.2.0)
 - **2026-12-30** · `janus` · **Docs:** [announce JANUS v0.2.0](https://github.com/gcomneno/janus/commit/2690c8bd5710ea850ae785145874da8c24c94a41)
 - **2026-12-29** · `oeis-probe` · **Fix:** [align CodeQL security update and group sub-actions (#13)](https://github.com/gcomneno/oeis-probe/commit/762d9f2d9738c2fd4c5ca8642eefbbb2e974ee1e)
@@ -290,10 +292,8 @@ A deterministic time-travel game with five missions, playable in 3D directly in 
 - **2026-12-28** · `agnostic-shapes-core` · **Docs:** [finalize distribution-facing metadata](https://github.com/gcomneno/agnostic-shapes-core/commit/612747adac0709a678770812aa426ba53d28bc6a)
 - **2026-12-28** · `agnostic-shapes-core` · **Docs:** [admit reproducible ASHES morphology and geometry study](https://github.com/gcomneno/agnostic-shapes-core/commit/6cfd77ce7ad890991240bfa9d377f816edf10b1c)
 - **2026-12-27** · `cashflow-studio` · **Release:** [CashFlow Studio — KISS Edition 0.4](https://github.com/gcomneno/cashflow-studio/releases/tag/v0.4.0)
-- **2026-12-27** · `cashflow-studio` · **Feature:** [complete encrypted document qualification](https://github.com/gcomneno/cashflow-studio/commit/f5946ea3a678113cdcc3ab8ae05a1bb416999c73)
-- **2026-12-25** · `janus` · **Docs:** [announce JANUS8664 public binary availability](https://github.com/gcomneno/janus/commit/8babc44e7b29c47e2f5a3d6aa1c6b86bb85144bd)
 
-_Showing up to 20 selected meaningful updates; 1268 additional update(s) not displayed._
+_Showing up to 20 selected meaningful updates; 1272 additional update(s) not displayed._
 
 </details>
 
