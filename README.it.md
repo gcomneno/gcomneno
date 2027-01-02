@@ -268,14 +268,15 @@ Gioco deterministico sui viaggi nel tempo in cinque missioni, giocabile in 3D di
 ## <code>05 · ULTIMI AGGIORNAMENTI</code>
 <!-- updates:start -->
 
+- **2027-01-01** · `giadaware-engineering-workflow` · **Documentazione:** [introduce GEW quick start and comparative adoption guide (#3)](https://github.com/gcomneno/giadaware-engineering-workflow/commit/9eae755b3c6a688487162cdd74ba50486e42cb4a)
 - **2026-12-31** · `boardlands` · **Sviluppo:** [deploy(chrono-oops): publish Web Edition 1.0.1](https://github.com/gcomneno/boardlands/commit/b693bdedf6df08610bc2b73cf8d8666fc4ed283f)
 - **2026-12-31** · `boardlands` · **Release:** [ChronoOops! 3D Web Edition 1.0.1](https://github.com/gcomneno/boardlands/releases/tag/chrono-oops-web-v1.0.1)
 - **2026-12-31** · `boardlands` · **Correzione:** [reveal mission animations after actions (#198)](https://github.com/gcomneno/boardlands/commit/74aa9b261b532f318f8669beef59f7b3ec59a264)
-- **2026-12-30** · `atelier-kit` · **Release:** [Atelier-Kit v0.6.0](https://github.com/gcomneno/atelier-kit/releases/tag/v0.6.0)
 
 <details>
 <summary>Altri aggiornamenti recenti e significativi</summary>
 
+- **2026-12-30** · `atelier-kit` · **Release:** [Atelier-Kit v0.6.0](https://github.com/gcomneno/atelier-kit/releases/tag/v0.6.0)
 - **2026-12-30** · `atelier-kit` · **Documentazione:** [record v0.6.0 changes and qualification limits](https://github.com/gcomneno/atelier-kit/commit/e4e42d8f1e29253b601429850c4fb5a878ce2448)
 - **2026-12-30** · `atelier-kit` · **Correzione:** [remediate critical Vite advisory (#389)](https://github.com/gcomneno/atelier-kit/commit/979b858abda4599278784d12f24e9aec26dfd56d)
 - **2026-12-30** · `lele-manager` · **Correzione:** [refine UAT layout and navigation ergonomics (#310)](https://github.com/gcomneno/lele-manager/commit/df3fc57e1997e76c81f173555d375875347cbb0e)
@@ -284,16 +285,15 @@ Gioco deterministico sui viaggi nel tempo in cinque missioni, giocabile in 3D di
 - **2026-12-30** · `janus` · **Release:** [JANUS v0.2.0 — Predictive Engine](https://github.com/gcomneno/janus/releases/tag/v0.2.0)
 - **2026-12-30** · `janus` · **Documentazione:** [announce JANUS v0.2.0](https://github.com/gcomneno/janus/commit/2690c8bd5710ea850ae785145874da8c24c94a41)
 - **2026-12-29** · `oeis-probe` · **Correzione:** [align CodeQL security update and group sub-actions (#13)](https://github.com/gcomneno/oeis-probe/commit/762d9f2d9738c2fd4c5ca8642eefbbb2e974ee1e)
+- **2026-12-29** · `giadaware-engineering-workflow` · **Documentazione:** [establish Critical Research Contract (CRC) (#2)](https://github.com/gcomneno/giadaware-engineering-workflow/commit/1167aa4467acf68ec178c9aeeaae6cfc0b37b2cc)
 - **2026-12-28** · `agnostic-shapes-core` · **Release:** [ASHES v4.0.1 — Unified project and reproducible structural research](https://github.com/gcomneno/agnostic-shapes-core/releases/tag/v4.0.1)
 - **2026-12-28** · `agnostic-shapes-core` · **Documentazione:** [finalize distribution-facing metadata](https://github.com/gcomneno/agnostic-shapes-core/commit/612747adac0709a678770812aa426ba53d28bc6a)
 - **2026-12-28** · `agnostic-shapes-core` · **Documentazione:** [admit reproducible ASHES morphology and geometry study](https://github.com/gcomneno/agnostic-shapes-core/commit/6cfd77ce7ad890991240bfa9d377f816edf10b1c)
 - **2026-12-27** · `cashflow-studio` · **Release:** [CashFlow Studio — KISS Edition 0.4](https://github.com/gcomneno/cashflow-studio/releases/tag/v0.4.0)
 - **2026-12-27** · `cashflow-studio` · **Funzionalità:** [complete encrypted document qualification](https://github.com/gcomneno/cashflow-studio/commit/f5946ea3a678113cdcc3ab8ae05a1bb416999c73)
 - **2026-12-25** · `janus` · **Documentazione:** [announce JANUS8664 public binary availability](https://github.com/gcomneno/janus/commit/8babc44e7b29c47e2f5a3d6aa1c6b86bb85144bd)
-- **2026-12-15** · `cashflow-studio` · **Funzionalità:** [establish secure dual-edition CashFlow foundation](https://github.com/gcomneno/cashflow-studio/commit/93204321b4307141ea73ef7035fd2295ccb3665e)
-- **2026-12-14** · `giadaware-ui-components` · **Sviluppo:** [Add the shared bounded CommonMark profile (#88)](https://github.com/gcomneno/giadaware-ui-components/commit/2a4f13188eca7ce84473bd3d55fc0283ce21cba8)
 
-_Sono mostrati fino a 20 aggiornamenti significativi selezionati; 1270 aggiornamenti aggiuntivi non visualizzati._
+_Sono mostrati fino a 20 aggiornamenti significativi selezionati; 1268 aggiornamenti aggiuntivi non visualizzati._
 
 </details>
 
