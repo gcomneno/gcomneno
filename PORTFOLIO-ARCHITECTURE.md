@@ -492,3 +492,10 @@ Future repositories should be created only when they have an explicit answer to 
 4. Should it appear in the public profile now, later, or never?
 
 If those answers are absent, repository creation should default to `REVIEW` rather than silently expanding the portfolio.
+
+## 2027-01-02 — GEW activity-feed admission
+
+GiadaWare Engineering Workflow is explicitly eligible for the public Latest
+Updates feed. This does not promote it to the manually curated project,
+research or learning sections. The profile repository itself remains excluded.
+Public visibility and the existing eligibility and privacy checks still apply.

@@ -135,6 +135,10 @@ class RepositoryEligibilityPolicyTests(IsolatedApiTests):
             "gcomneno/gyte-study-tools",
             MODULE.ALLOWED_REPOSITORIES,
         )
+        self.assertIn(
+            "gcomneno/giadaware-engineering-workflow",
+            MODULE.ALLOWED_REPOSITORIES,
+        )
         self.assertNotIn(
             MODULE.PROFILE_REPO,
             MODULE.ALLOWED_REPOSITORIES,

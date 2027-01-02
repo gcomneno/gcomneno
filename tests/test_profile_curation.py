@@ -289,6 +289,29 @@ class ProfilePriorityOrderingTests(unittest.TestCase):
             "manual Sections 01/03/04 and Latest Updates curated allowlist drifted",
         )
 
+    def test_feed_only_repositories_are_explicit(self) -> None:
+        self.assertEqual(
+            UPDATE_GENERATOR.FEED_ONLY_REPOSITORIES,
+            {"gcomneno/giadaware-engineering-workflow"},
+        )
+        self.assertTrue(
+            UPDATE_GENERATOR.FEED_ONLY_REPOSITORIES
+            <= UPDATE_GENERATOR.ALLOWED_REPOSITORIES
+        )
+        self.assertTrue(
+            UPDATE_GENERATOR.FEED_ONLY_REPOSITORIES.isdisjoint(
+                UPDATE_GENERATOR.CURATED_REPOSITORIES
+            )
+        )
+        for path in README_PATHS:
+            self.assertTrue(
+                UPDATE_GENERATOR.FEED_ONLY_REPOSITORIES.isdisjoint(
+                    extract_manual_curated_repositories(
+                        path.read_text(encoding="utf-8")
+                    )
+                )
+            )
+
     def test_gyte_ai_learning_pipeline_uses_canonical_identity(self) -> None:
         for path in README_PATHS:
             text = path.read_text(encoding="utf-8")

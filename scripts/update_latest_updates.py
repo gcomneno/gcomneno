@@ -60,6 +60,13 @@ CURATED_REPOSITORIES = frozenset(
     }
 )
 
+# Explicitly admitted to the activity feed only, not the manual showcase.
+FEED_ONLY_REPOSITORIES = frozenset(
+    {
+        f"{OWNER_LOGIN}/giadaware-engineering-workflow",
+    }
+)
+
 UPSTREAM_WORK_REPOSITORIES = frozenset(
     {
         f"{OWNER_LOGIN}/vscode-bitbake",
@@ -69,7 +76,7 @@ UPSTREAM_WORK_REPOSITORIES = frozenset(
 )
 
 ALLOWED_REPOSITORIES = (
-    CURATED_REPOSITORIES | UPSTREAM_WORK_REPOSITORIES
+    CURATED_REPOSITORIES | FEED_ONLY_REPOSITORIES | UPSTREAM_WORK_REPOSITORIES
 )
 
 PROFILE_BLOCK_TERMS_ENV = "PROFILE_LATEST_UPDATES_BLOCK_TERMS"
